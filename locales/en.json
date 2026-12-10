@@ -24,7 +24,7 @@
     "contact": "Contact"
   },
   "hero": {
-    "eyebrow": "The site is being built in stages",
+    "eyebrow": "An interactive science lab",
     "title": "The science lab",
     "titleAccent": "you can play",
     "lead": "Science games, interactive simulations and simple explainers in Arabic and English. No accounts, no setup: open it and play.",
@@ -91,7 +91,7 @@
     "privacy": "Privacy policy",
     "contact": "Contact",
     "rights": "All rights reserved",
-    "stage": "The site is built in stages — this is the foundation."
+    "stage": ""
   },
   "lang": {
     "group": "Language",
@@ -132,7 +132,7 @@
       "title": "About",
       "lead": "ATOM LAB is the website of the Atom Lab channel.",
       "body1": "The idea is simple: science explained in Arabic, in a form you can watch, play and try. The site brings science games, interactive simulations and a video library into one place.",
-      "body2": "It is built in stages, and each section opens when it holds real content. There are no empty sections pretending to work.",
+      "body2": "The site has nineteen interactive simulations and a question bank for the games, and each section opens when it holds real content. No empty section pretends to be running.",
       "body3": "The intended audience is 13 and up. There are no visitor accounts and no ad tracking."
     },
     "contact": {

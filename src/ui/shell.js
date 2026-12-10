@@ -143,7 +143,6 @@ function footerMarkup() {
 
       <div class="footer__bottom">
         <span>© ${year} ATOM LAB — <span data-i18n="footer.rights"></span></span>
-        <span data-i18n="footer.stage"></span>
       </div>
     </div>
   </footer>`;
