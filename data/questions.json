@@ -816,5 +816,497 @@
     ],
     "reviewed": true,
     "reference": "https://en.wikipedia.org/wiki/Hypothetical_syllogism"
+  },
+  {
+    "id": "q-sp-006",
+    "category": "space",
+    "difficulty": 2,
+    "prompt": {
+      "ar": "سرعة الهروب من الأرض (السرعة اللي جسم لازم يوصلها عشان يفلت من جاذبيتها) تقريبًا كام؟",
+      "en": "What is Earth’s escape velocity, roughly?"
+    },
+    "options": [
+      {
+        "ar": "١١٢ كم/ث",
+        "en": "112 km/s"
+      },
+      {
+        "ar": "١١.٢ كم/ث",
+        "en": "11.2 km/s"
+      },
+      {
+        "ar": "١.١ كم/ث",
+        "en": "1.1 km/s"
+      },
+      {
+        "ar": "٧.٩ كم/ث",
+        "en": "7.9 km/s"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ar": "الهروب من الأرض بيحتاج حوالي ١١.٢ كم/ث. الرقم ٧.٩ كم/ث هو سرعة المدار القريب حول الأرض، مش سرعة الهروب.",
+      "en": "Earth’s escape velocity is about 11.2 km/s. The 7.9 km/s figure is low-orbit speed, not escape speed."
+    },
+    "source": "NASA Earth Fact Sheet (NSSDCA)",
+    "reference": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html",
+    "tags": [
+      "orbits",
+      "gravity"
+    ],
+    "game": "science-core",
+    "type": "mcq",
+    "reviewed": true
+  },
+  {
+    "id": "q-sp-007",
+    "category": "space",
+    "difficulty": 1,
+    "prompt": {
+      "ar": "تسارع الجاذبية على سطح المريخ حوالي كام؟",
+      "en": "What is the surface gravity on Mars, roughly?"
+    },
+    "options": [
+      {
+        "ar": "١.٦ م/ث²",
+        "en": "1.6 m/s²"
+      },
+      {
+        "ar": "٣.٧ م/ث²",
+        "en": "3.7 m/s²"
+      },
+      {
+        "ar": "٩.٨ م/ث²",
+        "en": "9.8 m/s²"
+      },
+      {
+        "ar": "٢٤.٨ م/ث²",
+        "en": "24.8 m/s²"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ar": "المريخ جاذبيته حوالي ٣.٧ م/ث²، يعني أقل من ٤٠٪ من جاذبية الأرض. الرقم ١.٦ بتاع القمر و٢٤.٨ بتاع المشتري.",
+      "en": "Mars surface gravity is about 3.7 m/s², under 40% of Earth’s. The 1.6 figure is the Moon and 24.8 is Jupiter."
+    },
+    "source": "NASA Mars Fact Sheet (NSSDCA)",
+    "reference": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html",
+    "tags": [
+      "planets",
+      "gravity"
+    ],
+    "game": "science-core",
+    "type": "mcq",
+    "reviewed": true
+  },
+  {
+    "id": "q-sp-008",
+    "category": "space",
+    "difficulty": 2,
+    "prompt": {
+      "ar": "المريخ بعيد عن الشمس حوالي كام مرة قد الأرض؟",
+      "en": "How much farther from the Sun is Mars than Earth, roughly?"
+    },
+    "options": [
+      {
+        "ar": "٥ مرات",
+        "en": "5 times"
+      },
+      {
+        "ar": "٣ مرات",
+        "en": "3 times"
+      },
+      {
+        "ar": "١.٥ مرة",
+        "en": "1.5 times"
+      },
+      {
+        "ar": "١٠ مرات",
+        "en": "10 times"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ar": "نصف المحور الأكبر للمريخ ١.٥٢ وحدة فلكية، والأرض ١ وحدة، يعني حوالي مرة ونص.",
+      "en": "Mars has a semi-major axis of 1.524 AU against Earth’s 1 AU, so about one and a half times."
+    },
+    "source": "NASA Mars Fact Sheet (NSSDCA)",
+    "reference": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html",
+    "tags": [
+      "planets",
+      "orbits"
+    ],
+    "game": "science-core",
+    "type": "mcq",
+    "reviewed": true
+  },
+  {
+    "id": "q-sp-009",
+    "category": "space",
+    "difficulty": 1,
+    "prompt": {
+      "ar": "كام قمر طبيعي حوالين المريخ؟",
+      "en": "How many natural moons does Mars have?"
+    },
+    "options": [
+      {
+        "ar": "١",
+        "en": "1"
+      },
+      {
+        "ar": "٤",
+        "en": "4"
+      },
+      {
+        "ar": "٠",
+        "en": "0"
+      },
+      {
+        "ar": "٢",
+        "en": "2"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ar": "للمريخ قمرين: فوبوس وديموس. الرقم ١ بتاع الأرض و٤ بتاع المشتري الكبير (المشتري عنده أكتر من كده بكتير).",
+      "en": "Mars has two moons, Phobos and Deimos. Earth has one; Jupiter has far more than four."
+    },
+    "source": "NASA Mars Fact Sheet (NSSDCA)",
+    "reference": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html",
+    "tags": [
+      "planets",
+      "moons"
+    ],
+    "game": "science-core",
+    "type": "mcq",
+    "reviewed": true
+  },
+  {
+    "id": "q-sp-010",
+    "category": "space",
+    "difficulty": 2,
+    "prompt": {
+      "ar": "درجة حرارة سطح الشمس الفعّالة حوالي كام كلفن؟",
+      "en": "What is the Sun’s effective surface temperature, roughly?"
+    },
+    "options": [
+      {
+        "ar": "٣٠٠ كلفن",
+        "en": "300 K"
+      },
+      {
+        "ar": "٥٧٧٢٠ كلفن",
+        "en": "57,720 K"
+      },
+      {
+        "ar": "٥٧٧ كلفن",
+        "en": "577 K"
+      },
+      {
+        "ar": "٥٧٧٢ كلفن",
+        "en": "5,772 K"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ar": "درجة حرارة السطح الفعّالة للشمس ٥٧٧٢ كلفن حسب NASA. جو الشمس نفسه (الهالة) أسخن بكتير من كده.",
+      "en": "The Sun’s effective surface temperature is 5,772 K according to NASA. The corona above it is far hotter."
+    },
+    "source": "NASA Sun Fact Sheet (NSSDCA)",
+    "reference": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html",
+    "tags": [
+      "sun",
+      "stars"
+    ],
+    "game": "science-core",
+    "type": "mcq",
+    "reviewed": true
+  },
+  {
+    "id": "q-ph-006",
+    "category": "physics",
+    "difficulty": 2,
+    "prompt": {
+      "ar": "لو زوّدنا نصف قطر مدار كوكب ٤ مرات، زمن دورته حوالين الشمس هيبقى كام مرة؟ (قانون كبلر التالت)",
+      "en": "If a planet’s orbital radius is 4 times larger, how many times longer is its year? (Kepler’s third law)"
+    },
+    "options": [
+      {
+        "ar": "٤ مرات",
+        "en": "4 times"
+      },
+      {
+        "ar": "١٦ مرة",
+        "en": "16 times"
+      },
+      {
+        "ar": "٢ مرات",
+        "en": "2 times"
+      },
+      {
+        "ar": "٨ مرات",
+        "en": "8 times"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ar": "قانون كبلر التالت: مربع الزمن بيتناسب مع مكعب نصف القطر، فالزمن بيتناسب مع نصف القطر أُس ١.٥. ٤^١.٥ = ٨.",
+      "en": "Kepler’s third law: the period squared scales with the radius cubed, so the period scales as radius to the power 1.5. 4^1.5 = 8."
+    },
+    "source": "NASA — Kepler laws of planetary motion",
+    "reference": "https://science.nasa.gov/solar-system/orbits-and-keplers-laws/",
+    "tags": [
+      "orbits",
+      "kepler"
+    ],
+    "game": "science-core",
+    "type": "mcq",
+    "reviewed": true
+  },
+  {
+    "id": "q-ch-006",
+    "category": "chemistry",
+    "difficulty": 1,
+    "prompt": {
+      "ar": "العدد الذري للحديد كام؟",
+      "en": "What is the atomic number of iron?"
+    },
+    "options": [
+      {
+        "ar": "٢٩",
+        "en": "29"
+      },
+      {
+        "ar": "٥٦",
+        "en": "56"
+      },
+      {
+        "ar": "٢٦",
+        "en": "26"
+      },
+      {
+        "ar": "١٢",
+        "en": "12"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ar": "الحديد رمزه Fe وعدده الذري ٢٦. الرقم ٥٦ هو العدد الكتلي للنظير الشائع، مش العدد الذري.",
+      "en": "Iron is Fe with atomic number 26. The number 56 is the mass number of its common isotope, not the atomic number."
+    },
+    "source": "PubChem — Iron (Fe)",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/Iron",
+    "tags": [
+      "elements",
+      "atomic-number"
+    ],
+    "game": "science-core",
+    "type": "mcq",
+    "reviewed": true
+  },
+  {
+    "id": "q-ch-007",
+    "category": "chemistry",
+    "difficulty": 2,
+    "prompt": {
+      "ar": "رمز الصوديوم Na جاي من إيه؟",
+      "en": "Where does the symbol Na for sodium come from?"
+    },
+    "options": [
+      {
+        "ar": "من الاسم اللاتيني natrium",
+        "en": "The Latin name natrium"
+      },
+      {
+        "ar": "من كلمة nitrogen",
+        "en": "The word nitrogen"
+      },
+      {
+        "ar": "من الاسم اللاتيني natare",
+        "en": "The Latin word natare"
+      },
+      {
+        "ar": "من اسم مكتشفه",
+        "en": "The name of its discoverer"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ar": "Na من natrium، الاسم اللاتيني للصودا. الصوديوم اكتشفه همفري ديفي سنة ١٨٠٧ بالتحليل الكهربي للصودا الكاوية.",
+      "en": "Na comes from natrium, the Latin name for soda. Humphry Davy isolated sodium in 1807 by electrolysing caustic soda."
+    },
+    "source": "PubChem — Sodium (Na)",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/Sodium",
+    "tags": [
+      "elements",
+      "symbols"
+    ],
+    "game": "science-core",
+    "type": "mcq",
+    "reviewed": true
+  },
+  {
+    "id": "q-ch-008",
+    "category": "chemistry",
+    "difficulty": 1,
+    "prompt": {
+      "ar": "الأكسجين عدده الذري كام؟",
+      "en": "What is the atomic number of oxygen?"
+    },
+    "options": [
+      {
+        "ar": "١٦",
+        "en": "16"
+      },
+      {
+        "ar": "٦",
+        "en": "6"
+      },
+      {
+        "ar": "٨",
+        "en": "8"
+      },
+      {
+        "ar": "١٠",
+        "en": "10"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ar": "الأكسجين O عدده الذري ٨، والرقم ١٦ هو العدد الكتلي للنظير الشائع.",
+      "en": "Oxygen is O with atomic number 8; 16 is the mass number of its common isotope."
+    },
+    "source": "PubChem — Oxygen (O)",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/Oxygen",
+    "tags": [
+      "elements",
+      "atomic-number"
+    ],
+    "game": "science-core",
+    "type": "mcq",
+    "reviewed": true
+  },
+  {
+    "id": "q-ch-009",
+    "category": "chemistry",
+    "difficulty": 2,
+    "prompt": {
+      "ar": "محلول حمض قوي تركيزه ٠.٠١ مولار، الـ pH بتاعه تقريبًا كام؟ (عند ٢٥°م)",
+      "en": "A 0.01 M strong acid solution has a pH of about what? (at 25 °C)"
+    },
+    "options": [
+      {
+        "ar": "٢",
+        "en": "2"
+      },
+      {
+        "ar": "٧",
+        "en": "7"
+      },
+      {
+        "ar": "٠.٠١",
+        "en": "0.01"
+      },
+      {
+        "ar": "١٢",
+        "en": "12"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ar": "الحمض القوي بيتفكك كله، فتركيز أيونات الهيدروجين ٠.٠١ = ١٠⁻²، والـ pH = ٢. الرقم ١٢ هو pH محلول قاعدي بنفس التركيز.",
+      "en": "A strong acid dissociates fully, so [H+] = 0.01 = 10⁻² and pH = 2. The pH 12 answer is the matching strong base."
+    },
+    "source": "IUPAC Gold Book — pH (P04524)",
+    "reference": "https://goldbook.iupac.org/terms/view/P04524",
+    "tags": [
+      "acids",
+      "ph"
+    ],
+    "game": "science-core",
+    "type": "mcq",
+    "reviewed": true
+  },
+  {
+    "id": "q-ma-003",
+    "category": "math",
+    "difficulty": 1,
+    "prompt": {
+      "ar": "مشتقة x³ بالنسبة لـ x هي؟",
+      "en": "What is the derivative of x³ with respect to x?"
+    },
+    "options": [
+      {
+        "ar": "x⁴/4",
+        "en": "x⁴/4"
+      },
+      {
+        "ar": "3x²",
+        "en": "3x²"
+      },
+      {
+        "ar": "x²",
+        "en": "x²"
+      },
+      {
+        "ar": "3x",
+        "en": "3x"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ar": "بقاعدة القوة: مشتقة xⁿ هي n·xⁿ⁻¹، فمشتقة x³ هي 3x². الاختيار x⁴/4 هو التكامل مش المشتقة.",
+      "en": "By the power rule, the derivative of xⁿ is n·xⁿ⁻¹, so x³ gives 3x². The x⁴/4 option is the integral, not the derivative."
+    },
+    "source": "Power rule for differentiation",
+    "reference": "https://en.wikipedia.org/wiki/Power_rule",
+    "tags": [
+      "calculus",
+      "derivatives"
+    ],
+    "game": "science-core",
+    "type": "mcq",
+    "reviewed": true
+  },
+  {
+    "id": "q-ma-004",
+    "category": "math",
+    "difficulty": 2,
+    "prompt": {
+      "ar": "مثلث قائم فيه ضلعان ٣ و٤، الوتر كام؟",
+      "en": "In a right triangle with legs 3 and 4, how long is the hypotenuse?"
+    },
+    "options": [
+      {
+        "ar": "٢٥",
+        "en": "25"
+      },
+      {
+        "ar": "٧",
+        "en": "7"
+      },
+      {
+        "ar": "٥",
+        "en": "5"
+      },
+      {
+        "ar": "٦",
+        "en": "6"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ar": "بنظرية فيثاغورس: ٣² + ٤² = ٩ + ١٦ = ٢٥، والوتر = ٥. الرقم ٢٥ هو مربع الوتر مش طوله.",
+      "en": "Pythagoras: 3² + 4² = 9 + 16 = 25, so the hypotenuse is 5. The 25 option is the square of the hypotenuse."
+    },
+    "source": "Pythagorean theorem (Euclid, Elements I.47)",
+    "reference": "https://mathcs.clarku.edu/~djoyce/java/elements/bookI/propI47.html",
+    "tags": [
+      "geometry",
+      "triangles"
+    ],
+    "game": "science-core",
+    "type": "mcq",
+    "reviewed": true
   }
 ]
