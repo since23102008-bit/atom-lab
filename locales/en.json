@@ -271,5 +271,12 @@
       "chooseLead": "Short clips live on the Instagram account and in the YouTube shorts tab. Pick one and it opens there.",
       "empty": "No shorts are listed on this page yet. They go up on the channels first, and this page will list them once there are some."
     }
+  },
+  "library": {
+    "intro": "Articles with their sources listed. Every claim here can be checked against the reference under it.",
+    "sources": "Sources",
+    "back": "Back to the library",
+    "published": "Published",
+    "empty": "No articles are listed yet."
   }
 }

@@ -29,7 +29,7 @@
           <h1 class="page-head__title" data-i18n="pages.library.title"></h1>
           <p class="page-head__lead" data-i18n="pages.library.lead"></p>
         </header>
-        <p class="notice" data-i18n="pages.library.status"></p>
+        <div id="library-root" class="library"></div>
 
       </div>
     </main>
@@ -38,7 +38,9 @@
 
     <script type="module">
       import { boot } from '../src/core/boot.js';
-      boot();
+      import { initLibrary } from '../src/library/ui.js';
+
+      boot().then(() => initLibrary(document.getElementById('library-root')));
     </script>
   </body>
 </html>

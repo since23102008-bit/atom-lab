@@ -1,1 +1,218 @@
-[]
+[
+  {
+    "slug": "why-the-sky-is-blue",
+    "date": "2026-12-10",
+    "topic": {
+      "ar": "فيزياء الغلاف الجوي",
+      "en": "Atmospheric physics"
+    },
+    "title": {
+      "ar": "ليه السما زرقاء؟",
+      "en": "Why is the sky blue?"
+    },
+    "dek": {
+      "ar": "الإجابة مش إن الهوا أزرق. الهوا نفسه شفاف، والضوء هو اللي بيتشتت في طريقه إلينا.",
+      "en": "The air is not blue. It is transparent; the light is what scatters on its way to us."
+    },
+    "body": {
+      "ar": [
+        {
+          "h": "الضوء الأبيض خليط",
+          "p": "نور الشمس أبيض، لكنه في الحقيقة خليط من أطوال موجات مختلفة. الضوء الأحمر موجه طويل وهادئ، والضوء الأزرق موجه قصير وسريع التذبذب. لما النور بيدخل الغلاف الجوي، بيصطدم بجزيئات الغاز الصغيرة جدا (النيتروجين والأكسجين)، وبعضه بيتشتت في كل الاتجاهات."
+        },
+        {
+          "h": "التشتت بيفضّل الأزرق",
+          "p": "التشتت على جزيئات أصغر بكتير من طول موجة الضوء بيزيد بشدة مع قصر الموجة: كل ما الموجة تقصر، التشتت يكبر. الضوء الأزرق موجته أقصر من الأحمر بحوالي مرة ونص، وده يخلي تشتته أكبر بكتير. فلو بصّيت في أي حتة في السما بعيد عن الشمس، اللي بيوصلك أكتر هو الضوء الأزرق اللي اتشتت في طريقه."
+        },
+        {
+          "h": "طيب ليه الشمس نفسها مش زرقاء؟",
+          "p": "لأن اللي بيوصلك منها مباشرة هو الضوء اللي عدّ من غير تشتت، وده بيفضّل الأحمر والأصفر. عشان كده قرص الشمس أصفر-أبيض، والسما حواليها زرقاء. وده نفس السبب اللي بيخلي الغروب أحمر: الضوء بيعدّ مسافة أطول في الهوا وقت الغروب، فالأزرق بيتشتت ويتشال من الطريق قبل ما يوصل لعينك، ويفضل الأحمر والبرتقالي."
+        },
+        {
+          "h": "ليه السما قرب الأفق أفتح؟",
+          "p": "قرب الأفق بتشوف الضوء اللي عدّ في هواء أكتر، والأزرق فيه اتشتت مرات كتير لدرجة إنه اختلط بباقي الألوان، فبيبان أفتح وأقرب للأبيض. وكمان سطح الأرض بيرد جزء من الضوء وبيخلط الألوان تاني."
+        },
+        {
+          "h": "ولو مفيش هوا؟",
+          "p": "على القمر مفيش غلاف جوي، فمفيش تشتت. السما هناك سوداء حتى والشمس طالعة، والظل بيبقى حاد جدا لأن مفيش هوا يوزّع الضوء. ده أوضح دليل إن اللون اللي بنشوفه مش لون الهوا، لكنه نتيجة تفاعل الضوء معاه."
+        }
+      ],
+      "en": [
+        {
+          "h": "White light is a mixture",
+          "p": "Sunlight looks white, but it is a mixture of wavelengths. Red light has a long, slow wave; blue light has a short, fast one. When sunlight enters the atmosphere it meets very small gas molecules (mostly nitrogen and oxygen), and some of it is scattered in every direction."
+        },
+        {
+          "h": "Scattering favours blue",
+          "p": "Scattering by particles far smaller than the wavelength grows sharply as the wavelength gets shorter. Blue light's wavelength is roughly two thirds of red's, and its scattering is much stronger. So when you look at the sky away from the Sun, most of what reaches your eye is blue light that was scattered into your line of sight."
+        },
+        {
+          "h": "Then why isn't the Sun blue?",
+          "p": "Because the light arriving straight from the Sun has not been scattered on the way. That light keeps its red and yellow. The solar disc looks yellow-white while the sky around it looks blue. The same effect explains red sunsets: near the horizon, light travels a much longer path through air, so the blue is scattered out before it reaches you and reds and oranges dominate."
+        },
+        {
+          "h": "Why is the sky paler near the horizon?",
+          "p": "Light arriving from low in the sky has passed through more air. Its blue has been scattered many times and mixed with the other colours, and the ground reflects light back up as well, so the result looks paler and closer to white."
+        },
+        {
+          "h": "And with no air at all?",
+          "p": "The Moon has no atmosphere, so there is nothing to scatter light. Its sky is black even with the Sun up, and shadows are harsh because no air spreads the light around. That is the clearest demonstration that the blue belongs to the interaction between light and air, not to the air itself."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "label": "NASA Space Place — Why Is the Sky Blue?",
+        "url": "https://spaceplace.nasa.gov/blue-sky/en/"
+      }
+    ]
+  },
+  {
+    "slug": "metre-from-light",
+    "date": "2026-12-10",
+    "topic": {
+      "ar": "وحدات القياس",
+      "en": "Units and measurement"
+    },
+    "title": {
+      "ar": "المتر بقى مسافة بيقطعها الضوء",
+      "en": "The metre became a distance light travels"
+    },
+    "dek": {
+      "ar": "أول المتر كان قضيب معدن في باريس. دلوقتي هو رقم ثابت لسرعة الضوء، وأي معمل في العالم يقدر يحققه.",
+      "en": "The metre began as a metal bar in Paris. Today it is a fixed number for the speed of light that any lab can realise."
+    },
+    "body": {
+      "ar": [
+        {
+          "h": "البداية: جزء من الأرض",
+          "p": "في ١٧٩١، المجمع الوطني الفرنسي عرّف المتر إنه واحد على عشرة مليون من المسافة بين القطب الشمالي وخط الاستواء على دايرة بتعدّي من باريس. مسّاحين قاسوا قوس دنكرك-برشلونة على مدى سبع سنين تقريبًا، وبعدها اتعمل قضيب من البلاتين يمثل الطول ده. اتضح بعد كده إن فيه خطأ في حساب تقوّس الأرض، والقضيب طلع أقصر من الحقيقة بـ٠.٢ مليمتر، لكنهم قرروا يمشوا عليه."
+        },
+        {
+          "h": "قضيب، وبعدين موجة ضوء",
+          "p": "في ١٨٨٩ اتعمل نموذج جديد من البلاتين والإيريديوم، وفي ١٩٦٠ المتر اتعرف بعدد من أطوال موجات انبعاث الكريبتون-٨٦. المشكلة إن القضيب ممكن يتلف أو يتغير، والموجة محتاجة جهاز معين. الحل النهائي جه في ١٩٨٣: ربط المتر بسرعة الضوء."
+        },
+        {
+          "h": "التعريف الحالي",
+          "p": "المتر معرّف بأخد القيمة العددية الثابتة لسرعة الضوء في الفراغ، c، إنها ٢٩٩٧٩٢٤٥٨ لما تتقاس بالمتر لكل ثانية. النتيجة العملية: المتر هو طول المسار اللي بيقطعه الضوء في الفراغ في زمن ١/٢٩٩٧٩٢٤٥٨ من الثانية. الثابت مش بيتقاس كل مرة، هو معرّف كده؛ اللي بيتقاس هو المسافة."
+        },
+        {
+          "h": "ليه ده أهم؟",
+          "p": "لأن التعريف بقى قابل للتحقيق في أي مكان. مفيش قضيب لازم يسافر، ومفيش نسخة ممكن تتلف. المعمل بيقيس زمن، والزمن بيتقاس بدقة عالية جدا بساعة السيزيوم، والمسافة بتطلع من الزمن مضروب في سرعة الضوء. أي تحسين في قياس الزمن بيحسّن قياس الطول على طول."
+        },
+        {
+          "h": "الفرق في الممارسة",
+          "p": "في الشغل اليومي الفرق مش ملحوظ: مسطرة أو شريط قياس بيفضلوا أدوات عملية. لكن في الصناعة الدقيقة، وأقمار تحديد المواقع، ومقاييس الأجسام البعيدة، التعريف هو اللي بيخلي الأرقام اللي في مكانين مختلفين تتكلم نفس اللغة."
+        }
+      ],
+      "en": [
+        {
+          "h": "The start: a fraction of the Earth",
+          "p": "In 1791 the French National Assembly defined the metre as one ten-millionth of the distance from the North Pole to the equator along a circle through Paris. Surveyors measured the Dunkirk to Barcelona arc over about seven years, and a platinum bar was made to embody that length. Errors in the Earth's curvature calculation later showed the bar was about 0.2 mm short, but it was kept."
+        },
+        {
+          "h": "A bar, then a wavelength",
+          "p": "A new platinum-iridium prototype followed in 1889, and in 1960 the metre was redefined as a number of wavelengths of a krypton-86 emission line. A bar can be damaged or drift, and a wavelength needs specific apparatus. The decisive change came in 1983, tying the metre to the speed of light."
+        },
+        {
+          "h": "The current definition",
+          "p": "The metre is defined by taking the fixed numerical value of the speed of light in vacuum, c, to be 299 792 458 when expressed in metres per second. In practice: one metre is the length of the path light travels in vacuum in 1/299 792 458 of a second. The constant is not measured each time; it is defined. What gets measured is the distance."
+        },
+        {
+          "h": "Why it matters",
+          "p": "Because the definition can be realised anywhere. No bar has to travel, and no copy can be damaged. A lab measures time, and time is measured extremely well with caesium clocks, so distance comes out as time multiplied by the speed of light. Any improvement in timekeeping improves length measurement immediately."
+        },
+        {
+          "h": "In everyday practice",
+          "p": "Day to day, the difference is invisible: a ruler or tape measure is still the practical tool. But in precision manufacturing, satellite positioning and measurements across astronomical distances, the definition is what makes numbers taken in different places speak the same language."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "label": "BIPM — SI Brochure, 9th edition (definition of the metre)",
+        "url": "https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf"
+      },
+      {
+        "label": "NIST — Meter (history of the metre)",
+        "url": "https://www.nist.gov/si-redefinition/meter"
+      },
+      {
+        "label": "NIST CODATA — speed of light in vacuum",
+        "url": "https://physics.nist.gov/cuu/Constants/Table/allascii.txt"
+      }
+    ]
+  },
+  {
+    "slug": "pendulum-first-accurate-clock",
+    "date": "2026-12-10",
+    "topic": {
+      "ar": "تاريخ العلم",
+      "en": "History of science"
+    },
+    "title": {
+      "ar": "البندول: أول ساعة دقيقة في التاريخ",
+      "en": "The pendulum: the first accurate clock"
+    },
+    "dek": {
+      "ar": "قبل ١٦٥٦ كانت الساعات بتتأخر وتتقدم بالساعات في اليوم. البندول غيّر ده، وفضل أدق وسيلة لقياس الوقت حوالي ٣٠٠ سنة.",
+      "en": "Before 1656 clocks drifted by hours a day. The pendulum changed that and stayed the most precise timekeeper for about 300 years."
+    },
+    "body": {
+      "ar": [
+        {
+          "h": "المشكلة قبل البندول",
+          "p": "الساعات الميكانيكية الأولى كانت بتشتغل بوزن أو زنبرك وبتنظّم حركتها بعجلة اتزان. النتيجة إنها كانت بتفقد أو تكسب دقايق في اليوم، وأحيانًا ساعات، فمفيش طريقة موثوقة تعرف بيها الوقت بدقة."
+        },
+        {
+          "h": "فكرة جاليليو",
+          "p": "جاليليو لاحظ في حوالي ١٦٠٢ إن البندول بيروح وييجي في نفس الزمن تقريبًا مهما كانت سعة الحركة صغيرة. الخاصية دي اسمها التزامن، وهي أساس استخدام البندول في قياس الوقت. لكن جاليليو نفسه ما عملش ساعة بندول تشتغل فعليًا."
+        },
+        {
+          "h": "هويجنس ١٦٥٦",
+          "p": "في ٢٥ ديسمبر ١٦٥٦، العالم الهولندي كريستيان هويجنس عمل أول ساعة بندول، وسجّل الفكرة في كتابه Horologium سنة ١٦٥٨. الفرق إن البندول بيرجع لموضعه في زمن بيعتمد على طوله وعلى الجاذبية، مش على شكل العجلة، فالساعة بقت أدق بكتير. من ساعتها لحد الثلاثينيات من القرن العشرين، البندول كان أدق وسيلة معروفة لقياس الوقت."
+        },
+        {
+          "h": "ليه الدقة مش كاملة؟",
+          "p": "التزامن ده تقريبي: كل ما سعة الحركة تكبر، الزمن يطول شوية. ده اللي بيظهر في محاكاة البندول في المختبر هنا: عند سعة ٢٠ درجة الزمن المقاس قريب جدا من قيمة الزاوية الصغيرة، وعند سعة كبيرة الفرق بيبان. المهندسين حلوا ده بحركات صغيرة جدا وباشتراطات على تصميم الساعة، وفي ١٦٥٧ هويجنس نفسه سجّل إن الساعة محتاجة معايرة حسب المكان لأن الجاذبية بتختلف."
+        },
+        {
+          "h": "النهاية والبداية",
+          "p": "في الثلاثينيات والأربعينيات، الساعات الكهربية والكوارتز طلعت أرخص وأدق، والبندول بقى قطعة ديكور وأثر. لكن الطريقة اللي اتعلمها العلم من البندول، إنك تربط وحدة قياس بظاهرة طبيعية قابلة للتكرار، هي نفس الطريقة اللي بنقيس بيها الوقت النهارده بساعة السيزيوم."
+        }
+      ],
+      "en": [
+        {
+          "h": "The problem before the pendulum",
+          "p": "Early mechanical clocks ran on a weight or a spring and were regulated by a balance wheel. They lost or gained minutes a day, sometimes hours, so there was no reliable way to know the time precisely."
+        },
+        {
+          "h": "Galileo's observation",
+          "p": "Around 1602 Galileo noticed that a swinging pendulum takes almost the same time per swing regardless of how wide the swing is, as long as it stays small. That property, isochronism, is the basis for using a pendulum to keep time. Galileo himself never built a working pendulum clock."
+        },
+        {
+          "h": "Huygens, 1656",
+          "p": "On 25 December 1656 the Dutch scientist Christiaan Huygens built the first pendulum clock and described it in his Horologium in 1658. The key difference: a pendulum returns to its position in a time set by its length and by gravity, not by the shape of a wheel, which made the clock far more accurate. From then until the 1930s the pendulum clock was the most precise timekeeper known."
+        },
+        {
+          "h": "Why it is not perfect",
+          "p": "Isochronism is approximate: the wider the swing, the slightly longer the period. You can see it in this site's pendulum simulation. At a 20 degree swing the measured period sits very close to the small-angle value; at a large swing the gap shows. Clockmakers dealt with it by keeping swings small and constraining the design, and Huygens himself noted in 1657 that a clock needed adjusting for location because gravity varies."
+        },
+        {
+          "h": "An ending and a beginning",
+          "p": "In the 1930s and 1940s electric and quartz clocks became cheaper and more accurate, and pendulum clocks became decorative. But the lesson the pendulum taught, that a unit of measurement can be tied to a repeatable natural phenomenon, is exactly how time is measured today with caesium clocks."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "label": "Pendulum clock — history and dates (Wikipedia, secondary)",
+        "url": "https://en.wikipedia.org/wiki/Pendulum_clock"
+      },
+      {
+        "label": "This site's pendulum model and its numeric checks (tests/lab.test.mjs)",
+        "url": "https://github.com/since23102008-bit/atom-lab/blob/main/tests/lab.test.mjs"
+      }
+    ]
+  }
+]

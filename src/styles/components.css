@@ -1150,3 +1150,123 @@
 .chooser__note {
   font-size: var(--fs-sm, 0.9rem);
 }
+
+/* ---------- Scientific library ---------- */
+.library__intro {
+  margin-block: 1.25rem 1rem;
+  color: var(--text-muted, rgba(245, 247, 255, 0.72));
+}
+
+.library__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--sp-4, 1rem);
+  margin-block-end: 2rem;
+}
+
+@media (min-width: 760px) {
+  .library__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.library__card {
+  padding: var(--sp-4, 1rem);
+  border: 1px solid var(--border-1, rgba(245, 247, 255, 0.12));
+  border-radius: var(--r-md, 0.75rem);
+  background-color: var(--surface-1, #0f1a33);
+  display: grid;
+  gap: 0.5rem;
+}
+
+.library__topic {
+  margin: 0;
+  font-size: var(--fs-xs, 0.8rem);
+  letter-spacing: 0.02em;
+  color: var(--cyan, #00d9ff);
+}
+
+.library__title {
+  margin: 0;
+  font-size: clamp(1.05rem, 3.6vw, 1.25rem);
+  line-height: 1.4;
+}
+
+.library__title a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.library__title a:hover,
+.library__title a:focus-visible {
+  text-decoration: underline;
+}
+
+.library__dek {
+  margin: 0;
+  color: var(--text-muted, rgba(245, 247, 255, 0.75));
+}
+
+.library__meta {
+  margin: 0;
+  font-size: var(--fs-xs, 0.8rem);
+  color: var(--text-dim, rgba(245, 247, 255, 0.55));
+}
+
+.article {
+  display: grid;
+  gap: 0.75rem;
+  max-inline-size: 68ch;
+  margin-block: 1.25rem 2.5rem;
+}
+
+.article__back {
+  color: var(--cyan, #00d9ff);
+  text-decoration: none;
+  font-size: var(--fs-sm, 0.9rem);
+}
+
+.article__back:hover {
+  text-decoration: underline;
+}
+
+.article__title {
+  margin: 0;
+  font-size: clamp(1.4rem, 5vw, 1.9rem);
+  line-height: 1.3;
+}
+
+.article__dek {
+  margin: 0;
+  color: var(--text-muted, rgba(245, 247, 255, 0.78));
+  font-size: var(--fs-lg, 1.05rem);
+}
+
+.article__body {
+  display: grid;
+  gap: 0.6rem;
+  margin-block-start: 0.5rem;
+}
+
+.article__heading {
+  margin: 0.75rem 0 0;
+  font-size: clamp(1.05rem, 3.6vw, 1.2rem);
+}
+
+.article__para {
+  margin: 0;
+  line-height: 1.85;
+}
+
+.article__sources {
+  margin: 0.25rem 0 0;
+  padding-inline-start: 1.1rem;
+  display: grid;
+  gap: 0.35rem;
+  color: var(--text-muted, rgba(245, 247, 255, 0.72));
+  font-size: var(--fs-sm, 0.9rem);
+}
+
+.article__sources a {
+  color: var(--cyan, #00d9ff);
+}
