@@ -152,7 +152,7 @@
       "p4Title": "Changes",
       "p4": "Any change to this policy will appear on this page with its update date.",
       "countTitle": "An anonymous visit counter",
-      "count": "We use GoatCounter, an open-source counter that works without cookies and keeps anonymous counts: the page, the referrer, the browser type, the screen size, the country and the language. We do not store your IP address and make no attempt to identify you, and no data is sold or shared."
+      "count": "We use GoatCounter, an open-source counter that works without cookies and keeps anonymous counts: the page, the referrer, the browser type, the screen size and the country. We do not store your IP address and make no attempt to identify you, and no data is sold or shared."
     },
     "notFound": {
       "title": "Page not found",
