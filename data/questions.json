@@ -2497,5 +2497,620 @@
       "rotation"
     ],
     "reviewed": true
+  },
+  {
+    "id": "q-ph-017",
+    "game": "science-core",
+    "category": "physics",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": {
+      "ar": "قوة ١٠٠ نيوتن موزعة على مساحة ٢ متر مربع. الضغط كام؟",
+      "en": "A 100 N force spread over 2 m² gives what pressure?"
+    },
+    "options": [
+      {
+        "ar": "٥٠ باسكال",
+        "en": "50 Pa"
+      },
+      {
+        "ar": "٢٠٠ باسكال",
+        "en": "200 Pa"
+      },
+      {
+        "ar": "٠.٠٢ باسكال",
+        "en": "0.02 Pa"
+      },
+      {
+        "ar": "١٠٢ باسكال",
+        "en": "102 Pa"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ar": "الضغط = القوة ÷ المساحة = ١٠٠ ÷ ٢ = ٥٠ باسكال. الرقم ٢٠٠ هو ضرب بدل قسمة.",
+      "en": "Pressure = force ÷ area = 100 ÷ 2 = 50 Pa. The 200 option multiplies instead of dividing."
+    },
+    "source": "Pressure (force per unit area)",
+    "reference": "https://en.wikipedia.org/wiki/Pressure",
+    "tags": [
+      "mechanics",
+      "pressure"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-ph-018",
+    "game": "science-core",
+    "category": "physics",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "ar": "غاز في حجم ثابت، ورفعنا درجة حرارته المطلقة للضعف. الضغط بيعمل إيه؟",
+      "en": "A gas at fixed volume has its absolute temperature doubled. What happens to the pressure?"
+    },
+    "options": [
+      {
+        "ar": "بيتضاعف",
+        "en": "It doubles"
+      },
+      {
+        "ar": "بيبقى ٤ أمثاله",
+        "en": "It becomes four times larger"
+      },
+      {
+        "ar": "بيقل للنص",
+        "en": "It halves"
+      },
+      {
+        "ar": "بيفضل زي ما هو",
+        "en": "It stays the same"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ar": "من قانون الغاز المثالي PV = nRT: عند حجم ثابت، الضغط بيتناسب طرديًا مع درجة الحرارة المطلقة، فالضعف يضاعف الضغط.",
+      "en": "From PV = nRT, at fixed volume the pressure is proportional to absolute temperature, so doubling it doubles the pressure."
+    },
+    "source": "Ideal gas law (PV = nRT)",
+    "reference": "https://en.wikipedia.org/wiki/Ideal_gas_law",
+    "tags": [
+      "gases",
+      "thermodynamics"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-ph-019",
+    "game": "science-core",
+    "category": "physics",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": {
+      "ar": "نابض ثابتة صلابة ثابتة k، وزدنا الكتلة المعلقة ٤ مرات. تردد التذبذب بيتغير إزاي؟",
+      "en": "A spring with fixed stiffness k carries four times the mass. How does the oscillation frequency change?"
+    },
+    "options": [
+      {
+        "ar": "ما بيتغيرش",
+        "en": "It does not change"
+      },
+      {
+        "ar": "بيقل للربع",
+        "en": "It drops to a quarter"
+      },
+      {
+        "ar": "بيقل للنص",
+        "en": "It halves"
+      },
+      {
+        "ar": "بيتضاعف",
+        "en": "It doubles"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ar": "التردد الزاوي ω = √(k/m)، فلو m بقت ٤ أمثالها، ω بتقل بـ√٤ = ٢، يعني للنص. التردد مش بيعتمد على سعة الحركة.",
+      "en": "Angular frequency is ω = √(k/m). Four times the mass gives √4 = 2, so half the frequency. It does not depend on amplitude."
+    },
+    "source": "Harmonic oscillator (ω = √(k/m))",
+    "reference": "https://en.wikipedia.org/wiki/Harmonic_oscillator",
+    "tags": [
+      "oscillations",
+      "springs"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-ph-020",
+    "game": "science-core",
+    "category": "physics",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": {
+      "ar": "لو سرعة جسم اتضاعفت وكتلته زي ما هي، طاقة حركته بتبقى كام مرة؟",
+      "en": "If a body’s speed doubles at constant mass, its kinetic energy becomes how many times larger?"
+    },
+    "options": [
+      {
+        "ar": "زي ما هي",
+        "en": "The same"
+      },
+      {
+        "ar": "٨ مرات",
+        "en": "8 times"
+      },
+      {
+        "ar": "٤ مرات",
+        "en": "4 times"
+      },
+      {
+        "ar": "مرتين",
+        "en": "2 times"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ar": "طاقة الحركة = ½mv²، والسرعة مربعة، فالضعف بيبقى ٢² = ٤ أمثال. الزخم بس هو اللي بيتضاعف مرتين.",
+      "en": "Kinetic energy is ½mv² and the speed is squared, so doubling gives 2² = 4 times. Only the momentum doubles."
+    },
+    "source": "Kinetic energy (½ m v²)",
+    "reference": "https://en.wikipedia.org/wiki/Kinetic_energy",
+    "tags": [
+      "mechanics",
+      "energy"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-ph-021",
+    "game": "science-core",
+    "category": "physics",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": {
+      "ar": "شعاع ضوء بيدخل الزجاج (معامل انكساره ١.٥) بزاوية سقوط ٣٠°. زاوية الانكسار تقريبًا كام؟",
+      "en": "Light enters glass (n = 1.5) at an incidence angle of 30°. The refracted angle is about what?"
+    },
+    "options": [
+      {
+        "ar": "٣٠°",
+        "en": "30°"
+      },
+      {
+        "ar": "٦٠°",
+        "en": "60°"
+      },
+      {
+        "ar": "٤٨.٦°",
+        "en": "48.6°"
+      },
+      {
+        "ar": "حوالي ١٩.٥°",
+        "en": "About 19.5°"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ar": "قانون سنل: sinθ₁/sinθ₂ = n₂/n₁، فـ sinθ₂ = sin30° ÷ ١.٥ = ٠.٣٣٣، وθ₂ ≈ ١٩.٥°. الشعاع بيقرب من العمود جوه الزجاج.",
+      "en": "Snell: sinθ₁/sinθ₂ = n₂/n₁, so sinθ₂ = sin30° ÷ 1.5 = 0.333 and θ₂ ≈ 19.5°. The ray bends toward the normal inside the glass."
+    },
+    "source": "Snell’s law of refraction",
+    "reference": "https://en.wikipedia.org/wiki/Snell%27s_law",
+    "tags": [
+      "optics",
+      "refraction"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-ph-022",
+    "game": "science-core",
+    "category": "physics",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": {
+      "ar": "تيار ٢ أمبير بيمر في مقاومة ٦ أوم. الجهد عليها كام؟",
+      "en": "A 2 A current through a 6 Ω resistor gives what voltage?"
+    },
+    "options": [
+      {
+        "ar": "٣ فولت",
+        "en": "3 V"
+      },
+      {
+        "ar": "٨ فولت",
+        "en": "8 V"
+      },
+      {
+        "ar": "١٢ فولت",
+        "en": "12 V"
+      },
+      {
+        "ar": "٠.٣٣ فولت",
+        "en": "0.33 V"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ar": "قانون أوم: الجهد = التيار × المقاومة = ٢ × ٦ = ١٢ فولت.",
+      "en": "Ohm’s law: voltage = current × resistance = 2 × 6 = 12 V."
+    },
+    "source": "Ohm’s law (V = IR)",
+    "reference": "https://en.wikipedia.org/wiki/Ohm%27s_law",
+    "tags": [
+      "electricity",
+      "ohm"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-ph-023",
+    "game": "science-core",
+    "category": "physics",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": {
+      "ar": "اتنين واقفين على أرض ناعمة (من غير احتكاك) ودفعوا بعض. إيه اللي بيحصل للزخم؟",
+      "en": "Two people on frictionless ice push each other apart. What happens to the total momentum?"
+    },
+    "options": [
+      {
+        "ar": "بيروح للأثقل بس",
+        "en": "It all goes to the heavier one"
+      },
+      {
+        "ar": "بيفضل ثابت، وكل واحد بياخد زخم مساوي ومعاكس للتاني",
+        "en": "It stays zero, each gains equal and opposite momentum"
+      },
+      {
+        "ar": "بيبقى ضعف الزخم الأصلي",
+        "en": "It doubles"
+      },
+      {
+        "ar": "بيزيد لأنهم اتحركوا",
+        "en": "It increases because they moved"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ar": "الزخم محفوظ في نظام مفيش عليه قوة خارجية. الدفع الداخلي بيدي كل جسم زخم مساوي ومعاكس، فالمجموع بيفضل صفر.",
+      "en": "Momentum is conserved when no external force acts. The internal push gives each body equal and opposite momentum, so the total stays zero."
+    },
+    "source": "Momentum and its conservation",
+    "reference": "https://en.wikipedia.org/wiki/Momentum",
+    "tags": [
+      "mechanics",
+      "momentum"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-ma-010",
+    "game": "science-core",
+    "category": "math",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": {
+      "ar": "مشتقة 1/x بالنسبة لـ x هي؟",
+      "en": "What is the derivative of 1/x?"
+    },
+    "options": [
+      {
+        "ar": "-1/x",
+        "en": "−1/x"
+      },
+      {
+        "ar": "1/x²",
+        "en": "1/x²"
+      },
+      {
+        "ar": "ln x",
+        "en": "ln x"
+      },
+      {
+        "ar": "-1/x²",
+        "en": "−1/x²"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ar": "1/x = x⁻¹، وبقاعدة القوة: n·xⁿ⁻¹ = −1·x⁻² = −1/x².",
+      "en": "1/x is x⁻¹, and the power rule gives −1·x⁻² = −1/x²."
+    },
+    "source": "Power rule for differentiation",
+    "reference": "https://en.wikipedia.org/wiki/Power_rule",
+    "tags": [
+      "calculus",
+      "derivatives"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-ma-011",
+    "game": "science-core",
+    "category": "math",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": {
+      "ar": "مشتقة √x بالنسبة لـ x هي؟",
+      "en": "What is the derivative of √x?"
+    },
+    "options": [
+      {
+        "ar": "√x/2",
+        "en": "√x/2"
+      },
+      {
+        "ar": "1/√x",
+        "en": "1/√x"
+      },
+      {
+        "ar": "2√x",
+        "en": "2√x"
+      },
+      {
+        "ar": "1/(2√x)",
+        "en": "1/(2√x)"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ar": "√x = x^(١/٢)، فالمشتقة ½·x^(−١/٢) = ١/(٢√x).",
+      "en": "√x is x^(1/2), so the derivative is ½·x^(−1/2) = 1/(2√x)."
+    },
+    "source": "Power rule for differentiation",
+    "reference": "https://en.wikipedia.org/wiki/Power_rule",
+    "tags": [
+      "calculus",
+      "derivatives"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-ma-012",
+    "game": "science-core",
+    "category": "math",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "ar": "مثلث قائم ضلعاه ٧ و٢٤. الوتر كام؟",
+      "en": "A right triangle has legs 7 and 24. How long is the hypotenuse?"
+    },
+    "options": [
+      {
+        "ar": "٣١",
+        "en": "31"
+      },
+      {
+        "ar": "٢٥",
+        "en": "25"
+      },
+      {
+        "ar": "١٦٨",
+        "en": "168"
+      },
+      {
+        "ar": "٦٢٥",
+        "en": "625"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ar": "٤٩ + ٥٧٦ = ٦٢٥، والجزر ٢٥. الرقم ٦٢٥ هو مربع الوتر.",
+      "en": "49 + 576 = 625 and the square root is 25. The 625 option is the square of the hypotenuse."
+    },
+    "source": "Euclid, Elements I.47 (Pythagorean theorem)",
+    "reference": "https://mathcs.clarku.edu/~djoyce/java/elements/bookI/propI47.html",
+    "tags": [
+      "geometry",
+      "triangles"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-ma-013",
+    "game": "science-core",
+    "category": "math",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": {
+      "ar": "في مثلث قائم، الزاويتين التانيين مجموعهم كام؟",
+      "en": "In a right triangle, what do the other two angles add up to?"
+    },
+    "options": [
+      {
+        "ar": "٤٥°",
+        "en": "45°"
+      },
+      {
+        "ar": "١٨٠°",
+        "en": "180°"
+      },
+      {
+        "ar": "٩٠°",
+        "en": "90°"
+      },
+      {
+        "ar": "٢٧٠°",
+        "en": "270°"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ar": "مجموع زوايا المثلث ١٨٠°، والزاوية القائمة ٩٠°، فالباقي ٩٠°.",
+      "en": "A triangle’s angles sum to 180°; the right angle takes 90°, leaving 90°."
+    },
+    "source": "Euclid, Elements I.32 (angle sum of a triangle)",
+    "reference": "https://mathcs.clarku.edu/~djoyce/java/elements/bookI/propI32.html",
+    "tags": [
+      "geometry",
+      "triangles"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-sp-020",
+    "game": "science-core",
+    "category": "space",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "ar": "نصف قطر الأرض عند خط الاستواء حوالي كام كيلومتر؟",
+      "en": "What is Earth’s equatorial radius, roughly?"
+    },
+    "options": [
+      {
+        "ar": "٦٣٧٨ كم",
+        "en": "6,378 km"
+      },
+      {
+        "ar": "٦٣٧ كم",
+        "en": "637 km"
+      },
+      {
+        "ar": "١٢,٧٥٦ كم",
+        "en": "12,756 km"
+      },
+      {
+        "ar": "٧١,٤٩٢ كم",
+        "en": "71,492 km"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ar": "الأرض ٦٣٧٨ كم عند خط الاستواء. الرقم ٧١,٤٩٢ هو نصف قطر المشتري، و١٢,٧٥٦ هو القطر مش نصف القطر.",
+      "en": "Earth is 6,378 km at the equator. The 71,492 figure is Jupiter’s radius, and 12,756 is the diameter, not the radius."
+    },
+    "source": "NASA Earth Fact Sheet (NSSDCA)",
+    "reference": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html",
+    "tags": [
+      "planets",
+      "size"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-sp-021",
+    "game": "science-core",
+    "category": "space",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "ar": "نصف قطر المشتري عند مستوى ١ بار حوالي كام كيلومتر؟",
+      "en": "What is Jupiter’s radius at the 1 bar level, roughly?"
+    },
+    "options": [
+      {
+        "ar": "٦٣٧٨ كم",
+        "en": "6,378 km"
+      },
+      {
+        "ar": "١١,٢٠٩ كم",
+        "en": "11,209 km"
+      },
+      {
+        "ar": "٧١,٤٩٢ كم",
+        "en": "71,492 km"
+      },
+      {
+        "ar": "٦٠,٢٦٨ كم",
+        "en": "60,268 km"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ar": "المشتري ٧١,٤٩٢ كم، وزحل ٦٠,٢٦٨ كم. الرقم ١١,٢٠٩ هو نسبة نصف قطر المشتري للأرض مش الكيلومترات.",
+      "en": "Jupiter is 71,492 km and Saturn 60,268 km. The 11,209 figure is Jupiter’s radius in Earth radii, not kilometres."
+    },
+    "source": "NASA Jupiter Fact Sheet (NSSDCA)",
+    "reference": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html",
+    "tags": [
+      "planets",
+      "size"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-sp-022",
+    "game": "science-core",
+    "category": "space",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "ar": "كتلة الزهرة تعادل حوالي كام من كتلة الأرض؟",
+      "en": "Venus’s mass is about what fraction of Earth’s?"
+    },
+    "options": [
+      {
+        "ar": "حوالي ٠.٨٢",
+        "en": "About 0.82"
+      },
+      {
+        "ar": "حوالي ١.٥",
+        "en": "About 1.5"
+      },
+      {
+        "ar": "حوالي ٢.٥",
+        "en": "About 2.5"
+      },
+      {
+        "ar": "حوالي ٠.١",
+        "en": "About 0.1"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ar": "كتلة الزهرة ٠.٨١٥ من كتلة الأرض حسب NASA، فهي أقرب كوكب للأرض في الحجم والكتلة.",
+      "en": "Venus is 0.815 Earth masses according to NASA, the closest planet to Earth in size and mass."
+    },
+    "source": "NASA Venus Fact Sheet (NSSDCA)",
+    "reference": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html",
+    "tags": [
+      "planets",
+      "mass"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-sp-023",
+    "game": "science-core",
+    "category": "space",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "ar": "سرعة الهروب من زحل حوالي كام؟",
+      "en": "What is Saturn’s escape velocity, roughly?"
+    },
+    "options": [
+      {
+        "ar": "١١.٢ كم/ث",
+        "en": "11.2 km/s"
+      },
+      {
+        "ar": "٥٩.٥ كم/ث",
+        "en": "59.5 km/s"
+      },
+      {
+        "ar": "٩.٨ كم/ث",
+        "en": "9.8 km/s"
+      },
+      {
+        "ar": "٣٥.٥ كم/ث",
+        "en": "35.5 km/s"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ar": "زحل ٣٥.٥ كم/ث، أقل من المشتري (٥٩.٥) وأعلى من الأرض (١١.٢).",
+      "en": "Saturn is 35.5 km/s, below Jupiter’s 59.5 and above Earth’s 11.2."
+    },
+    "source": "NASA Saturn Fact Sheet (NSSDCA)",
+    "reference": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/saturnfact.html",
+    "tags": [
+      "planets",
+      "gravity"
+    ],
+    "reviewed": true
   }
 ]
