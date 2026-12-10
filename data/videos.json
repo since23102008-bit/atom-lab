@@ -1,9 +1,16 @@
 {
-  "updatedAt": "2026-12-10T16:08:45.698Z",
+  "updatedAt": "2026-12-10T19:45:17.023Z",
   "channelId": "UC4RuOvpLJIoo1_zuWb1mIZQ",
   "channelUrl": "https://www.youtube.com/@AtomLab1",
   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4RuOvpLJIoo1_zuWb1mIZQ",
   "videos": [
+    {
+      "id": "RYDC9kEZ5PA",
+      "title": "إيه اللي بيحصل جوه الشمس؟ | رحلة من قلب الشمس للسطح",
+      "published": "2026-12-10T18:00:04+00:00",
+      "url": "https://www.youtube.com/watch?v=RYDC9kEZ5PA",
+      "thumbnail": "https://i.ytimg.com/vi/RYDC9kEZ5PA/hqdefault.jpg"
+    },
     {
       "id": "ViLjf_c7wPk",
       "title": "الزمن جنب ثقب أسود #Shorts",
