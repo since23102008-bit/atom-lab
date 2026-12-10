@@ -3,12 +3,16 @@
  *
  * There is no server here, so authentication is a real GitHub token, checked
  * against the GitHub API before anything unlocks. Nothing is compared locally:
- * the panel calls /user with the token and only accepts the repository owner.
- * The token lives in sessionStorage for this tab only, is never written to the
- * page, and is cleared on disconnect or when the tab closes.
+ * the panel calls /user with the token and only accepts the repository owner,
+ * then checks that the token can push to this repository.
+ *
+ * The token is kept in this browser's localStorage so he does not paste it every
+ * time, and the panel has a visible sign-out button that removes it. It is never
+ * written into the page, never logged and never committed anywhere.
  */
 
 import { SITE } from '../core/config.js';
+import { t } from '../core/i18n.js';
 
 const REPO = 'since23102008-bit/atom-lab';
 const OWNER = 'since23102008-bit';
@@ -21,21 +25,36 @@ function el(tag, className, text) {
   return node;
 }
 
+class AdminError extends Error {
+  constructor(code, detail) {
+    super(detail || code);
+    this.code = code;
+    this.detail = detail;
+  }
+}
+
 async function api(pathname, { token, method = 'GET', body } = {}) {
-  const response = await fetch(`https://api.github.com${pathname}`, {
-    method,
-    headers: {
-      Accept: 'application/vnd.github+json',
-      Authorization: `Bearer ${token}`,
-      'X-GitHub-Api-Version': '2022-11-28',
-      ...(body ? { 'Content-Type': 'application/json' } : {})
-    },
-    body: body ? JSON.stringify(body) : undefined
-  });
+  let response;
+  try {
+    response = await fetch(`https://api.github.com${pathname}`, {
+      method,
+      headers: {
+        Accept: 'application/vnd.github+json',
+        Authorization: `Bearer ${token}`,
+        'X-GitHub-Api-Version': '2022-11-28',
+        ...(body ? { 'Content-Type': 'application/json' } : {})
+      },
+      body: body ? JSON.stringify(body) : undefined
+    });
+  } catch {
+    throw new AdminError('network');
+  }
   const data = await response.json().catch(() => ({}));
   if (!response.ok) {
-    const message = data.message || `GitHub returned ${response.status}`;
-    throw new Error(message);
+    if (response.status === 401) throw new AdminError('badCredentials');
+    if (response.status === 403) throw new AdminError('forbidden');
+    if (response.status === 404) throw new AdminError('notFound');
+    throw new AdminError('github', data.message);
   }
   return data;
 }
@@ -44,13 +63,32 @@ async function api(pathname, { token, method = 'GET', body } = {}) {
 export async function verifyToken(token) {
   const user = await api('/user', { token });
   if (!user || user.login !== OWNER) {
-    throw new Error(`This token belongs to ${user?.login || 'an unknown account'}, not the repository owner.`);
+    throw new AdminError('wrongAccount', user?.login || '');
   }
   const repo = await api(`/repos/${REPO}`, { token });
   if (!repo.permissions || !repo.permissions.push) {
-    throw new Error('This token cannot write to the repository.');
+    throw new AdminError('noWrite');
   }
   return { login: user.login, repo: repo.full_name };
+}
+
+function messageFor(error) {
+  switch (error.code) {
+    case 'badCredentials':
+      return t('admin.error.badCredentials');
+    case 'wrongAccount':
+      return t('admin.error.wrongAccount', { login: error.detail });
+    case 'noWrite':
+      return t('admin.error.noWrite');
+    case 'forbidden':
+      return t('admin.error.forbidden');
+    case 'notFound':
+      return t('admin.error.notFound');
+    case 'network':
+      return t('admin.error.network');
+    default:
+      return t('admin.error.github');
+  }
 }
 
 async function readFile(token, path) {
@@ -79,48 +117,61 @@ export function initAdmin(root) {
   status.setAttribute('role', 'status');
 
   const form = el('form', 'admin__form');
-  const label = el('label', 'admin__label', 'GitHub token');
+  const label = el('label', 'admin__label', t('admin.tokenLabel'));
   const input = document.createElement('input');
   input.type = 'password';
   input.className = 'admin__input';
   input.autocomplete = 'off';
-  input.placeholder = 'ghp_…';
+  input.dir = 'ltr';
   input.required = true;
   label.append(input);
 
-  const connect = el('button', 'btn btn--primary', 'Connect');
+  const connect = el('button', 'btn btn--primary', t('admin.connect'));
   connect.type = 'submit';
-
-  const note = el(
-    'p',
-    'admin__note',
-    'The token is checked against GitHub and kept in this tab only. Use a fine-grained token limited to this repository with contents write permission, and revoke it when you are done.'
-  );
-
   form.append(label, connect);
+
+  const note = el('p', 'admin__note', t('admin.tokenNote'));
+  const storageNote = el('p', 'admin__note', t('admin.storageNote'));
 
   const panel = el('section', 'admin__panel');
 
+  const signOut = el('button', 'btn btn--ghost', t('admin.logout'));
+  signOut.type = 'button';
+  signOut.hidden = true;
+  signOut.addEventListener('click', () => {
+    localStorage.removeItem(TOKEN_KEY);
+    sessionStorage.removeItem(TOKEN_KEY);
+    form.hidden = false;
+    signOut.hidden = true;
+    panel.replaceChildren();
+    status.classList.remove('is-error');
+    status.textContent = t('admin.signedOut');
+  });
+
   root.replaceChildren(
-    el('h2', 'admin__title', 'Sign in to edit'),
+    el('h2', 'admin__title', t('admin.signInTitle')),
     note,
+    storageNote,
     form,
+    signOut,
     status,
     panel
   );
 
-  async function unlock(token) {
-    status.textContent = 'Checking with GitHub…';
+  async function unlock(token, { quiet = false } = {}) {
+    if (!quiet) status.textContent = t('admin.checking');
     try {
       const who = await verifyToken(token);
-      sessionStorage.setItem(TOKEN_KEY, token);
-      status.textContent = `Signed in as ${who.login} · ${who.repo}`;
+      localStorage.setItem(TOKEN_KEY, token);
+      status.classList.remove('is-error');
+      status.textContent = t('admin.signedIn', { login: who.login });
       form.hidden = true;
+      signOut.hidden = false;
       await renderEditor(panel, token, status);
     } catch (error) {
-      sessionStorage.removeItem(TOKEN_KEY);
-      status.textContent = `Not signed in: ${error.message}`;
+      localStorage.removeItem(TOKEN_KEY);
       status.classList.add('is-error');
+      status.textContent = t('admin.notSignedIn', { reason: messageFor(error) });
     }
   }
 
@@ -132,12 +183,12 @@ export function initAdmin(root) {
     unlock(token);
   });
 
-  const saved = sessionStorage.getItem(TOKEN_KEY);
-  if (saved) unlock(saved);
+  const saved = localStorage.getItem(TOKEN_KEY) || sessionStorage.getItem(TOKEN_KEY);
+  if (saved) unlock(saved, { quiet: true });
 }
 
 async function renderEditor(panel, token, status) {
-  panel.replaceChildren(el('p', 'admin__note', 'Loading the question bank…'));
+  panel.replaceChildren(el('p', 'admin__note', t('admin.loading')));
 
   let questions;
   let sha;
@@ -146,38 +197,47 @@ async function renderEditor(panel, token, status) {
     sha = file.sha;
     questions = JSON.parse(file.text);
   } catch (error) {
-    panel.replaceChildren(el('p', 'admin__status is-error', `Could not load the question bank: ${error.message}`));
+    panel.replaceChildren(el('p', 'admin__status is-error', t('admin.loadFailed', { reason: messageFor(error) })));
     return;
   }
 
+  const countText = () =>
+    t('admin.counts', {
+      total: questions.length,
+      reviewed: questions.filter((question) => question.reviewed).length
+    });
+
+  const counter = el('p', 'admin__count', countText());
   const list = el('div', 'admin__list');
-  const counter = el('p', 'admin__count', `${questions.length} questions · ${questions.filter((q) => q.reviewed).length} reviewed`);
 
   questions.forEach((question, index) => {
     const row = el('article', 'admin__row');
     row.append(el('h3', 'admin__question', question.prompt.ar));
 
-    const meta = el('p', 'admin__meta', `${question.id} · ${question.category} · reviewed: ${question.reviewed}`);
+    const meta = el('p', 'admin__meta');
+    const metaText = () =>
+      `${question.id} · ${question.category} · ${t('admin.reviewedState')}: ${question.reviewed ? t('admin.yes') : t('admin.no')}`;
+    meta.textContent = metaText();
     row.append(meta);
 
-    const toggle = el('button', 'btn btn--ghost', question.reviewed ? 'Mark unreviewed' : 'Mark reviewed');
+    const toggle = el('button', 'btn btn--ghost', question.reviewed ? t('admin.markUnreviewed') : t('admin.markReviewed'));
     toggle.type = 'button';
     toggle.addEventListener('click', () => {
-      questions[index] = { ...question, reviewed: !question.reviewed };
-      counter.textContent = `${questions.length} questions · ${questions.filter((q) => q.reviewed).length} reviewed`;
-      toggle.textContent = questions[index].reviewed ? 'Mark unreviewed' : 'Mark reviewed';
-      meta.textContent = `${question.id} · ${question.category} · reviewed: ${questions[index].reviewed}`;
+      questions[index] = { ...questions[index], reviewed: !questions[index].reviewed };
+      counter.textContent = countText();
+      toggle.textContent = questions[index].reviewed ? t('admin.markUnreviewed') : t('admin.markReviewed');
+      meta.textContent = metaText();
     });
     row.append(toggle);
     list.append(row);
   });
 
-  const save = el('button', 'btn btn--primary', 'Save to the repository');
+  const save = el('button', 'btn btn--primary', t('admin.save'));
   save.type = 'button';
   save.addEventListener('click', async () => {
     save.disabled = true;
     status.classList.remove('is-error');
-    status.textContent = 'Saving…';
+    status.textContent = t('admin.saving');
     try {
       const result = await writeFile(
         token,
@@ -187,10 +247,10 @@ async function renderEditor(panel, token, status) {
         'Admin: update question review state'
       );
       sha = result.content.sha;
-      status.textContent = `Saved as commit ${result.commit.sha.slice(0, 7)}.`;
+      status.textContent = t('admin.saved', { sha: result.commit.sha.slice(0, 7) });
     } catch (error) {
-      status.textContent = `Save failed: ${error.message}`;
       status.classList.add('is-error');
+      status.textContent = t('admin.saveFailed', { reason: messageFor(error) });
     } finally {
       save.disabled = false;
     }

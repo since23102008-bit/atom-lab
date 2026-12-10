@@ -250,3 +250,8 @@ pre {
     border: 1px solid CanvasText;
   }
 }
+
+/* A hidden attribute must win over a component's display rule. */
+[hidden] {
+  display: none !important;
+}

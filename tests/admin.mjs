@@ -14,7 +14,7 @@ const OUT = path.resolve('tests/out');
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const problems = [];
 
-const chrome = spawn('google-chrome', ['--headless=new', `--remote-debugging-port=${PORT}`, '--user-data-dir=/tmp/atomlab-admin', '--no-first-run', '--disable-gpu', '--hide-scrollbars', 'about:blank'], { stdio: 'ignore' });
+const chrome = spawn('google-chrome', ['--headless=new', `--remote-debugging-port=${PORT}`, '--user-data-dir=/tmp/atomlab-admin-1796918873', '--no-first-run', '--disable-gpu', '--hide-scrollbars', 'about:blank'], { stdio: 'ignore' });
 
 try {
   for (let i = 0; i < 60; i += 1) {
@@ -68,12 +68,15 @@ try {
   const afterBadToken = await evaluate(`({
     status: document.querySelector('.admin__status')?.textContent,
     panelChildren: document.querySelector('.admin__panel')?.children.length,
-    tokenInPage: document.documentElement.outerHTML.includes('ghp_invalid_token_for_test_only')
+    tokenInPage: document.documentElement.outerHTML.includes('ghp_invalid_token_for_test_only'),
+    storedToken: localStorage.getItem('atomlab:v1:admin-token'),
+    logoutVisible: !document.querySelectorAll('.admin button')[1]?.hidden
   })`);
 
-  if (!/Not signed in/.test(afterBadToken.status || '')) problems.push(`bad token was not rejected: "${afterBadToken.status}"`);
+  if (!/الدخول مش ناجح|Not signed in/.test(afterBadToken.status || '')) problems.push(`bad token was not rejected: "${afterBadToken.status}"`);
   if (afterBadToken.panelChildren) problems.push('editor unlocked after a bad token');
   if (afterBadToken.tokenInPage) problems.push('the token string ended up in the page HTML');
+  if (afterBadToken.storedToken) problems.push('a rejected token was stored in localStorage');
 
   const shot = await send('Page.captureScreenshot', { format: 'png' });
   await writeFile(path.join(OUT, 'admin-ar.png'), Buffer.from(shot.data, 'base64'));

@@ -280,8 +280,38 @@
     "empty": "No articles are listed yet."
   },
   "admin": {
+    "signInTitle": "Sign in to edit",
+    "tokenLabel": "GitHub token",
+    "connect": "Connect",
+    "tokenNote": "Use a fine-grained token limited to this repository with contents write permission, and revoke it when you are done.",
+    "storageNote": "The token stays in this browser on your device so you do not paste it every time. Sign out removes it, and it is never committed to the repository.",
+    "checking": "Checking with GitHub…",
+    "signedIn": "Signed in as {login}",
+    "signedOut": "Signed out. The token was removed from this browser.",
+    "notSignedIn": "Not signed in: {reason}",
+    "logout": "Sign out",
+    "loading": "Loading the question bank…",
+    "loadFailed": "Could not load the question bank: {reason}",
+    "counts": "{total} questions · {reviewed} reviewed",
+    "reviewedState": "reviewed",
+    "yes": "yes",
+    "no": "no",
+    "markReviewed": "Mark reviewed",
+    "markUnreviewed": "Mark unreviewed",
+    "save": "Save to the repository",
+    "saving": "Saving…",
+    "saved": "Saved as commit {sha}.",
+    "saveFailed": "Save failed: {reason}",
+    "error": {
+      "badCredentials": "GitHub rejected the token. Check that it was copied whole and has not expired.",
+      "wrongAccount": "This token belongs to {login}, not to the account that owns the site.",
+      "noWrite": "This token can read the repository but cannot write to it. Give it contents write permission.",
+      "forbidden": "GitHub refused the request for this token.",
+      "notFound": "GitHub could not find the repository with this token.",
+      "network": "Could not reach GitHub. Check the connection and try again.",
+      "github": "GitHub returned an error."
+    },
     "title": "Admin",
-    "lead": "Editing the question bank. Sign-in is a GitHub token checked against GitHub, not a password stored in this page.",
-    "noindex": "This page is for the owner. It is not linked from the site."
+    "lead": "Editing the question bank. Sign-in is a GitHub token checked against GitHub, not a password stored in this page."
   }
 }

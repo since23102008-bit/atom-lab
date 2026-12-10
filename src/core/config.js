@@ -56,7 +56,7 @@ export const SITE = {
     lab: true,
     videos: true,
     shorts: true,
-    library: false,
+    library: true,
     social: true
   }
 };
