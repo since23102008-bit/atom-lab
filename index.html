@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title data-i18n="pages.home.title">ATOM LAB</title>
+    <meta
+      name="description"
+      data-i18n-content="pages.home.desc"
+      content="ألعاب علمية ومحاكاات تفاعلية ومحتوى مبسّط بالعربي والإنجليزي من قناة Atom Lab."
+    />
+    <!-- TODO: point canonical and og:url at the real Pages URL once the repo name is fixed. -->
+    <link rel="canonical" href="https://since23102008-bit.github.io/atom-lab/" />
+    <link rel="alternate" hreflang="ar" href="https://since23102008-bit.github.io/atom-lab/?lang=ar" />
+    <link rel="alternate" hreflang="en" href="https://since23102008-bit.github.io/atom-lab/?lang=en" />
+    <link rel="alternate" hreflang="x-default" href="https://since23102008-bit.github.io/atom-lab/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="ATOM LAB" />
+    <meta property="og:title" data-i18n-content="pages.home.title" content="ATOM LAB" />
+    <meta property="og:description" data-i18n-content="pages.home.desc" content="" />
+    <meta property="og:image" content="assets/brand/derived/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:url" content="https://since23102008-bit.github.io/atom-lab/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#080F22" />
+
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/brand/derived/logo-32.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="assets/brand/derived/logo-192.png" />
+    <link rel="apple-touch-icon" href="assets/brand/derived/logo-180.png" />
+
+    <link
+      rel="preload"
+      href="assets/fonts/cairo-arabic.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="src/styles/tokens.css" />
+    <link rel="stylesheet" href="src/styles/base.css" />
+    <link rel="stylesheet" href="src/styles/components.css" />
+
+    <script src="src/core/lang-boot.js"></script>
+  </head>
+
+  <body data-page="home">
+    <div id="site-header"></div>
+
+    <main id="main">
+      <!-- Hero -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container hero__inner">
+          <div>
+            <p class="hero__eyebrow">
+              <span class="hero__dot" aria-hidden="true"></span>
+              <span data-i18n="hero.eyebrow"></span>
+            </p>
+            <h1 class="hero__title" id="hero-title">
+              <span data-i18n="hero.title"></span>
+              <span class="accent" data-i18n="hero.titleAccent"></span>
+            </h1>
+            <p class="hero__lead" data-i18n="hero.lead"></p>
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="pages/games.html" data-i18n="hero.ctaPlay"></a>
+              <a class="btn btn--secondary" href="pages/lab.html" data-i18n="hero.ctaLab"></a>
+            </div>
+            <p class="hero__meta" data-i18n="hero.meta"></p>
+          </div>
+
+          <div class="hero__visual">
+            <picture>
+              <source srcset="assets/brand/derived/logo-512.webp" type="image/webp" />
+              <img
+                src="assets/brand/derived/logo-512.png"
+                alt=""
+                width="512"
+                height="512"
+                fetchpriority="high"
+                decoding="async"
+              />
+            </picture>
+          </div>
+        </div>
+      </section>
+
+      <!-- Latest videos -->
+      <section class="section" data-section="videos" aria-labelledby="videos-title">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-head__title" id="videos-title" data-i18n="home.videos.title"></h2>
+            <p class="section-head__note" data-i18n="home.videos.note"></p>
+            <a
+              class="section-head__link"
+              href="pages/videos.html"
+              data-i18n="nav.videos"
+            ></a>
+          </div>
+          <div class="grid grid--3" data-list hidden></div>
+          <div class="empty">
+            <p class="empty__title">
+              <span data-i18n="home.videos.emptyTitle"></span>
+              <span class="empty__badge" data-i18n="home.comingSoon"></span>
+            </p>
+            <p class="empty__text" data-i18n="home.videos.emptyText"></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Shorts -->
+      <section class="section" data-section="shorts" aria-labelledby="shorts-title">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-head__title" id="shorts-title" data-i18n="home.shorts.title"></h2>
+            <p class="section-head__note" data-i18n="home.shorts.note"></p>
+          </div>
+          <div class="grid grid--3" data-list hidden></div>
+          <div class="empty">
+            <p class="empty__title">
+              <span data-i18n="home.shorts.emptyTitle"></span>
+              <span class="empty__badge" data-i18n="home.comingSoon"></span>
+            </p>
+            <p class="empty__text" data-i18n="home.shorts.emptyText"></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Experiments -->
+      <section class="section" data-section="experiments" aria-labelledby="experiments-title">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-head__title" id="experiments-title" data-i18n="home.experiments.title"></h2>
+            <p class="section-head__note" data-i18n="home.experiments.note"></p>
+            <a class="section-head__link" href="pages/lab.html" data-i18n="nav.lab"></a>
+          </div>
+          <div class="grid grid--3" data-list hidden></div>
+          <div class="empty">
+            <p class="empty__title">
+              <span data-i18n="home.experiments.emptyTitle"></span>
+              <span class="empty__badge" data-i18n="home.comingSoon"></span>
+            </p>
+            <p class="empty__text" data-i18n="home.experiments.emptyText"></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Daily challenge -->
+      <section class="section" aria-labelledby="challenge-title">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-head__title" id="challenge-title" data-i18n="home.challenge.title"></h2>
+            <p class="section-head__note" data-i18n="home.challenge.note"></p>
+          </div>
+          <div class="empty">
+            <p class="empty__title">
+              <span data-i18n="home.challenge.emptyTitle"></span>
+              <span class="empty__badge" data-i18n="home.comingSoon"></span>
+            </p>
+            <p class="empty__text" data-i18n="home.challenge.emptyText"></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Games -->
+      <section class="section" data-section="games" aria-labelledby="games-title">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-head__title" id="games-title" data-i18n="home.games.title"></h2>
+            <p class="section-head__note" data-i18n="home.games.note"></p>
+            <a class="section-head__link" href="pages/games.html" data-i18n="nav.games"></a>
+          </div>
+          <div class="grid grid--3" data-list hidden></div>
+          <div class="empty">
+            <p class="empty__title">
+              <span data-i18n="home.games.emptyTitle"></span>
+              <span class="empty__badge" data-i18n="home.comingSoon"></span>
+            </p>
+            <p class="empty__text" data-i18n="home.games.emptyText"></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Categories -->
+      <section class="section" aria-labelledby="categories-title">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-head__title" id="categories-title" data-i18n="home.categories.title"></h2>
+            <p class="section-head__note" data-i18n="home.categories.note"></p>
+          </div>
+          <ul class="chip-row">
+            <li class="chip"><span class="chip__dot" aria-hidden="true"></span><span data-i18n="home.categories.physics"></span></li>
+            <li class="chip"><span class="chip__dot chip__dot--gold" aria-hidden="true"></span><span data-i18n="home.categories.chemistry"></span></li>
+            <li class="chip"><span class="chip__dot chip__dot--pink" aria-hidden="true"></span><span data-i18n="home.categories.space"></span></li>
+            <li class="chip"><span class="chip__dot chip__dot--success" aria-hidden="true"></span><span data-i18n="home.categories.general"></span></li>
+            <li class="chip"><span class="chip__dot" aria-hidden="true"></span><span data-i18n="home.categories.math"></span></li>
+            <li class="chip"><span class="chip__dot chip__dot--gold" aria-hidden="true"></span><span data-i18n="home.categories.logic"></span></li>
+            <li class="chip"><span class="chip__dot chip__dot--pink" aria-hidden="true"></span><span data-i18n="home.categories.quiz"></span></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Social -->
+      <section class="section" aria-labelledby="social-title">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-head__title" id="social-title" data-i18n="home.social.title"></h2>
+            <p class="section-head__note" data-i18n="home.social.note"></p>
+          </div>
+          <ul class="social-list" data-social></ul>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer"></div>
+
+    <noscript>
+      <div class="container">
+        <p class="notice">
+          الموقع بيحتاج JavaScript عشان يشتغل. تقدر تفتح القناة مباشرة:
+          <a href="https://www.youtube.com/@AtomLab1">YouTube</a> ·
+          <a href="https://www.instagram.com/atomlabsci/">Instagram</a>
+        </p>
+      </div>
+    </noscript>
+
+    <script type="module">
+      import { boot } from './src/core/boot.js';
+      import { initHome } from './src/ui/home.js';
+
+      boot().then(initHome);
+    </script>
+  </body>
+</html>

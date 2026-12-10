@@ -1,0 +1,27 @@
+{
+  "site": {
+    "name": "ATOM LAB",
+    "defaultLocale": "ar",
+    "locales": [
+      "ar",
+      "en"
+    ]
+  },
+  "audience": {
+    "minAge": 13
+  },
+  "social": {
+    "youtube": "https://www.youtube.com/@AtomLab1",
+    "instagram": "https://www.instagram.com/atomlabsci/"
+  },
+  "audio": {
+    "music": false,
+    "melodicEffects": false,
+    "scientificOrAmbient": true,
+    "muteControl": true
+  },
+  "content": {
+    "defaultLocale": "ar",
+    "englishContent": "pending"
+  }
+}

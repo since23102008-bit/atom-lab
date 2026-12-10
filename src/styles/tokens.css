@@ -1,0 +1,136 @@
+/* ==========================================================================
+   ATOM LAB — tokens.css
+   Single source of truth for colour, type, space, radius, shadow, motion.
+   No component may hard-code a colour; use these variables only.
+   ========================================================================== */
+
+:root {
+  /* ---- Brand (from the master prompt, section 4) ---- */
+  --bg-deep: #080f22;   /* navy — page background */
+  --cyan: #00d9ff;      /* electric cyan — primary interactive */
+  --gold: #f5c542;      /* gold — highlights, achievements */
+  --pink: #ef5ca8;      /* pink — alerts, secondary. Decorative only for small text */
+  --text: #f5f7ff;      /* near-white — body text */
+
+  /* ---- Surfaces derived from --bg-deep ---- */
+  --surface-1: #0e1830;
+  --surface-2: #152142;
+  --surface-3: #1d2c55;
+  --border-1: #22345c;
+  --border-2: #31497c;
+
+  /* ---- Text ---- */
+  --text-muted: #aeb8d4; /* secondary text, ~9:1 on --bg-deep */
+  --text-dim: #8492b4;   /* captions only, ~5.5:1 on --bg-deep */
+  --text-on-accent: #04121f;
+
+  /* Primary button pair: dark ink on neon cyan (dark scheme) */
+  --primary-bg: #00d9ff;
+  --primary-fg: #04121f;
+
+  /* ---- Semantic (never colour-only: pair with icon + word) ---- */
+  --success: #38d39f;
+  --warning: #f5c542;
+  --danger: #ff6b81;
+
+  /* ---- Accent washes ---- */
+  --cyan-08: rgba(0, 217, 255, 0.08);
+  --cyan-16: rgba(0, 217, 255, 0.16);
+  --cyan-32: rgba(0, 217, 255, 0.32);
+  --gold-12: rgba(245, 197, 66, 0.12);
+  --pink-12: rgba(239, 92, 168, 0.12);
+
+  /* ---- Type ---- */
+  --font-sans: "Cairo", "Segoe UI", "Noto Sans Arabic", system-ui, -apple-system,
+    "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+
+  --fs-xs: 0.75rem;    /* 12 */
+  --fs-sm: 0.875rem;   /* 14 */
+  --fs-base: 1rem;     /* 16 */
+  --fs-md: 1.125rem;   /* 18 */
+  --fs-lg: clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem);
+  --fs-xl: clamp(1.5rem, 1.25rem + 1.1vw, 2rem);
+  --fs-2xl: clamp(1.875rem, 1.4rem + 2.2vw, 2.75rem);
+  --fs-3xl: clamp(2.25rem, 1.5rem + 4vw, 4rem);
+
+  --lh-tight: 1.2;
+  --lh-normal: 1.6;
+  --lh-loose: 1.9;
+  --fw-regular: 400;
+  --fw-bold: 700;
+  --tracking-tight: -0.01em;
+
+  /* ---- Space (4px base) ---- */
+  --sp-1: 0.25rem;
+  --sp-2: 0.5rem;
+  --sp-3: 0.75rem;
+  --sp-4: 1rem;
+  --sp-5: 1.5rem;
+  --sp-6: 2rem;
+  --sp-7: 3rem;
+  --sp-8: 4rem;
+  --sp-9: 6rem;
+
+  /* ---- Radius ---- */
+  --r-sm: 6px;
+  --r-md: 12px;
+  --r-lg: 20px;
+  --r-pill: 999px;
+
+  /* ---- Shadow ---- */
+  --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-2: 0 8px 24px rgba(0, 0, 0, 0.35);
+  --shadow-glow: 0 0 0 1px var(--cyan-16), 0 8px 32px rgba(0, 217, 255, 0.12);
+
+  /* ---- Layout ---- */
+  --container: 1120px;
+  --container-narrow: 760px;
+  --header-h: 64px;
+  --tap-min: 44px; /* WCAG 2.2 target size */
+
+  /* ---- Motion ---- */
+  --dur-1: 120ms;
+  --dur-2: 220ms;
+  --dur-3: 420ms;
+  --ease-out: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+
+  /* ---- Z ---- */
+  --z-header: 100;
+  --z-drawer: 200;
+  --z-skip: 300;
+
+  color-scheme: dark;
+}
+
+/* Light scheme: same brand hues, surfaces inverted. Dark stays the default. */
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg-deep: #f4f6fc;
+    --surface-1: #ffffff;
+    --surface-2: #eef2fb;
+    --surface-3: #e3e9f7;
+    --border-1: #d3dbee;
+    --border-2: #b6c3e0;
+    --text: #0b1226;
+    --text-muted: #46527a;
+    --text-dim: #5a678f;
+    --text-on-accent: #04121f;
+    /* Primary button pair: white on deep teal, 4.6:1 */
+    --primary-bg: #0a7f99;
+    --primary-fg: #ffffff;
+    --cyan: #0086a8;   /* darkened so links and small text keep 4.5:1 on light */
+    --cyan-08: rgba(0, 134, 168, 0.08);
+    --cyan-16: rgba(0, 134, 168, 0.16);
+    --cyan-32: rgba(0, 134, 168, 0.32);
+    --gold: #a97a00;
+    --pink: #c02f78;
+    --success: #0f7a5a;
+    --danger: #c02b3f;
+    --shadow-1: 0 1px 2px rgba(11, 18, 38, 0.08);
+    --shadow-2: 0 8px 24px rgba(11, 18, 38, 0.12);
+    --shadow-glow: 0 0 0 1px var(--cyan-16), 0 8px 32px rgba(0, 134, 168, 0.12);
+    color-scheme: light;
+  }
+}

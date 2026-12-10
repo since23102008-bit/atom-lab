@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>404 — ATOM LAB</title>
+    <meta name="theme-color" content="#080F22" />
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/brand/derived/logo-32.png" />
+    <!--
+      This page is self-contained on purpose. GitHub Pages serves 404.html for any
+      missing path while keeping that path in the address bar, so relative asset
+      links would break on deep URLs. No external CSS, JS or fonts here.
+    -->
+    <style>
+      :root {
+        --bg: #080f22;
+        --surface: #0e1830;
+        --border: #22345c;
+        --text: #f5f7ff;
+        --muted: #aeb8d4;
+        --cyan: #00d9ff;
+        --gold: #f5c542;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        padding: 24px;
+        background:
+          radial-gradient(60rem 40rem at 15% -10%, rgba(0, 217, 255, 0.08), transparent 70%),
+          var(--bg);
+        color: var(--text);
+        font-family: "Cairo", "Segoe UI", system-ui, sans-serif;
+        line-height: 1.6;
+      }
+      main { max-width: 520px; text-align: center; }
+      img { width: 96px; height: 96px; border-radius: 50%; }
+      .code {
+        display: inline-block;
+        margin: 16px 0 0;
+        padding: 2px 12px;
+        border: 1px solid var(--border);
+        border-radius: 999px;
+        background: var(--surface);
+        color: var(--gold);
+        font-size: 12px;
+        letter-spacing: 0.08em;
+      }
+      h1 { margin: 12px 0 8px; font-size: 28px; line-height: 1.2; }
+      p { margin: 0 0 8px; color: var(--muted); }
+      .en { direction: ltr; font-size: 14px; }
+      .actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 24px; }
+      a.btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 44px;
+        padding: 8px 20px;
+        border-radius: 999px;
+        border: 1px solid transparent;
+        font-weight: 700;
+        text-decoration: none;
+      }
+      a.primary { background: var(--cyan); color: #04121f; }
+      a.secondary { border-color: var(--border); color: var(--text); }
+      a:focus-visible { outline: 3px solid var(--cyan); outline-offset: 2px; }
+    </style>
+  </head>
+
+  <body>
+    <main>
+      <img src="assets/brand/derived/logo-192.png" alt="" width="96" height="96" />
+      <p class="code">404</p>
+      <h1>الصفحة مش موجودة</h1>
+      <p>اللينك اللي فتحته مش موجود، أو الصفحة دي لسه ما اتبنتش.</p>
+      <p class="en">Page not found. This link does not exist, or the page has not been built yet.</p>
+      <div class="actions">
+        <a class="btn primary" id="home-link" href="#">ارجع للرئيسية</a>
+        <a class="btn secondary" id="games-link" href="#">الألعاب · Games</a>
+      </div>
+    </main>
+
+    <script>
+      // GitHub Pages serves this file at the missing URL's depth, so the site
+      // root is resolved from the known project path rather than relative links.
+      (function () {
+        var base = location.pathname.indexOf('/atom-lab/') === 0 ? '/atom-lab/' : '/';
+        document.getElementById('home-link').href = base;
+        document.getElementById('games-link').href = base + 'pages/games.html';
+      })();
+    </script>
+  </body>
+</html>

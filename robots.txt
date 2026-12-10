@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://since23102008-bit.github.io/atom-lab/sitemap.xml

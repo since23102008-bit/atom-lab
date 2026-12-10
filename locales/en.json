@@ -1,0 +1,167 @@
+{
+  "brand": {
+    "name": "ATOM LAB",
+    "tag": "Science ideas"
+  },
+  "a11y": {
+    "skip": "Skip to content",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "langGroup": "Change language",
+    "homeLink": "ATOM LAB — home",
+    "nav": "Main navigation",
+    "menu": "Main menu"
+  },
+  "nav": {
+    "home": "Home",
+    "games": "Games",
+    "lab": "Lab",
+    "videos": "Videos",
+    "shorts": "Shorts",
+    "social": "Follow",
+    "library": "Library",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "hero": {
+    "eyebrow": "The site is being built in stages",
+    "title": "The science lab",
+    "titleAccent": "you can play",
+    "lead": "Science games, interactive simulations and simple explainers in Arabic and English. No accounts, no setup: open it and play.",
+    "ctaPlay": "Play now",
+    "ctaLab": "Enter the lab",
+    "meta": "Arabic and English · Works on mobile · No sign-up"
+  },
+  "home": {
+    "videos": {
+      "title": "Latest videos",
+      "note": "From the ATOM LAB YouTube channel",
+      "emptyTitle": "No videos here yet",
+      "emptyText": "As soon as videos go up on the channel, they will show up in this section automatically."
+    },
+    "shorts": {
+      "title": "Shorts and reels",
+      "note": "Short clips",
+      "emptyTitle": "No short clips yet",
+      "emptyText": "Shorts and reels will collect here as they are published."
+    },
+    "experiments": {
+      "title": "Experiments",
+      "note": "Simulations that run on real equations",
+      "emptyTitle": "The lab is being prepared",
+      "emptyText": "The first four simulations (projectile, pendulum, planetary orbits, pH scale) arrive in stage three."
+    },
+    "challenge": {
+      "title": "Daily science challenge",
+      "note": "One question a day",
+      "emptyTitle": "The daily challenge is not live yet",
+      "emptyText": "It needs a reviewed question bank first, which comes in stage two."
+    },
+    "games": {
+      "title": "Games",
+      "note": "Test yourself",
+      "emptyTitle": "Games are still being built",
+      "emptyText": "The game engine and the first 60 questions arrive in stage two."
+    },
+    "categories": {
+      "title": "Science categories",
+      "note": "What you will find here",
+      "physics": "Physics",
+      "chemistry": "Chemistry",
+      "space": "Space",
+      "general": "General science",
+      "math": "Math puzzles",
+      "logic": "Logic",
+      "quiz": "Quizzes"
+    },
+    "social": {
+      "title": "Follow the channel",
+      "note": "Everything lands there first",
+      "youtube": "YouTube",
+      "instagram": "Instagram"
+    },
+    "comingSoon": "Coming soon"
+  },
+  "footer": {
+    "aboutTitle": "About",
+    "aboutText": "ATOM LAB is the website of the Atom Lab channel: games, simulations and simple science, in Arabic and English.",
+    "exploreTitle": "Explore",
+    "legalTitle": "Legal",
+    "privacy": "Privacy policy",
+    "contact": "Contact",
+    "rights": "All rights reserved",
+    "stage": "The site is built in stages — this is the foundation."
+  },
+  "lang": {
+    "group": "Language",
+    "ar": "عربي",
+    "en": "EN",
+    "switchTo": "Switch language"
+  },
+  "pages": {
+    "home": {
+      "title": "ATOM LAB — science games and simulations",
+      "desc": "Science games, interactive simulations and simple explainers in Arabic and English from the Atom Lab channel."
+    },
+    "games": {
+      "title": "Science games",
+      "lead": "Multiple choice, time challenges and science puzzles.",
+      "status": "This section opens in stage two: the game engine and the first 60 reviewed questions."
+    },
+    "lab": {
+      "title": "Interactive lab",
+      "lead": "Simulations that run on real equations, not decorative animation.",
+      "status": "This section opens in stage three: projectile, pendulum, planetary orbits and the pH scale."
+    },
+    "videos": {
+      "title": "Video library",
+      "lead": "Channel videos, sorted by category, with search.",
+      "status": "This section opens in stage four, and videos appear here as they are published."
+    },
+    "shorts": {
+      "title": "Shorts and reels",
+      "lead": "Short clips from YouTube and Instagram.",
+      "status": "This section opens in stage four."
+    },
+    "social": {
+      "title": "Follow us",
+      "lead": "Every ATOM LAB account in one place."
+    },
+    "library": {
+      "title": "Science library",
+      "lead": "Articles, laws and definitions with cited sources.",
+      "status": "This section opens after stage four. Every article carries its sources and last-updated date."
+    },
+    "about": {
+      "title": "About",
+      "lead": "ATOM LAB is the website of the Atom Lab channel.",
+      "body1": "The idea is simple: science explained in Arabic, in a form you can watch, play and try. The site brings science games, interactive simulations and a video library into one place.",
+      "body2": "It is built in stages, and each section opens when it holds real content. There are no empty sections pretending to work.",
+      "body3": "The intended audience is 13 and up. There are no visitor accounts and no ad tracking."
+    },
+    "contact": {
+      "title": "Contact",
+      "lead": "The easiest way to reach us is a message on Instagram.",
+      "body1": "For a science question, a suggestion or a note about the site, send a message to the Instagram account.",
+      "instagramCta": "Open Instagram"
+    },
+    "privacy": {
+      "title": "Privacy policy",
+      "lead": "The current version of the site collects no personal data.",
+      "p1Title": "No accounts, no tracking",
+      "p1": "There is no visitor sign-in, no tracking cookies and no ads. Game progress is stored on your own device only.",
+      "p2Title": "Video",
+      "p2": "Videos are embedded from YouTube through youtube-nocookie, and only load when you click them.",
+      "p3Title": "Children",
+      "p3": "The site is aimed at ages 13 and up and collects no visitor data.",
+      "p4Title": "Changes",
+      "p4": "Any change to this policy will appear on this page with its update date."
+    },
+    "notFound": {
+      "title": "Page not found",
+      "lead": "This link does not exist, or the page has not been built yet.",
+      "home": "Back to home",
+      "games": "See the games"
+    }
+  }
+}
