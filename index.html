@@ -53,10 +53,6 @@
       <section class="hero" aria-labelledby="hero-title">
         <div class="container hero__inner">
           <div>
-            <p class="hero__eyebrow">
-              <span class="hero__dot" aria-hidden="true"></span>
-              <span data-i18n="hero.eyebrow"></span>
-            </p>
             <h1 class="hero__title" id="hero-title">
               <span data-i18n="hero.title"></span>
               <span class="accent" data-i18n="hero.titleAccent"></span>
@@ -101,7 +97,6 @@
           <div class="empty">
             <p class="empty__title">
               <span data-i18n="home.videos.emptyTitle"></span>
-              <span class="empty__badge" data-i18n="home.comingSoon"></span>
             </p>
             <p class="empty__text" data-i18n="home.videos.emptyText"></p>
           </div>
@@ -119,7 +114,6 @@
           <div class="empty">
             <p class="empty__title">
               <span data-i18n="home.shorts.emptyTitle"></span>
-              <span class="empty__badge" data-i18n="home.comingSoon"></span>
             </p>
             <p class="empty__text" data-i18n="home.shorts.emptyText"></p>
           </div>
@@ -138,7 +132,6 @@
           <div class="empty">
             <p class="empty__title">
               <span data-i18n="home.experiments.emptyTitle"></span>
-              <span class="empty__badge" data-i18n="home.comingSoon"></span>
             </p>
             <p class="empty__text" data-i18n="home.experiments.emptyText"></p>
           </div>
@@ -146,16 +139,16 @@
       </section>
 
       <!-- Daily challenge -->
-      <section class="section" aria-labelledby="challenge-title">
+      <section class="section" data-section="challenge" aria-labelledby="challenge-title">
         <div class="container">
           <div class="section-head">
             <h2 class="section-head__title" id="challenge-title" data-i18n="home.challenge.title"></h2>
             <p class="section-head__note" data-i18n="home.challenge.note"></p>
           </div>
+          <div class="grid grid--1" data-list hidden></div>
           <div class="empty">
             <p class="empty__title">
               <span data-i18n="home.challenge.emptyTitle"></span>
-              <span class="empty__badge" data-i18n="home.comingSoon"></span>
             </p>
             <p class="empty__text" data-i18n="home.challenge.emptyText"></p>
           </div>
@@ -174,7 +167,6 @@
           <div class="empty">
             <p class="empty__title">
               <span data-i18n="home.games.emptyTitle"></span>
-              <span class="empty__badge" data-i18n="home.comingSoon"></span>
             </p>
             <p class="empty__text" data-i18n="home.games.emptyText"></p>
           </div>

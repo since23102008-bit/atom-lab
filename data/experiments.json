@@ -1,1 +1,154 @@
-[]
+[
+  {
+    "id": "projectile",
+    "title": {
+      "ar": "حركة المقذوفات",
+      "en": "Projectile motion"
+    },
+    "href": "pages/lab.html"
+  },
+  {
+    "id": "pendulum",
+    "title": {
+      "ar": "البندول",
+      "en": "Pendulum"
+    },
+    "href": "pages/lab.html"
+  },
+  {
+    "id": "orbit",
+    "title": {
+      "ar": "مدار كوكب",
+      "en": "Planet orbit"
+    },
+    "href": "pages/lab.html"
+  },
+  {
+    "id": "ph",
+    "title": {
+      "ar": "معايرة pH",
+      "en": "pH titration"
+    },
+    "href": "pages/lab.html"
+  },
+  {
+    "id": "lens",
+    "title": {
+      "ar": "عدسة رقيقة",
+      "en": "Thin lens"
+    },
+    "href": "pages/lab.html"
+  },
+  {
+    "id": "circuit",
+    "title": {
+      "ar": "دايرة كهربية",
+      "en": "DC circuit"
+    },
+    "href": "pages/lab.html"
+  },
+  {
+    "id": "waves",
+    "title": {
+      "ar": "تركيب الموجات",
+      "en": "Wave superposition"
+    },
+    "href": "pages/lab.html"
+  },
+  {
+    "id": "doppler",
+    "title": {
+      "ar": "تأثير دوبلر",
+      "en": "Doppler effect"
+    },
+    "href": "pages/lab.html"
+  },
+  {
+    "id": "snell",
+    "title": {
+      "ar": "انكسار الضوء (قانون سنيل)",
+      "en": "Refraction (Snell's law)"
+    },
+    "href": "pages/lab.html"
+  },
+  {
+    "id": "interference",
+    "title": {
+      "ar": "تداخل مصدرين",
+      "en": "Two-source interference"
+    },
+    "href": "pages/lab.html"
+  },
+  {
+    "id": "rc",
+    "title": {
+      "ar": "شحن مكثف (RC)",
+      "en": "RC charging"
+    },
+    "href": "pages/lab.html"
+  },
+  {
+    "id": "gas",
+    "title": {
+      "ar": "غاز مثالي (P-V-T)",
+      "en": "Ideal gas (P-V-T)"
+    },
+    "href": "pages/lab.html"
+  },
+  {
+    "id": "calorimetry",
+    "title": {
+      "ar": "الحرارة النوعية (كالوريمتري)",
+      "en": "Calorimetry"
+    },
+    "href": "pages/lab.html"
+  },
+  {
+    "id": "hydrostatic",
+    "title": {
+      "ar": "الضغط الهيدروستاتيكي",
+      "en": "Hydrostatic pressure"
+    },
+    "href": "pages/lab.html"
+  },
+  {
+    "id": "spring",
+    "title": {
+      "ar": "كتلة على نابض",
+      "en": "Mass on a spring"
+    },
+    "href": "pages/lab.html"
+  },
+  {
+    "id": "collisions",
+    "title": {
+      "ar": "تصادم في بعد واحد",
+      "en": "1D collisions"
+    },
+    "href": "pages/lab.html"
+  },
+  {
+    "id": "incline",
+    "title": {
+      "ar": "مستوى مائل باحتكاك",
+      "en": "Inclined plane with friction"
+    },
+    "href": "pages/lab.html"
+  },
+  {
+    "id": "circular",
+    "title": {
+      "ar": "حركة دائرية",
+      "en": "Circular motion"
+    },
+    "href": "pages/lab.html"
+  },
+  {
+    "id": "buoyancy",
+    "title": {
+      "ar": "قوة دفع أرشميدس",
+      "en": "Buoyancy"
+    },
+    "href": "pages/lab.html"
+  }
+]

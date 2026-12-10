@@ -23,20 +23,40 @@ class JsonDataService {
     this.settingsCache = null;
   }
 
+  /**
+   * A collection file holds either a bare array or an object with one array
+   * inside it (videos.json keeps its list under "videos"). Both shapes read
+   * the same way here, and a failed read is retried once before the caller is
+   * allowed to show an empty state.
+   */
+  async fetchJson(collection, attempt = 0) {
+    try {
+      const response = await fetch(path(`data/${collection}.json`), { cache: 'no-cache' });
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      return await response.json();
+    } catch (error) {
+      if (attempt === 0) {
+        await new Promise((resolve) => setTimeout(resolve, 400));
+        return this.fetchJson(collection, 1);
+      }
+      throw error;
+    }
+  }
+
+  static pickArray(body, collection) {
+    if (Array.isArray(body)) return body;
+    if (body && Array.isArray(body[collection])) return body[collection];
+    if (body && Array.isArray(body.items)) return body.items;
+    return [];
+  }
+
   async list(collection) {
     if (this.cache.has(collection)) return this.cache.get(collection);
 
     let items = [];
     try {
-      const response = await fetch(path(`data/${collection}.json`), {
-        cache: 'no-cache'
-      });
-      if (response.ok) {
-        const body = await response.json();
-        if (Array.isArray(body)) {
-          items = body.filter((item) => item && item.is_sample !== true);
-        }
-      }
+      const body = await this.fetchJson(collection);
+      items = JsonDataService.pickArray(body, collection).filter((item) => item && item.is_sample !== true);
     } catch {
       items = [];
     }

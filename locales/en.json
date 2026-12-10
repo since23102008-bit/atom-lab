@@ -36,32 +36,33 @@
     "videos": {
       "title": "Latest videos",
       "note": "From the ATOM LAB YouTube channel",
-      "emptyTitle": "Videos are not showing right now",
-      "emptyText": "The video list did not load. Refresh the page; if it stays empty the list is failing to load."
+      "emptyTitle": "No videos published yet",
+      "emptyText": "The first upload on the channel will appear here."
     },
     "shorts": {
       "title": "Shorts and reels",
       "note": "Short clips",
-      "emptyTitle": "Shorts are not showing right now",
-      "emptyText": "The shorts list did not load. Refresh the page."
+      "emptyTitle": "No shorts published yet",
+      "emptyText": "The first short will appear here."
     },
     "experiments": {
       "title": "Experiments",
       "note": "Simulations that run on real equations",
-      "emptyTitle": "The simulations are not showing right now",
-      "emptyText": "The simulation list did not load. Refresh the page, or open the lab page directly."
+      "emptyTitle": "No experiments added yet",
+      "emptyText": "Experiments appear here as they are ready."
     },
     "challenge": {
       "title": "Daily science challenge",
       "note": "One question a day",
-      "emptyTitle": "Today's challenge is not showing",
-      "emptyText": "The challenge takes its question from the bank, and the bank is not loading right now. Refresh the page."
+      "emptyTitle": "No question available",
+      "emptyText": "The question bank is empty right now.",
+      "play": "Play"
     },
     "games": {
       "title": "Games",
       "note": "Test yourself",
-      "emptyTitle": "The games are not showing right now",
-      "emptyText": "The question bank is not loading right now. Refresh the page, or open the games page directly."
+      "emptyTitle": "No games available yet",
+      "emptyText": "The game appears here as soon as it is ready."
     },
     "categories": {
       "title": "Science categories",
@@ -209,7 +210,7 @@
   "lab": {
     "title": "Interactive lab",
     "lead": "Simulations that run on real equations, not canned animation. Every model is checked against its own numbers before it ships.",
-    "notice": "Fifteen simulations are live: projectile motion, the pendulum, a planet orbit, a pH titration, a lens, a DC circuit, wave superposition, Doppler, refraction, interference, RC charging, an ideal gas, calorimetry, hydrostatic pressure and a spring.",
+    "notice": "Nineteen live simulations: projectile, pendulum, planet orbit, pH titration, lens, DC circuit, wave superposition, Doppler, refraction, interference, RC charging, ideal gas, calorimetry, hydrostatic pressure, spring, collisions, inclined plane, circular motion and buoyancy.",
     "projectile": {
       "title": "Projectile motion",
       "assumptions": "No air resistance unless you raise drag. Gravity is 9.81 m/s2 and the ground is flat. The dashed line is the predicted path, the pink arrow is the velocity, and the dots mark every half second."

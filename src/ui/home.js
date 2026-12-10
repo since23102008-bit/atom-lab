@@ -6,7 +6,7 @@
  */
 
 import { dataService } from '../core/dataService.js';
-import { currentLang } from '../core/i18n.js';
+import { currentLang, t } from '../core/i18n.js';
 import { path } from '../core/config.js';
 
 const SECTIONS = [
@@ -15,6 +15,14 @@ const SECTIONS = [
   { name: 'experiments', collection: 'experiments', kind: 'experiment' },
   { name: 'games', collection: 'games', kind: 'game' }
 ];
+
+/** Today's question: the same one all day, picked from the real bank by date. */
+function questionOfTheDay(questions) {
+  if (!questions.length) return null;
+  const now = new Date();
+  const dayNumber = Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86400000);
+  return questions[dayNumber % questions.length];
+}
 
 function pick(value, locale) {
   if (value && typeof value === 'object') return value[locale] || value.ar || value.en || '';
@@ -65,6 +73,48 @@ function renderCard(kind, item, locale) {
   return card;
 }
 
+async function fillChallenge() {
+  const section = document.querySelector('[data-section="challenge"]');
+  if (!section) return;
+  const list = section.querySelector('[data-list]');
+  const empty = section.querySelector('.empty');
+  if (!list || !empty) return;
+
+  const questions = (await dataService.questions()).filter((q) => q.status !== 'archived');
+  const question = questionOfTheDay(questions);
+  if (!question) {
+    empty.hidden = false;
+    list.hidden = true;
+    return;
+  }
+
+  const locale = currentLang();
+  const card = document.createElement('article');
+  card.className = 'card';
+  const heading = document.createElement('h3');
+  heading.className = 'card__title';
+  heading.textContent = pick(question.prompt, locale);
+  card.append(heading);
+
+  const options = Array.isArray(question.options) ? question.options : [];
+  if (options.length) {
+    const paragraph = document.createElement('p');
+    paragraph.className = 'card__text';
+    paragraph.textContent = options.map((option) => pick(option, locale)).join(' · ');
+    card.append(paragraph);
+  }
+
+  const link = document.createElement('a');
+  link.className = 'btn btn--secondary';
+  link.href = path('pages/games.html');
+  link.textContent = t('home.challenge.play');
+  card.append(link);
+
+  list.replaceChildren(card);
+  list.hidden = false;
+  empty.hidden = true;
+}
+
 async function fillSection({ name, collection, kind }) {
   const section = document.querySelector(`[data-section="${name}"]`);
   if (!section) return;
@@ -87,5 +137,5 @@ async function fillSection({ name, collection, kind }) {
 }
 
 export async function initHome() {
-  await Promise.all(SECTIONS.map(fillSection));
+  await Promise.all([...SECTIONS.map(fillSection), fillChallenge()]);
 }

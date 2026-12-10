@@ -1,1 +1,15 @@
-[]
+[
+  {
+    "id": "science-core",
+    "title": {
+      "ar": "تحدي العلوم",
+      "en": "Science challenge"
+    },
+    "description": {
+      "ar": "أسئلة في الفيزياء والكيمياء والفضاء والرياضيات، بمستويات صعوبة مختلفة وشرح بعد كل إجابة.",
+      "en": "Questions in physics, chemistry, space and maths, with difficulty levels and an explanation after every answer."
+    },
+    "href": "pages/games.html",
+    "questionCount": 101
+  }
+]
