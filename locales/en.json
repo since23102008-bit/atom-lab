@@ -206,7 +206,8 @@
     "backToModes": "Change mode",
     "emptyTitle": "No questions available",
     "emptyText": "The question bank is empty, or this filter matches nothing.",
-    "quit": "Exit"
+    "quit": "Exit",
+    "submit": "Submit answer"
   },
   "lab": {
     "title": "Interactive lab",

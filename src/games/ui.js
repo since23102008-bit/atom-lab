@@ -205,20 +205,68 @@ export async function initGames(root) {
 
     const options = document.createElement('div');
     options.className = 'game__options';
+    options.setAttribute('role', 'radiogroup');
+    options.setAttribute('aria-label', pick(question.prompt, locale));
+
+    const submitButton = button(t('games.submit'), 'btn btn--primary quiz-card__submit', () => {
+      if (locked || selectedIndex === null) return;
+      submit(selectedIndex);
+    });
+    submitButton.disabled = true;
+
+    let selectedIndex = null;
+
     question.options.forEach((option, index) => {
       const choice = document.createElement('button');
       choice.type = 'button';
       choice.className = 'option';
+      choice.setAttribute('role', 'radio');
+      choice.setAttribute('aria-checked', 'false');
       choice.textContent = pick(option, locale);
-      choice.addEventListener('click', () => submit(index));
+      choice.addEventListener('click', () => {
+        if (locked) return;
+        selectedIndex = index;
+        [...options.children].forEach((element, position) => {
+          const active = position === index;
+          element.classList.toggle('is-selected', active);
+          element.setAttribute('aria-checked', String(active));
+        });
+        submitButton.disabled = false;
+        submitButton.focus({ preventScroll: true });
+      });
       options.append(choice);
     });
+
+    const actions = document.createElement('div');
+    actions.className = 'quiz-card__actions';
+    actions.append(submitButton);
 
     const feedback = document.createElement('div');
     feedback.className = 'game__feedback';
     feedback.setAttribute('aria-live', 'polite');
 
-    wrap.append(meta, clockWrap, timerBar, prompt, options, feedback);
+    const live = document.createElement('p');
+    live.className = 'quiz-card__live';
+    const dot = document.createElement('span');
+    dot.className = 'quiz-card__dot';
+    dot.setAttribute('aria-hidden', 'true');
+    const modeLabel = document.createElement('span');
+    modeLabel.textContent = t(`games.modes.${selectedMode}`);
+    live.append(dot, modeLabel);
+
+    const head = document.createElement('header');
+    head.className = 'quiz-card__head';
+    head.append(prompt);
+
+    const body = document.createElement('div');
+    body.className = 'quiz-card__body';
+    body.append(meta, clockWrap, timerBar, options, actions, feedback, live);
+
+    const card = document.createElement('section');
+    card.className = 'quiz-card';
+    card.append(head, body);
+
+    wrap.append(card);
     root.replaceChildren(wrap);
     startTimer();
   }

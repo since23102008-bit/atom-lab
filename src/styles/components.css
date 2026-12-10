@@ -566,7 +566,20 @@
 .footer__grid {
   display: grid;
   gap: var(--sp-5);
-  grid-template-columns: minmax(0, 1.4fr) repeat(auto-fit, minmax(140px, 1fr));
+  /* One column on phones. A multi-column footer only appears once there is
+     room for every column at a readable width, so the brand block can never be
+     squeezed to zero and overlap the link columns. */
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.footer__grid > * {
+  min-inline-size: 0;
+}
+
+@media (min-width: 720px) {
+  .footer__grid {
+    grid-template-columns: minmax(0, 1.4fr) repeat(3, minmax(140px, 1fr));
+  }
 }
 
 .footer__brand p {
@@ -774,10 +787,22 @@
 .game__options {
   display: grid;
   gap: var(--sp-3);
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  /* Answers are a stacked list at every phone width. Two columns only once the
+     screen is wide enough that both stay comfortably tappable. */
+  grid-template-columns: minmax(0, 1fr);
+}
+
+@media (min-width: 900px) {
+  .game__options {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 .option {
+  /* Block level so the answer list stacks even if the container rule is
+     missing (an old cached stylesheet, for example). */
+  display: block;
+  inline-size: 100%;
   min-block-size: 56px;
   padding: var(--sp-3) var(--sp-4);
   text-align: start;
@@ -937,4 +962,110 @@
 .game__source a {
   color: inherit;
   text-decoration: underline;
+}
+
+/* ---------- Quiz card ---------- */
+.quiz-card {
+  background-color: var(--surface-1, #0f1a33);
+  border: 1px solid var(--border-2, rgba(245, 247, 255, 0.16));
+  border-radius: var(--r-lg, 1.25rem);
+  overflow: hidden;
+  box-shadow: 0 24px 60px rgba(4, 8, 20, 0.45);
+}
+
+.quiz-card__head {
+  background-color: var(--cyan, #00d9ff);
+  color: var(--navy-900, #080f22);
+  padding: var(--sp-4, 1rem) var(--sp-4, 1rem);
+}
+
+.quiz-card__head .game__prompt {
+  margin: 0;
+  color: inherit;
+  font-size: clamp(1.15rem, 4.4vw, 1.5rem);
+  line-height: 1.45;
+  overflow-wrap: break-word;
+}
+
+.quiz-card__body {
+  display: grid;
+  gap: var(--sp-3, 0.75rem);
+  padding: var(--sp-4, 1rem);
+}
+
+.quiz-card__body .game__meta {
+  color: var(--text-muted, rgba(245, 247, 255, 0.72));
+  font-size: var(--fs-sm, 0.9rem);
+}
+
+.quiz-card .game__options {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--sp-3, 0.75rem);
+}
+
+.quiz-card .option {
+  display: block;
+  inline-size: 100%;
+  text-align: start;
+  background-color: var(--surface-2, #16244a);
+  border: 1px solid var(--border-1, rgba(245, 247, 255, 0.12));
+  color: var(--text, #f5f7ff);
+  border-radius: var(--r-md, 0.75rem);
+  padding: var(--sp-3, 0.75rem) var(--sp-4, 1rem);
+  min-block-size: 52px;
+  overflow-wrap: break-word;
+  transition: border-color 0.15s ease, background-color 0.15s ease, transform 0.1s ease;
+}
+
+.quiz-card .option:hover:not(:disabled) {
+  border-color: var(--cyan, #00d9ff);
+  background-color: color-mix(in srgb, var(--cyan, #00d9ff) 10%, var(--surface-2, #16244a));
+}
+
+.quiz-card .option:active:not(:disabled) {
+  transform: scale(0.995);
+}
+
+.quiz-card .option.is-selected {
+  border-color: var(--cyan, #00d9ff);
+  background-color: color-mix(in srgb, var(--cyan, #00d9ff) 18%, var(--surface-2, #16244a));
+}
+
+.quiz-card__actions {
+  display: grid;
+}
+
+.quiz-card__submit {
+  inline-size: 100%;
+  min-block-size: 50px;
+  font-weight: var(--fw-bold, 700);
+}
+
+.quiz-card__submit:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.quiz-card__live {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0;
+  justify-content: center;
+  color: var(--text-muted, rgba(245, 247, 255, 0.65));
+  font-size: var(--fs-xs, 0.8rem);
+}
+
+.quiz-card__dot {
+  inline-size: 8px;
+  block-size: 8px;
+  border-radius: 50%;
+  background-color: var(--cyan, #00d9ff);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--cyan, #00d9ff) 22%, transparent);
+}
+
+[dir='rtl'] .quiz-card .option,
+[dir='rtl'] .quiz-card__head .game__prompt {
+  text-align: start;
 }
