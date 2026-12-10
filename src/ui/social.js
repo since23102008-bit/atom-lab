@@ -8,7 +8,7 @@
 import { SITE } from '../core/config.js';
 import { t } from '../core/i18n.js';
 
-const ICONS = {
+export const ICONS = {
   youtube:
     '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" width="28" height="28"><path fill="currentColor" d="M23 12s0-3.6-.46-5.33a2.78 2.78 0 0 0-1.94-1.96C18.88 4.25 12 4.25 12 4.25s-6.88 0-8.6.46A2.78 2.78 0 0 0 1.46 6.67C1 8.4 1 12 1 12s0 3.6.46 5.33a2.78 2.78 0 0 0 1.94 1.96c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-1.96C23 15.6 23 12 23 12z"/><path fill="#080f22" d="M9.75 15.02V8.98L15.5 12l-5.75 3.02z"/></svg>',
   instagram:

@@ -1069,3 +1069,84 @@
 [dir='rtl'] .quiz-card__head .game__prompt {
   text-align: start;
 }
+
+/* ---------- Video / shorts chooser ---------- */
+.chooser {
+  display: grid;
+  gap: var(--sp-4, 1rem);
+  margin-block: 1.5rem 2rem;
+}
+
+.chooser__title {
+  margin: 0;
+  font-size: clamp(1.15rem, 4vw, 1.4rem);
+}
+
+.chooser__lead,
+.chooser__empty,
+.chooser__note {
+  margin: 0;
+  color: var(--text-muted, rgba(245, 247, 255, 0.72));
+}
+
+.chooser__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--sp-3, 0.75rem);
+}
+
+@media (min-width: 620px) {
+  .chooser__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.chooser__card {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--sp-3, 0.75rem);
+  padding: var(--sp-4, 1rem);
+  border: 1px solid var(--border-2, rgba(245, 247, 255, 0.16));
+  border-radius: var(--r-md, 0.75rem);
+  background-color: var(--surface-2, #16244a);
+  color: var(--text, #f5f7ff);
+  text-decoration: none;
+}
+
+.chooser__card:hover,
+.chooser__card:focus-visible {
+  border-color: var(--cyan, #00d9ff);
+  background-color: color-mix(in srgb, var(--cyan, #00d9ff) 10%, var(--surface-2, #16244a));
+}
+
+.chooser__icon {
+  color: var(--cyan, #00d9ff);
+  display: inline-flex;
+}
+
+.chooser__text {
+  display: grid;
+  gap: 0.15rem;
+  min-inline-size: 0;
+}
+
+.chooser__name {
+  font-weight: var(--fw-bold, 700);
+}
+
+.chooser__handle {
+  color: var(--text-muted, rgba(245, 247, 255, 0.65));
+  font-size: var(--fs-sm, 0.9rem);
+  overflow-wrap: anywhere;
+}
+
+.chooser__action {
+  color: var(--cyan, #00d9ff);
+  font-weight: var(--fw-bold, 700);
+  white-space: nowrap;
+}
+
+.chooser__note {
+  font-size: var(--fs-sm, 0.9rem);
+}

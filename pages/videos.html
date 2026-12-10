@@ -29,7 +29,7 @@
           <h1 class="page-head__title" data-i18n="pages.videos.title"></h1>
           <p class="page-head__lead" data-i18n="pages.videos.lead"></p>
         </header>
-        <p class="notice" data-i18n="pages.videos.status"></p>
+        <div id="video-root" class="chooser"></div>
 
       </div>
     </main>
@@ -38,7 +38,9 @@
 
     <script type="module">
       import { boot } from '../src/core/boot.js';
-      boot();
+      import { initVideoChooser } from '../src/videos/ui.js';
+
+      boot().then(() => initVideoChooser(document.getElementById('video-root'), { kind: 'videos' }));
     </script>
   </body>
 </html>

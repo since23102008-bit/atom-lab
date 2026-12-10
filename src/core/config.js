@@ -52,10 +52,10 @@ export const SITE = {
    * empty state, never invented data. Flip these as stages land.
    */
   features: {
-    games: false,
-    lab: false,
-    videos: false,
-    shorts: false,
+    games: true,
+    lab: true,
+    videos: true,
+    shorts: true,
     library: false,
     social: true
   }

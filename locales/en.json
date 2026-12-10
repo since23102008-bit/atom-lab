@@ -253,5 +253,23 @@
       "added": "Base added",
       "equivalence": "Equivalence point"
     }
+  },
+  "videos": {
+    "open": "Open",
+    "noEmbed": "Videos play on the platform, not inside this site. Nothing is embedded and nothing is tracked here.",
+    "platform": {
+      "youtube": "YouTube",
+      "instagram": "Instagram"
+    },
+    "videos": {
+      "chooseTitle": "Where do you want to watch?",
+      "chooseLead": "Long videos live on the YouTube channel. Pick a platform and it opens there.",
+      "empty": "There is no catalogue listed on this page yet. New videos are announced on the channels, and this page will list them as they are published."
+    },
+    "shorts": {
+      "chooseTitle": "Where do you want to watch the shorts?",
+      "chooseLead": "Short clips live on the Instagram account and in the YouTube shorts tab. Pick one and it opens there.",
+      "empty": "No shorts are listed on this page yet. They go up on the channels first, and this page will list them once there are some."
+    }
   }
 }
