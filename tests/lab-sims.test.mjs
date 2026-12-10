@@ -208,3 +208,119 @@ test('doppler: the shift grows with speed and the two sides straddle the rest fr
     previous = sides.approaching;
   }
 });
+
+// ---------- Snell ----------
+import { refraction, refractedAngleDeg, speedInMedium } from '../src/lab/sims/snell/model.js';
+
+test('snell: air to glass at 30 degrees bends to the textbook angle', () => {
+  const angle = refractedAngleDeg(1, 1.5, 30);
+  assert.ok(Math.abs(angle - 19.471) < 0.01, `angle ${angle}`);
+});
+
+test('snell: no bending when the indices match', () => {
+  assert.ok(Math.abs(refractedAngleDeg(1.4, 1.4, 55) - 55) < 1e-9);
+});
+
+test('snell: the critical angle for glass to air is 41.8 degrees', () => {
+  const result = refraction({ n1: 1.5, n2: 1, angleDeg: 20 });
+  assert.ok(Math.abs(result.criticalAngleDeg - 41.81) < 0.02, `critical ${result.criticalAngleDeg}`);
+  assert.equal(result.totalInternal, false);
+});
+
+test('snell: past the critical angle the ray is trapped', () => {
+  const result = refraction({ n1: 1.5, n2: 1, angleDeg: 50 });
+  assert.equal(result.totalInternal, true);
+  assert.equal(result.theta2Deg, null);
+});
+
+test('snell: a dense medium slows light by its index', () => {
+  assert.ok(Math.abs(speedInMedium(1.5) - 199861638.7) < 1);
+});
+
+// ---------- two-source interference ----------
+import { pathDifference, intensity, fringeSpacing, orderAt } from '../src/lab/sims/interference/model.js';
+
+test('interference: the centre of the screen is bright', () => {
+  const value = intensity({ separation: 0.5e-3, distance: 2, y: 0, wavelength: 550e-9 });
+  assert.ok(Math.abs(value - 1) < 1e-9);
+});
+
+test('interference: one fringe spacing off centre is dark', () => {
+  const wavelength = 550e-9;
+  const separation = 0.5e-3;
+  const distance = 2;
+  const spacing = fringeSpacing({ separation, distance, wavelength });
+  const value = intensity({ separation, distance, y: spacing / 2, wavelength });
+  assert.ok(value < 1e-6, `value ${value}`);
+});
+
+test('interference: spacing follows λL/d', () => {
+  assert.ok(Math.abs(fringeSpacing({ separation: 1e-3, distance: 3, wavelength: 600e-9 }) - 1.8e-3) < 1e-12);
+});
+
+test('interference: the path difference at the centre is zero and grows outward', () => {
+  const args = { separation: 0.4e-3, distance: 1.5 };
+  assert.ok(pathDifference({ ...args, y: 0 }) < 1e-12);
+  assert.ok(pathDifference({ ...args, y: 2e-3 }) > pathDifference({ ...args, y: 1e-3 }));
+  assert.ok(orderAt({ ...args, y: 2e-3, wavelength: 500e-9 }) > 0);
+});
+
+// ---------- RC charging ----------
+import { charging, timeConstant, timeToFraction } from '../src/lab/sims/rc/model.js';
+
+test('rc: the time constant is RC', () => {
+  assert.ok(Math.abs(timeConstant({ resistance: 10000, capacitance: 100e-6 }) - 1) < 1e-12);
+});
+
+test('rc: one time constant reaches 63.2% of the source voltage', () => {
+  const point = charging({ emf: 10, resistance: 4700, capacitance: 220e-6, time: 4700 * 220e-6 });
+  assert.ok(Math.abs(point.fraction - (1 - Math.exp(-1))) < 1e-12);
+  assert.ok(Math.abs(point.vc - 6.321) < 0.001, `vc ${point.vc}`);
+});
+
+test('rc: the current starts at V/R and falls away', () => {
+  const tau = 4700 * 220e-6;
+  const atZero = charging({ emf: 10, resistance: 4700, capacitance: 220e-6, time: 0 });
+  const later = charging({ emf: 10, resistance: 4700, capacitance: 220e-6, time: 3 * tau });
+  assert.ok(Math.abs(atZero.current - 10 / 4700) < 1e-12);
+  assert.ok(later.current < atZero.current / 10);
+  assert.ok(later.vc > 0.94 * 10);
+});
+
+test('rc: time to 63.2% (1 - 1/e) equals the time constant', () => {
+  const tau = 2200 * 47e-6;
+  const t = timeToFraction({ resistance: 2200, capacitance: 47e-6, fraction: 1 - Math.exp(-1) });
+  assert.ok(Math.abs(t - tau) < 1e-12, `t ${t}`);
+  // 0.632 is the rounded figure, so it lands a hair short of one time constant
+  const rounded = timeToFraction({ resistance: 2200, capacitance: 47e-6, fraction: 0.632 });
+  assert.ok(rounded < tau && rounded > 0.99 * tau, `rounded ${rounded}`);
+});
+
+// ---------- ideal gas ----------
+import { pressureKPa, temperature, moles, R } from '../src/lab/sims/gas/model.js';
+
+test('gas: one mole at 273.15 K in 22.4 L is about 101.3 kPa', () => {
+  const p = pressureKPa({ moles: 1, temperature: 273.15, volumeLitres: 22.414 });
+  assert.ok(Math.abs(p - 101.3) < 0.2, `p ${p}`);
+});
+
+test('gas: halving the volume doubles the pressure at fixed temperature', () => {
+  const a = pressureKPa({ moles: 2, temperature: 300, volumeLitres: 10 });
+  const b = pressureKPa({ moles: 2, temperature: 300, volumeLitres: 5 });
+  assert.ok(Math.abs(b / a - 2) < 1e-12);
+});
+
+test('gas: doubling the temperature doubles the pressure at fixed volume', () => {
+  const a = pressureKPa({ moles: 1, temperature: 250, volumeLitres: 8 });
+  const b = pressureKPa({ moles: 1, temperature: 500, volumeLitres: 8 });
+  assert.ok(Math.abs(b / a - 2) < 1e-12);
+});
+
+test('gas: the equation inverts cleanly', () => {
+  const p = pressureKPa({ moles: 3, temperature: 400, volumeLitres: 12 });
+  const back = temperature({ moles: 3, pressurePa: p * 1000, volumeLitres: 12 });
+  assert.ok(Math.abs(back - 400) < 1e-9);
+  const n = moles({ pressurePa: p * 1000, volumeLitres: 12, temperature: 400 });
+  assert.ok(Math.abs(n - 3) < 1e-9);
+  assert.ok(Math.abs(R - 8.314462618) < 1e-12);
+});

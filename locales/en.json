@@ -207,7 +207,7 @@
   "lab": {
     "title": "Interactive lab",
     "lead": "Simulations that run on real equations, not canned animation. Every model is checked against its own numbers before it ships.",
-    "notice": "Eight simulations are live: projectile motion, the pendulum, a planet orbit, a pH titration, a thin lens, a DC circuit, wave superposition and the Doppler effect.",
+    "notice": "Twelve simulations are live: projectile motion, the pendulum, a planet orbit, a pH titration, a thin lens, a DC circuit, wave superposition, the Doppler effect, refraction, two-source interference, RC charging and an ideal gas.",
     "projectile": {
       "title": "Projectile motion",
       "assumptions": "No air resistance unless you raise drag. Gravity is 9.81 m/s2 and the ground is flat."
@@ -300,6 +300,47 @@
       "ahead": "Ahead of the source",
       "behind": "Behind the source",
       "mach": "Mach number"
+    },
+    "snell": {
+      "title": "Refraction (Snell's law)",
+      "assumptions": "A flat boundary between two media, with angles measured from the normal. Past the critical angle the light is totally internally reflected and no refracted ray exists.",
+      "n1": "Index of the first medium",
+      "n2": "Index of the second medium",
+      "angle": "Angle of incidence",
+      "incident": "Angle of incidence",
+      "refracted": "Angle of refraction",
+      "critical": "Critical angle",
+      "totalInternal": "total internal reflection, no refracted ray"
+    },
+    "interference": {
+      "title": "Two-source interference",
+      "assumptions": "Two coherent sources at one wavelength with a distant screen. The brightness is computed from the path difference at each point, not from a stripe formula.",
+      "wavelength": "Wavelength",
+      "separation": "Source separation",
+      "distance": "Screen distance",
+      "spacing": "Fringe spacing",
+      "centre": "Centre intensity",
+      "firstMax": "First bright fringe"
+    },
+    "rc": {
+      "title": "RC charging",
+      "assumptions": "A resistor and a capacitor on a fixed source, with no inductance. The time axis runs in units of the time constant τ = RC.",
+      "emf": "Source voltage",
+      "resistance": "Resistance",
+      "capacitance": "Capacitance",
+      "tau": "Time constant τ",
+      "voltage": "Capacitor voltage",
+      "current": "Current",
+      "charge": "Charge",
+      "sixtyThree": "Time to 63%"
+    },
+    "gas": {
+      "title": "Ideal gas (P-V-T)",
+      "assumptions": "An ideal gas, PV = nRT, in kelvin, litres and kilopascals. No forces between the particles and no particle volume.",
+      "moles": "Moles",
+      "temperature": "Temperature",
+      "volume": "Volume",
+      "pressure": "Pressure"
     }
   },
   "videos": {
