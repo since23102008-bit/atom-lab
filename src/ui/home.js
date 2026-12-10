@@ -141,6 +141,20 @@ async function fillSection({ name, collection, kind }) {
   empty.hidden = true;
 }
 
+function renderAll() {
+  return Promise.all([...SECTIONS.map(fillSection), fillChallenge()]);
+}
+
 export async function initHome() {
-  await Promise.all([...SECTIONS.map(fillSection), fillChallenge()]);
+  await renderAll();
+  // The cards are built by JS, so the i18n pass over the document cannot touch
+  // them: re-render them when the visitor switches language.
+  let listening = false;
+  document.addEventListener('atomlab:langchange', () => {
+    if (listening) return;
+    listening = true;
+    renderAll().finally(() => {
+      listening = false;
+    });
+  });
 }

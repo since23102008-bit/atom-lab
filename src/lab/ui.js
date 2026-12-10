@@ -11,7 +11,7 @@
  */
 
 import { t } from '../core/i18n.js';
-import { el, ltr, slider, controlsRow, createLoop, makeReadout } from './kit.js';
+import { el, ltr, slider, controlsRow, createLoop, makeReadout, stopAllLoops } from './kit.js';
 import { projectilePanel } from './panels/projectile.js';
 import { pendulumPanel } from './panels/pendulum.js';
 import { orbitPanel } from './panels/orbit.js';
@@ -136,25 +136,34 @@ function phPanel() {
 
 export function initLab(root) {
   if (!root) return;
-  root.replaceChildren(
-    projectilePanel(),
-    pendulumPanel(),
-    orbitPanel(),
-    phPanel(),
-    lensPanel(),
-    circuitPanel(),
-    wavesPanel(),
-    dopplerPanel(),
-    snellPanel(),
-    interferencePanel(),
-    rcPanel(),
-    gasPanel(),
-    calorimetryPanel(),
-    hydrostaticPanel(),
-    springPanel(),
-    collisionsPanel(),
-    inclinePanel(),
-    circularPanel(),
-    buoyancyPanel()
-  );
+  const build = () => {
+    stopAllLoops();
+    root.replaceChildren(
+      projectilePanel(),
+      pendulumPanel(),
+      orbitPanel(),
+      phPanel(),
+      lensPanel(),
+      circuitPanel(),
+      wavesPanel(),
+      dopplerPanel(),
+      snellPanel(),
+      interferencePanel(),
+      rcPanel(),
+      gasPanel(),
+      calorimetryPanel(),
+      hydrostaticPanel(),
+      springPanel(),
+      collisionsPanel(),
+      inclinePanel(),
+      circularPanel(),
+      buoyancyPanel()
+    );
+  };
+
+  build();
+
+  // Panel labels are written once at build time, so a language switch has to
+  // rebuild them; the old animation loops are stopped first.
+  document.addEventListener('atomlab:langchange', build);
 }

@@ -369,4 +369,11 @@ export async function initGames(root) {
   }
 
   renderStart();
+
+  // Mode cards and questions are built by JS, so a language switch has to
+  // rebuild the screen. A question in progress keeps its clock and answer.
+  document.addEventListener('atomlab:langchange', () => {
+    if (!session) renderStart();
+    else if (session.state.finished) renderResult();
+  });
 }

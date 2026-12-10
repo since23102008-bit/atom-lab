@@ -71,6 +71,14 @@ export function controlsRow(children) {
 }
 
 /** Shared fixed-step loop with pause and tab-visibility handling. */
+const liveLoops = new Set();
+
+/** Stop every animation loop a panel started (used when panels are rebuilt). */
+export function stopAllLoops() {
+  liveLoops.forEach((loop) => loop.stop());
+  liveLoops.clear();
+}
+
 export function createLoop(onStep, onFrame, step = 1 / 240) {
   let running = true;
   let last = performance.now();
@@ -103,7 +111,7 @@ export function createLoop(onStep, onFrame, step = 1 / 240) {
     }
   });
 
-  return {
+  const handle = {
     setRunning(value) {
       running = value;
       last = performance.now();
@@ -113,8 +121,11 @@ export function createLoop(onStep, onFrame, step = 1 / 240) {
     },
     stop() {
       cancelAnimationFrame(frame);
+      liveLoops.delete(handle);
     }
   };
+  liveLoops.add(handle);
+  return handle;
 }
 
 /**

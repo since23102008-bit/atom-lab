@@ -13,10 +13,16 @@
     /* ignore */
   }
   if (lang !== 'ar' && lang !== 'en') {
-    var list = (navigator.languages && navigator.languages.length
-      ? navigator.languages
-      : [navigator.language || 'en']).join(',').toLowerCase();
-    lang = list.indexOf('ar') > -1 ? 'ar' : 'en';
+    // Arabic first, like the rest of the site: the browser language no longer
+    // decides, because it put English in front of Arabic visitors. English is a
+    // choice (?lang=en or the toggle), and that choice is remembered above.
+    var wanted = null;
+    try {
+      wanted = new URLSearchParams(location.search).get('lang');
+    } catch (e) {
+      /* ignore */
+    }
+    lang = wanted === 'en' ? 'en' : 'ar';
   }
   root.lang = lang;
   root.dir = lang === 'ar' ? 'rtl' : 'ltr';

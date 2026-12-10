@@ -109,10 +109,10 @@ function detectLocale() {
   if (SITE.locales.includes(fromUrl)) return fromUrl;
   const saved = storage.get('lang');
   if (SITE.locales.includes(saved)) return saved;
-  const list = (navigator.languages?.length ? navigator.languages : [navigator.language || ''])
-    .join(',')
-    .toLowerCase();
-  return list.includes('ar') ? 'ar' : 'en';
+  // Arabic first: the site is written for an Arabic audience, and English is a
+  // choice the visitor makes with the toggle (or by opening ?lang=en). Guessing
+  // from the browser language put English content in front of Arabic viewers.
+  return 'ar';
 }
 
 export async function initI18n() {
