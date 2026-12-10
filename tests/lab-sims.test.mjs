@@ -91,6 +91,14 @@ test('lens: object at the focal point puts the image at infinity', () => {
   assert.equal(Number.isFinite(image.v), false);
 });
 
+test('lens: a diverging lens gives a virtual upright reduced image', () => {
+  const view = imageOf({ objectDistance: 0.3, focalLength: -0.1 });
+  assert.ok(Math.abs(view.v + 0.075) < 1e-12, `v ${view.v}`);
+  assert.ok(Math.abs(view.magnification - 0.25) < 1e-12, `m ${view.magnification}`);
+  assert.equal(view.real, false);
+  assert.equal(view.upright, true);
+});
+
 test('lens equation agrees with 1/f = 1/u + 1/v', () => {
   for (const [u, f] of [[0.3, 0.1], [0.15, 0.05], [0.6, 0.08], [0.12, 0.2]]) {
     const v = imageDistance(u, f);

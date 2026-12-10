@@ -252,7 +252,7 @@
     },
     "lens": {
       "title": "Thin lens",
-      "assumptions": "A thin converging lens in air with paraxial rays. Distances in centimetres; a virtual image is drawn dashed on the object side.",
+      "assumptions": "A thin lens in air with paraxial rays. Distances in centimetres. A virtual image is dashed on the object side, and the 2F marks show where the object sits relative to the focal point.",
       "objectDistance": "Object distance",
       "focalLength": "Focal length",
       "imageDistance": "Image distance",
@@ -262,7 +262,10 @@
       "virtual": "virtual image",
       "upright": "upright",
       "inverted": "inverted",
-      "atInfinity": "image at infinity (object on the focal point)"
+      "atInfinity": "image at infinity (object on the focal point)",
+      "type": "Lens type",
+      "converging": "Converging",
+      "diverging": "Diverging"
     },
     "circuit": {
       "title": "DC circuit",
@@ -305,7 +308,7 @@
     },
     "snell": {
       "title": "Refraction (Snell's law)",
-      "assumptions": "A flat boundary between two media, with angles measured from the normal. Past the critical angle the light is totally internally reflected and no refracted ray exists.",
+      "assumptions": "A flat boundary between two media, with angles measured from the normal. The dots travelling the rays are the light, and they slow down in the denser medium. Past the critical angle the light is totally internally reflected and no refracted ray exists.",
       "n1": "Index of the first medium",
       "n2": "Index of the second medium",
       "angle": "Angle of incidence",

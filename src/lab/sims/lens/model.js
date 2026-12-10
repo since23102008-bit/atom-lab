@@ -9,11 +9,15 @@
  * image on the object side; a negative magnification means an inverted image.
  */
 
-/** Image position and magnification for a thin converging lens. */
+/**
+ * Image position and magnification for a thin lens. f is positive for a
+ * converging lens and negative for a diverging one, which puts v negative
+ * (a virtual, upright, reduced image on the object side).
+ */
 export function imageOf({ objectDistance, focalLength }) {
   const u = objectDistance;
   const f = focalLength;
-  if (!(u > 0) || !(f > 0)) return { v: NaN, magnification: NaN, real: false, upright: false, atInfinity: false };
+  if (!(u > 0) || !f) return { v: NaN, magnification: NaN, real: false, upright: false, atInfinity: false };
 
   const inverse = 1 / f - 1 / u;
   // Object at the focal point: the outgoing rays are parallel, the image is at
