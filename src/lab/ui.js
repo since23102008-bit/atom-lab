@@ -10,8 +10,15 @@
 import { t, currentLang } from '../core/i18n.js';
 import { createProjectile } from './sims/projectile/model.js';
 import { createPendulum, smallAnglePeriod } from './sims/pendulum/model.js';
+import { createOrbit, positionAt, periodYears } from './sims/orbit/model.js';
+import { titrationCurve, pHOf } from './sims/ph/model.js';
 
 const STEP = 1 / 240; // physics step, seconds
+
+/** Wrap a number-plus-unit run so RTL text keeps it in reading order. */
+function ltr(text) {
+  return `\u2066${text}\u2069`;
+}
 
 function el(tag, className, text) {
   const node = document.createElement(tag);
@@ -20,11 +27,13 @@ function el(tag, className, text) {
   return node;
 }
 
-function slider({ label, min, max, step, value, unit, onInput }) {
+function slider({ label, min, max, step, value, unit, format, onInput }) {
+  const shown = (raw) => (format ? format(raw) : `${raw}${unit ? ` ${unit}` : ''}`);
   const wrap = el('label', 'sim__field');
   const head = el('span', 'sim__label');
   const name = el('span', '', label);
-  const out = el('output', 'sim__value', `${value}${unit ? ` ${unit}` : ''}`);
+  const out = el('output', 'sim__value', ltr(shown(value)));
+  out.dir = 'ltr';
   head.append(name, out);
 
   const input = document.createElement('input');
@@ -34,7 +43,7 @@ function slider({ label, min, max, step, value, unit, onInput }) {
   input.step = String(step);
   input.value = String(value);
   input.addEventListener('input', () => {
-    out.textContent = `${input.value}${unit ? ` ${unit}` : ''}`;
+    out.textContent = ltr(shown(input.value));
     onInput(Number(input.value));
   });
 
@@ -173,7 +182,7 @@ function projectilePanel() {
       'aria-label',
       `${t('lab.projectile.title')}: x = ${current.x.toFixed(1)} m, y = ${current.y.toFixed(1)} m`
     );
-    readout.textContent = `${t('lab.range')}: ${flight.range.toFixed(1)} m · ${t('lab.flightTime')}: ${flight.flightTime.toFixed(2)} s · ${t('lab.maxHeight')}: ${maxY.toFixed(1)} m`;
+    readout.textContent = `${t('lab.range')}: ${ltr(`${flight.range.toFixed(1)} m`)} · ${t('lab.flightTime')}: ${ltr(`${flight.flightTime.toFixed(2)} s`)} · ${t('lab.maxHeight')}: ${ltr(`${maxY.toFixed(1)} m`)}`;
   }
 
   const buttons = el('div', 'sim__buttons');
@@ -272,7 +281,7 @@ function pendulumPanel() {
       'aria-label',
       `${t('lab.pendulum.title')}: angle ${(theta * (180 / Math.PI)).toFixed(1)}°`
     );
-    readout.textContent = `${t('lab.smallAngle')}: ${ideal.toFixed(2)} s · ${t('lab.period')}: ${(pendulum.state.period ?? ideal).toFixed(2)} s`;
+    readout.textContent = `${t('lab.smallAngle')}: ${ltr(`${ideal.toFixed(2)} s`)} · ${t('lab.period')}: ${ltr(`${(pendulum.state.period ?? ideal).toFixed(2)} s`)}`;
   }
 
   const buttons = el('div', 'sim__buttons');
@@ -297,7 +306,200 @@ function pendulumPanel() {
   return card;
 }
 
+function orbitPanel() {
+  const card = el('section', 'card sim');
+  card.append(el('h2', 'card__title', t('lab.orbit.title')));
+
+  const canvas = document.createElement('canvas');
+  canvas.width = 640;
+  canvas.height = 320;
+  canvas.className = 'sim__canvas';
+  canvas.setAttribute('role', 'img');
+
+  const readout = el('p', 'sim__readout');
+  readout.setAttribute('aria-live', 'polite');
+
+  const controls = { semiMajorAxis: 1, eccentricity: 0.0167, daysPerSecond: 20 };
+  let orbit = createOrbit(controls);
+  const ctx = canvas.getContext('2d');
+
+  const reset = () => {
+    orbit = createOrbit(controls);
+    draw();
+  };
+
+  createLoop(
+    (dt) => orbit.step(dt),
+    () => draw()
+  );
+
+  function draw() {
+    const width = canvas.width;
+    const height = canvas.height;
+    const cx = width / 2;
+    const cy = height / 2;
+    const reach = controls.semiMajorAxis * (1 + controls.eccentricity);
+    const scale = (Math.min(width, height) / 2 - 18) / reach;
+
+    ctx.clearRect(0, 0, width, height);
+
+    // the ellipse, Sun at the focus
+    ctx.strokeStyle = 'rgba(245,247,255,0.28)';
+    ctx.lineWidth = 1;
+    ctx.beginPath();
+    for (let i = 0; i <= 180; i += 1) {
+      const point = positionAt((i / 180) * 2 * Math.PI, { semiMajorAxis: controls.semiMajorAxis, eccentricity: controls.eccentricity });
+      const x = cx + point.x * scale;
+      const y = cy - point.y * scale;
+      if (i === 0) ctx.moveTo(x, y);
+      else ctx.lineTo(x, y);
+    }
+    ctx.stroke();
+
+    // Sun
+    ctx.fillStyle = '#f5c542';
+    ctx.beginPath();
+    ctx.arc(cx, cy, 7, 0, Math.PI * 2);
+    ctx.fill();
+
+    // planet
+    ctx.fillStyle = '#00d9ff';
+    ctx.beginPath();
+    ctx.arc(cx + orbit.state.x * scale, cy - orbit.state.y * scale, 6, 0, Math.PI * 2);
+    ctx.fill();
+
+    const kmPerSecond = orbit.state.speed * 4.74057; // 1 AU/year
+    canvas.setAttribute(
+      'aria-label',
+      `${t('lab.orbit.title')}: r = ${orbit.state.radius.toFixed(2)} AU, v = ${kmPerSecond.toFixed(1)} km/s`
+    );
+    readout.textContent = `${t('lab.orbit.periodLabel')}: ${ltr(`${periodYears(controls.semiMajorAxis).toFixed(2)} ${t('lab.orbit.yearUnit')}`)} · r = ${ltr(`${orbit.state.radius.toFixed(2)} AU`)} · v = ${ltr(`${kmPerSecond.toFixed(1)} km/s`)}`;
+  }
+
+  const buttons = el('div', 'sim__buttons');
+  const again = el('button', 'btn btn--ghost', t('lab.reset'));
+  again.type = 'button';
+  again.addEventListener('click', reset);
+  buttons.append(again);
+
+  card.append(
+    canvas,
+    controlsRow([
+      slider({ label: t('lab.orbit.axis'), min: 0.4, max: 5, step: 0.1, value: controls.semiMajorAxis, unit: 'AU', onInput: (value) => { controls.semiMajorAxis = value; reset(); } }),
+      slider({ label: t('lab.orbit.eccentricity'), min: 0, max: 0.6, step: 0.01, value: controls.eccentricity, onInput: (value) => { controls.eccentricity = value; reset(); } }),
+      slider({ label: t('lab.orbit.speed'), min: 2, max: 120, step: 1, value: controls.daysPerSecond, unit: 'day/s', onInput: (value) => { controls.daysPerSecond = value; } })
+    ]),
+    buttons,
+    readout,
+    el('p', 'sim__note', t('lab.orbit.assumptions'))
+  );
+
+  reset();
+  return card;
+}
+
+function phPanel() {
+  const card = el('section', 'card sim');
+  card.append(el('h2', 'card__title', t('lab.ph.title')));
+
+  const canvas = document.createElement('canvas');
+  canvas.width = 640;
+  canvas.height = 320;
+  canvas.className = 'sim__canvas';
+  canvas.setAttribute('role', 'img');
+
+  const readout = el('p', 'sim__readout');
+  readout.setAttribute('aria-live', 'polite');
+
+  const controls = { acidConcentration: 0.1, ka: 1.8e-5, baseConcentration: 0.1 };
+  let curve = titrationCurve({ acidConcentration: controls.acidConcentration, ka: controls.ka, baseConcentration: controls.baseConcentration });
+  let markerMl = 0;
+  const ctx = canvas.getContext('2d');
+
+  const recompute = () => {
+    curve = titrationCurve({ acidConcentration: controls.acidConcentration, ka: controls.ka, baseConcentration: controls.baseConcentration });
+    markerMl = Math.min(markerMl, curve.equivalenceMl * 1.6);
+    draw();
+  };
+
+  function draw() {
+    const width = canvas.width;
+    const height = canvas.height;
+    const pad = 34;
+    const maxMl = curve.equivalenceMl * 1.6;
+    const xOf = (ml) => pad + (ml / maxMl) * (width - pad * 2);
+    const yOf = (pH) => height - pad - (pH / 14) * (height - pad * 2);
+
+    ctx.clearRect(0, 0, width, height);
+
+    // axes
+    ctx.strokeStyle = 'rgba(245,247,255,0.3)';
+    ctx.lineWidth = 1;
+    ctx.beginPath();
+    ctx.moveTo(pad, pad);
+    ctx.lineTo(pad, height - pad);
+    ctx.lineTo(width - pad, height - pad);
+    ctx.stroke();
+
+    // neutral line
+    ctx.strokeStyle = 'rgba(245,247,255,0.18)';
+    ctx.setLineDash([4, 6]);
+    ctx.beginPath();
+    ctx.moveTo(pad, yOf(7));
+    ctx.lineTo(width - pad, yOf(7));
+    ctx.stroke();
+    ctx.setLineDash([]);
+
+    // curve
+    ctx.strokeStyle = '#00d9ff';
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    curve.points.forEach((point, index) => {
+      const x = xOf(point.baseMl);
+      const y = yOf(point.pH);
+      if (index === 0) ctx.moveTo(x, y);
+      else ctx.lineTo(x, y);
+    });
+    ctx.stroke();
+
+    // equivalence marker
+    ctx.strokeStyle = 'rgba(239,92,168,0.7)';
+    ctx.beginPath();
+    ctx.moveTo(xOf(curve.equivalenceMl), pad);
+    ctx.lineTo(xOf(curve.equivalenceMl), height - pad);
+    ctx.stroke();
+
+    // current reading
+    const at = pHOf({
+      ca: (0.025 * controls.acidConcentration) / ((0.025 + markerMl / 1000)),
+      ka: controls.ka,
+      cb: ((markerMl / 1000) * controls.baseConcentration) / (0.025 + markerMl / 1000)
+    });
+    ctx.fillStyle = '#f5c542';
+    ctx.beginPath();
+    ctx.arc(xOf(markerMl), yOf(at), 6, 0, Math.PI * 2);
+    ctx.fill();
+
+    canvas.setAttribute('aria-label', `${t('lab.ph.title')}: pH ${at.toFixed(2)}`);
+    readout.textContent = `${ltr(`pH = ${at.toFixed(2)}`)} · ${t('lab.ph.equivalence')}:\u200F ${ltr(`${curve.equivalenceMl.toFixed(1)} mL`)}`;
+  }
+
+  card.append(
+    canvas,
+    controlsRow([
+      slider({ label: t('lab.ph.acid'), min: 0.01, max: 0.5, step: 0.01, value: controls.acidConcentration, unit: 'M', onInput: (value) => { controls.acidConcentration = value; recompute(); } }),
+      slider({ label: t('lab.ph.ka'), min: 1.0e-6, max: 1.0e-3, step: 1.0e-6, value: controls.ka, format: (raw) => Number(raw).toExponential(1), onInput: (value) => { controls.ka = value; recompute(); } }),
+      slider({ label: t('lab.ph.added'), min: 0, max: 40, step: 0.5, value: 0, unit: 'mL', onInput: (value) => { markerMl = value; draw(); } })
+    ]),
+    readout,
+    el('p', 'sim__note', t('lab.ph.assumptions'))
+  );
+
+  recompute();
+  return card;
+}
+
 export function initLab(root) {
   if (!root) return;
-  root.replaceChildren(projectilePanel(), pendulumPanel());
+  root.replaceChildren(projectilePanel(), pendulumPanel(), orbitPanel(), phPanel());
 }

@@ -212,7 +212,7 @@
   "lab": {
     "title": "Interactive lab",
     "lead": "Simulations that run on real equations, not canned animation. Every model is checked against its own numbers before it ships.",
-    "notice": "Two simulations are live: projectile motion and the pendulum. Planet orbits and a pH meter are next.",
+    "notice": "Four simulations are live: projectile motion, the pendulum, a planet orbit and a pH titration.",
     "projectile": {
       "title": "Projectile motion",
       "assumptions": "No air resistance unless you raise drag. Gravity is 9.81 m/s2 and the ground is flat."
@@ -235,6 +235,23 @@
     "flightTime": "Flight time",
     "maxHeight": "Peak height",
     "period": "Measured period",
-    "smallAngle": "Small-angle period"
+    "smallAngle": "Small-angle period",
+    "orbit": {
+      "title": "Planet orbit",
+      "assumptions": "Kepler ellipse with the Sun at a focus. Distances in AU, speeds converted to km/s. Start at perihelion.",
+      "axis": "Semi-major axis",
+      "eccentricity": "Eccentricity",
+      "speed": "Time per second",
+      "periodLabel": "Orbital period",
+      "yearUnit": "yr"
+    },
+    "ph": {
+      "title": "pH titration",
+      "assumptions": "Weak monoprotic acid titrated with a strong base at 25 °C. The curve comes from the charge balance, not from a lookup table.",
+      "acid": "Acid concentration",
+      "ka": "Acid strength (Ka)",
+      "added": "Base added",
+      "equivalence": "Equivalence point"
+    }
   }
 }
