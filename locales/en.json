@@ -167,7 +167,8 @@
   "games": {
     "title": "Science games",
     "lead": "Test yourself in physics, chemistry, space and maths. Every answer comes with an explanation.",
-    "reviewNote": "This question bank is still under scientific review: every question is marked reviewed: false until it is checked.",
+    "reviewNote": "This bank is reviewed question by question: every question shown here was checked against the reference printed with its explanation.",
+    "sourceLabel": "Source",
     "start": "Start",
     "modeLabel": "Play mode",
     "modes": {

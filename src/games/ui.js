@@ -254,12 +254,32 @@ export async function initGames(root) {
     explanation.className = 'game__explanation';
     explanation.textContent = pick(question?.explanation, locale);
 
+    // Only a question the owner actually checked against a reference carries a
+    // source line, so the label never claims a review that did not happen.
+    const sourceLine = document.createElement('p');
+    sourceLine.className = 'game__source';
+    if (question?.reviewed && question.source) {
+      const label = document.createElement('span');
+      label.textContent = `${t('games.sourceLabel')}: `;
+      sourceLine.append(label);
+      if (question.reference) {
+        const link = document.createElement('a');
+        link.href = question.reference;
+        link.rel = 'noopener noreferrer nofollow';
+        link.target = '_blank';
+        link.textContent = question.source;
+        sourceLine.append(link);
+      } else {
+        sourceLine.append(document.createTextNode(question.source));
+      }
+    }
+
     const next = button(result.finished ? t('games.finish') : t('games.next'), 'btn btn--primary', () => {
       if (result.finished) renderResult();
       else renderQuestion();
     });
 
-    feedback.replaceChildren(status, explanation, next);
+    feedback.replaceChildren(status, explanation, sourceLine, next);
     next.focus();
   }
 

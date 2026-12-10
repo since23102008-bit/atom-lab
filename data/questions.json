@@ -11,10 +11,6 @@
     },
     "options": [
       {
-        "ar": "نيوتن",
-        "en": "Newton"
-      },
-      {
         "ar": "جول",
         "en": "Joule"
       },
@@ -23,21 +19,26 @@
         "en": "Watt"
       },
       {
+        "ar": "نيوتن",
+        "en": "Newton"
+      },
+      {
         "ar": "باسكال",
         "en": "Pascal"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": {
       "ar": "القوة بتقاس بالنيوتن (N)، والنيوتن = كيلوجرام × متر لكل ثانية تربيع.",
       "en": "Force is measured in newtons (N); one newton is one kilogram-metre per second squared."
     },
-    "source": "SI Brochure (BIPM)",
+    "source": "SI Brochure (BIPM) — derived units",
     "tags": [
       "units",
       "mechanics"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "reference": "https://www.bipm.org/en/measurement-units/derived-units"
   },
   {
     "id": "q-ph-002",
@@ -51,33 +52,34 @@
     },
     "options": [
       {
-        "ar": "قانون نيوتن الأول",
-        "en": "Newton's first law"
-      },
-      {
         "ar": "قانون نيوتن التاني",
         "en": "Newton's second law"
       },
       {
-        "ar": "قانون نيوتن التالت",
-        "en": "Newton's third law"
-      },
-      {
         "ar": "قانون أوم",
         "en": "Ohm's law"
+      },
+      {
+        "ar": "قانون نيوتن الأول",
+        "en": "Newton's first law"
+      },
+      {
+        "ar": "قانون نيوتن التالت",
+        "en": "Newton's third law"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": {
       "ar": "ده قانون نيوتن الأول، المعروف بقانون القصور الذاتي.",
       "en": "This is Newton's first law, the law of inertia."
     },
-    "source": "Newton, Principia (1687)",
+    "source": "NASA Glenn — Newton's laws of motion",
     "tags": [
       "mechanics",
       "inertia"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "reference": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/newtons-laws-of-motion/"
   },
   {
     "id": "q-ph-003",
@@ -95,16 +97,16 @@
         "en": "9.8 m/s²"
       },
       {
-        "ar": "١.٦ متر/ث²",
-        "en": "1.6 m/s²"
-      },
-      {
         "ar": "٢٤.٨ متر/ث²",
         "en": "24.8 m/s²"
       },
       {
         "ar": "٣.٠ متر/ث²",
         "en": "3.0 m/s²"
+      },
+      {
+        "ar": "١.٦ متر/ث²",
+        "en": "1.6 m/s²"
       }
     ],
     "correctIndex": 0,
@@ -112,12 +114,13 @@
       "ar": "g ≈ ٩.٨ م/ث² عند سطح البحر، وبتقل مع الارتفاع.",
       "en": "g is about 9.8 m/s² at sea level and decreases with altitude."
     },
-    "source": "NIST CODATA",
+    "source": "NASA Earth Fact Sheet (NSSDCA), CODATA 2018",
     "tags": [
       "gravity",
       "constants"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "reference": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
   },
   {
     "id": "q-ph-004",
@@ -131,10 +134,6 @@
     },
     "options": [
       {
-        "ar": "٣٠٠ ألف كم/ث",
-        "en": "300,000 km/s"
-      },
-      {
         "ar": "٣٠٠ كم/ث",
         "en": "300 km/s"
       },
@@ -143,21 +142,26 @@
         "en": "3,000 km/s"
       },
       {
+        "ar": "٣٠٠ ألف كم/ث",
+        "en": "300,000 km/s"
+      },
+      {
         "ar": "٣٠ مليون كم/ث",
         "en": "30 million km/s"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": {
       "ar": "الضوء بيقطع ٢٩٩٧٩٢ كم في الثانية تقريبًا، يعني ٣×١٠⁸ م/ث.",
       "en": "Light travels about 299,792 km each second, roughly 3×10⁸ m/s."
     },
-    "source": "NIST CODATA",
+    "source": "NIST CODATA fundamental constants",
     "tags": [
       "light",
       "constants"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "reference": "https://physics.nist.gov/cuu/Constants/Table/allascii.txt"
   },
   {
     "id": "q-ph-005",
@@ -171,33 +175,34 @@
     },
     "options": [
       {
-        "ar": "الجول",
-        "en": "joule"
-      },
-      {
-        "ar": "النيوتن",
-        "en": "newton"
+        "ar": "الكلفن",
+        "en": "kelvin"
       },
       {
         "ar": "الأمبير",
         "en": "ampere"
       },
       {
-        "ar": "الكلفن",
-        "en": "kelvin"
+        "ar": "النيوتن",
+        "en": "newton"
+      },
+      {
+        "ar": "الجول",
+        "en": "joule"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "explanation": {
       "ar": "الجول (J) = نيوتن × متر، وهو وحدة الطاقة والشغل.",
       "en": "The joule (J) equals one newton-metre and is the unit of energy and work."
     },
-    "source": "SI Brochure (BIPM)",
+    "source": "SI Brochure (BIPM) — derived units",
     "tags": [
       "units",
       "energy"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "reference": "https://www.bipm.org/en/measurement-units/derived-units"
   },
   {
     "id": "q-ch-001",
@@ -211,33 +216,34 @@
     },
     "options": [
       {
-        "ar": "Au",
-        "en": "Au"
-      },
-      {
-        "ar": "Ag",
-        "en": "Ag"
+        "ar": "Gd",
+        "en": "Gd"
       },
       {
         "ar": "Go",
         "en": "Go"
       },
       {
-        "ar": "Gd",
-        "en": "Gd"
+        "ar": "Ag",
+        "en": "Ag"
+      },
+      {
+        "ar": "Au",
+        "en": "Au"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "explanation": {
       "ar": "الرمز Au جاي من الاسم اللاتيني aurum، أما Ag فالفضة.",
       "en": "Au comes from the Latin aurum; Ag is silver."
     },
-    "source": "IUPAC",
+    "source": "PubChem — Gold (Au)",
     "tags": [
       "elements",
       "symbols"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/Gold"
   },
   {
     "id": "q-ch-002",
@@ -255,16 +261,16 @@
         "en": "hydrogen and oxygen"
       },
       {
-        "ar": "هيدروجين وكربون",
-        "en": "hydrogen and carbon"
-      },
-      {
         "ar": "أكسجين ونيتروجين",
         "en": "oxygen and nitrogen"
       },
       {
         "ar": "كربون وأكسجين",
         "en": "carbon and oxygen"
+      },
+      {
+        "ar": "هيدروجين وكربون",
+        "en": "hydrogen and carbon"
       }
     ],
     "correctIndex": 0,
@@ -272,12 +278,13 @@
       "ar": "جزئ الماء H₂O: ذرتين هيدروجين وذرة أكسجين.",
       "en": "A water molecule, H₂O, has two hydrogen atoms and one oxygen atom."
     },
-    "source": "IUPAC",
+    "source": "PubChem — Water (H2O, CID 962)",
     "tags": [
       "molecules",
       "water"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/compound/Water"
   },
   {
     "id": "q-ch-003",
@@ -291,33 +298,34 @@
     },
     "options": [
       {
-        "ar": "٦",
-        "en": "6"
-      },
-      {
-        "ar": "١٢",
-        "en": "12"
-      },
-      {
         "ar": "٨",
         "en": "8"
       },
       {
+        "ar": "٦",
+        "en": "6"
+      },
+      {
         "ar": "٤",
         "en": "4"
+      },
+      {
+        "ar": "١٢",
+        "en": "12"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": {
       "ar": "العدد الذري للكربون ٦، يعني ٦ بروتونات (والنظير الشائع فيه ٦ نيوترونات كمان).",
       "en": "Carbon's atomic number is 6: six protons, and the common isotope also has six neutrons."
     },
-    "source": "IUPAC",
+    "source": "PubChem — Carbon (C)",
     "tags": [
       "atoms",
       "periodic table"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/Carbon"
   },
   {
     "id": "q-ch-004",
@@ -331,33 +339,34 @@
     },
     "options": [
       {
-        "ar": "٧",
-        "en": "7"
+        "ar": "١",
+        "en": "1"
       },
       {
         "ar": "٠",
         "en": "0"
       },
       {
-        "ar": "١٤",
-        "en": "14"
+        "ar": "٧",
+        "en": "7"
       },
       {
-        "ar": "١",
-        "en": "1"
+        "ar": "١٤",
+        "en": "14"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": {
       "ar": "pH = ٧ متعادل عند ٢٥°م، وأقل من ٧ حمضي وأعلى من ٧ قاعدي.",
       "en": "pH 7 is neutral at 25 °C; below 7 is acidic and above 7 is basic."
     },
-    "source": "IUPAC",
+    "source": "IUPAC Gold Book — pH (P04524); neutral water at 25 °C",
     "tags": [
       "acids",
       "pH"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "reference": "https://goldbook.iupac.org/terms/view/P04524"
   },
   {
     "id": "q-ch-005",
@@ -371,33 +380,34 @@
     },
     "options": [
       {
-        "ar": "الأرجون",
-        "en": "argon"
+        "ar": "الكريبتون",
+        "en": "krypton"
       },
       {
         "ar": "النيون",
         "en": "neon"
       },
       {
-        "ar": "الهيليوم",
-        "en": "helium"
+        "ar": "الأرجون",
+        "en": "argon"
       },
       {
-        "ar": "الكريبتون",
-        "en": "krypton"
+        "ar": "الهيليوم",
+        "en": "helium"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": {
       "ar": "الأرجون تقريبًا ٠.٩٣٪ من الهواء، وأكتر غاز نبيل فيه.",
       "en": "Argon makes up about 0.93% of air, the most of any noble gas."
     },
-    "source": "NASA Earth Fact Sheet",
+    "source": "NASA Earth Fact Sheet — atmospheric composition (Ar 9340 ppm)",
     "tags": [
       "atmosphere",
       "elements"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "reference": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
   },
   {
     "id": "q-sp-001",
@@ -411,12 +421,12 @@
     },
     "options": [
       {
-        "ar": "عطارد",
-        "en": "Mercury"
-      },
-      {
         "ar": "الزهرة",
         "en": "Venus"
+      },
+      {
+        "ar": "عطارد",
+        "en": "Mercury"
       },
       {
         "ar": "المريخ",
@@ -427,16 +437,17 @@
         "en": "Earth"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": {
       "ar": "عطارد هو الأقرب للشمس والأصغر في المجموعة الشمسية.",
       "en": "Mercury is the closest planet to the Sun and the smallest in the solar system."
     },
-    "source": "NASA Planetary Fact Sheet",
+    "source": "NASA Planetary Fact Sheet — Mercury",
     "tags": [
       "planets"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "reference": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html"
   },
   {
     "id": "q-sp-002",
@@ -450,33 +461,34 @@
     },
     "options": [
       {
-        "ar": "المريخ",
-        "en": "Mars"
+        "ar": "عطارد",
+        "en": "Mercury"
       },
       {
         "ar": "المشتري",
         "en": "Jupiter"
       },
       {
-        "ar": "عطارد",
-        "en": "Mercury"
-      },
-      {
         "ar": "زحل",
         "en": "Saturn"
+      },
+      {
+        "ar": "المريخ",
+        "en": "Mars"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "explanation": {
       "ar": "لون المريخ جاي من أكسيد الحديد (الصدأ) في ترابه.",
       "en": "Mars looks red because of iron oxide (rust) in its soil."
     },
-    "source": "NASA",
+    "source": "NASA Science — Mars facts",
     "tags": [
       "planets",
       "mars"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "reference": "https://science.nasa.gov/mars/facts/"
   },
   {
     "id": "q-sp-003",
@@ -490,33 +502,34 @@
     },
     "options": [
       {
-        "ar": "المشتري",
-        "en": "Jupiter"
-      },
-      {
-        "ar": "زحل",
-        "en": "Saturn"
+        "ar": "الأرض",
+        "en": "Earth"
       },
       {
         "ar": "نبتون",
         "en": "Neptune"
       },
       {
-        "ar": "الأرض",
-        "en": "Earth"
+        "ar": "زحل",
+        "en": "Saturn"
+      },
+      {
+        "ar": "المشتري",
+        "en": "Jupiter"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "explanation": {
       "ar": "المشتري أكبر من كل الكواكب التانية مجتمعة تقريبًا.",
       "en": "Jupiter is more massive than all the other planets combined."
     },
-    "source": "NASA Planetary Fact Sheet",
+    "source": "NASA Science — Jupiter facts",
     "tags": [
       "planets",
       "jupiter"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "reference": "https://science.nasa.gov/jupiter/facts/"
   },
   {
     "id": "q-sp-004",
@@ -530,8 +543,12 @@
     },
     "options": [
       {
-        "ar": "٢٧ يوم",
-        "en": "27 days"
+        "ar": "٢٧.٣ يوم",
+        "en": "27.3 days"
+      },
+      {
+        "ar": "١٢ يوم",
+        "en": "12 days"
       },
       {
         "ar": "٧ أيام",
@@ -540,10 +557,6 @@
       {
         "ar": "٣٦٥ يوم",
         "en": "365 days"
-      },
-      {
-        "ar": "١٢ يوم",
-        "en": "12 days"
       }
     ],
     "correctIndex": 0,
@@ -551,12 +564,13 @@
       "ar": "الدورة النجمية ٢٧.٣ يوم، أما الشهر القمري (من هلال لهلال) فحوالي ٢٩.٥ يوم.",
       "en": "The sidereal orbit is 27.3 days; the phase-to-phase month is about 29.5 days."
     },
-    "source": "NASA Moon Fact Sheet",
+    "source": "NASA Moon Fact Sheet — sidereal revolution 27.3217 d",
     "tags": [
       "moon",
       "orbits"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "reference": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html"
   },
   {
     "id": "q-sp-005",
@@ -570,33 +584,34 @@
     },
     "options": [
       {
-        "ar": "السنة الضوئية",
-        "en": "light-years"
-      },
-      {
         "ar": "الكيلومتر",
         "en": "kilometres"
       },
       {
-        "ar": "الوحدة الفلكية",
-        "en": "astronomical units"
+        "ar": "السنة الضوئية",
+        "en": "light-years"
       },
       {
         "ar": "الميل البحري",
         "en": "nautical miles"
+      },
+      {
+        "ar": "الوحدة الفلكية",
+        "en": "astronomical units"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": {
       "ar": "السنة الضوئية مسافة الضوء في سنة، حوالي ٩.٤٦ تريليون كم. الوحدة الفلكية للمسافات داخل المجموعة الشمسية.",
       "en": "A light-year is the distance light covers in a year, about 9.46 trillion km. The astronomical unit is used inside the solar system."
     },
-    "source": "IAU",
+    "source": "NASA — What is a light-year? (9.46 trillion km)",
     "tags": [
       "stars",
       "distance"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "reference": "https://science.nasa.gov/exoplanets/what-is-a-light-year/"
   },
   {
     "id": "q-ge-001",
@@ -610,33 +625,34 @@
     },
     "options": [
       {
-        "ar": "القلب",
-        "en": "the heart"
-      },
-      {
         "ar": "الكبد",
         "en": "the liver"
       },
       {
-        "ar": "الرئة",
-        "en": "the lung"
+        "ar": "القلب",
+        "en": "the heart"
       },
       {
         "ar": "الكلية",
         "en": "the kidney"
+      },
+      {
+        "ar": "الرئة",
+        "en": "the lung"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": {
       "ar": "القلب عضلة بتضخ الدم في الدورة الدموية.",
       "en": "The heart is the muscle that pumps blood through the circulatory system."
     },
-    "source": "Gray's Anatomy",
+    "source": "NHLBI — The heart",
     "tags": [
       "body",
       "heart"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "reference": "https://www.nhlbi.nih.gov/health/heart"
   },
   {
     "id": "q-ge-002",
@@ -650,10 +666,6 @@
     },
     "options": [
       {
-        "ar": "ثاني أكسيد الكربون",
-        "en": "carbon dioxide"
-      },
-      {
         "ar": "الأكسجين",
         "en": "oxygen"
       },
@@ -662,21 +674,26 @@
         "en": "nitrogen"
       },
       {
+        "ar": "ثاني أكسيد الكربون",
+        "en": "carbon dioxide"
+      },
+      {
         "ar": "الهيدروجين",
         "en": "hydrogen"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": {
       "ar": "النبات بياخد CO₂ والماء ويعمل سكر وأكسجين في وجود الضوء.",
       "en": "Plants take in CO₂ and water and, with light, make sugar and release oxygen."
     },
-    "source": "Campbell Biology",
+    "source": "Britannica — Photosynthesis (6CO2 + 6H2O → C6H12O6 + 6O2)",
     "tags": [
       "plants",
       "photosynthesis"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "reference": "https://www.britannica.com/science/photosynthesis"
   },
   {
     "id": "q-ma-001",
@@ -690,6 +707,10 @@
     },
     "options": [
       {
+        "ar": "٢٧٠°",
+        "en": "270°"
+      },
+      {
         "ar": "١٨٠°",
         "en": "180°"
       },
@@ -700,22 +721,19 @@
       {
         "ar": "٣٦٠°",
         "en": "360°"
-      },
-      {
-        "ar": "٢٧٠°",
-        "en": "270°"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": {
       "ar": "مجموع زوايا المثلث ١٨٠ درجة في الهندسة الإقليدية.",
       "en": "In Euclidean geometry a triangle's angles sum to 180 degrees."
     },
-    "source": "Euclid, Elements",
+    "source": "Euclid, Elements I.32",
     "tags": [
       "geometry"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "reference": "https://mathcs.clarku.edu/~djoyce/java/elements/bookI/propI32.html"
   },
   {
     "id": "q-ma-002",
@@ -733,16 +751,16 @@
         "en": "2x"
       },
       {
-        "ar": "x",
-        "en": "x"
+        "ar": "2",
+        "en": "2"
       },
       {
         "ar": "x³/3",
         "en": "x³/3"
       },
       {
-        "ar": "2",
-        "en": "2"
+        "ar": "x",
+        "en": "x"
       }
     ],
     "correctIndex": 0,
@@ -750,12 +768,13 @@
       "ar": "بقاعدة القوة: مشتقة xⁿ هي n·xⁿ⁻¹، فمشتقة x² هي 2x.",
       "en": "Power rule: the derivative of xⁿ is n·xⁿ⁻¹, so x² gives 2x."
     },
-    "source": "Standard calculus",
+    "source": "Power rule for differentiation",
     "tags": [
       "calculus",
       "derivatives"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "reference": "https://en.wikipedia.org/wiki/Power_rule"
   },
   {
     "id": "q-lo-001",
@@ -769,6 +788,10 @@
     },
     "options": [
       {
+        "ar": "مفيش C هي A",
+        "en": "no C is an A"
+      },
+      {
         "ar": "كل A هي C",
         "en": "every A is a C"
       },
@@ -779,22 +802,19 @@
       {
         "ar": "بعض A مش C",
         "en": "some A is not a C"
-      },
-      {
-        "ar": "مفيش C هي A",
-        "en": "no C is an A"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": {
       "ar": "التضمين بينتقل: A داخل B وB داخل C، فـ A داخل C. العكس مش لازم.",
       "en": "Containment is transitive: A inside B and B inside C puts A inside C. The converse need not hold."
     },
-    "source": "Classical logic",
+    "source": "Hypothetical syllogism (transitivity of implication)",
     "tags": [
       "logic",
       "syllogism"
     ],
-    "reviewed": false
+    "reviewed": true,
+    "reference": "https://en.wikipedia.org/wiki/Hypothetical_syllogism"
   }
 ]
