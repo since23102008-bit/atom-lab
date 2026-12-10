@@ -1308,5 +1308,620 @@
     "game": "science-core",
     "type": "mcq",
     "reviewed": true
+  },
+  {
+    "id": "q-sp-011",
+    "game": "science-core",
+    "category": "space",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "ar": "حسب أرقام NASA، أي كوكب عنده أكبر عدد أقمار مؤكدة؟",
+      "en": "According to NASA’s fact sheets, which planet has the most confirmed moons?"
+    },
+    "options": [
+      {
+        "ar": "زحل",
+        "en": "Saturn"
+      },
+      {
+        "ar": "المشتري",
+        "en": "Jupiter"
+      },
+      {
+        "ar": "الزهرة",
+        "en": "Venus"
+      },
+      {
+        "ar": "الأرض",
+        "en": "Earth"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ar": "زحل عنده ٢٧٤ قمر مؤكد في ورقة NASA، والمشتري ٩٥. الأرقام دي بتتغير كل شوية مع الاكتشافات الجديدة.",
+      "en": "Saturn has 274 confirmed moons in the NASA fact sheet, against 95 for Jupiter. These counts change as new moons are found."
+    },
+    "source": "NASA Saturn Fact Sheet (NSSDCA)",
+    "reference": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/saturnfact.html",
+    "tags": [
+      "planets",
+      "moons"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-sp-012",
+    "game": "science-core",
+    "category": "space",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": {
+      "ar": "طول اليوم على المشتري (زمن الدورة حول نفسه) حوالي كام ساعة؟",
+      "en": "How long is a day on Jupiter, roughly?"
+    },
+    "options": [
+      {
+        "ar": "حوالي ٢٤ ساعة",
+        "en": "About 24 hours"
+      },
+      {
+        "ar": "حوالي ١٠ ساعات",
+        "en": "About 10 hours"
+      },
+      {
+        "ar": "حوالي ٤٠ ساعة",
+        "en": "About 40 hours"
+      },
+      {
+        "ar": "حوالي ٥ ساعات",
+        "en": "About 5 hours"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ar": "المشتري بيلف حول نفسه في ٩.٩٢٥ ساعة بس، رغم إنه أكبر كوكب. عشان كده عنده أقصر يوم في المجموعة الشمسية.",
+      "en": "Jupiter spins once in 9.925 hours despite being the largest planet, which gives it the shortest day in the solar system."
+    },
+    "source": "NASA Jupiter Fact Sheet (NSSDCA)",
+    "reference": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html",
+    "tags": [
+      "planets",
+      "rotation"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-sp-013",
+    "game": "science-core",
+    "category": "space",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "ar": "جاذبية سطح الزهرة بالنسبة لجاذبية الأرض حوالي كام؟",
+      "en": "Venus surface gravity compared with Earth’s is about what?"
+    },
+    "options": [
+      {
+        "ar": "٢.٥ مرة جاذبية الأرض",
+        "en": "2.5 times Earth’s"
+      },
+      {
+        "ar": "٤٠٪ من جاذبية الأرض",
+        "en": "40% of Earth’s"
+      },
+      {
+        "ar": "٥٠٪ من جاذبية الأرض",
+        "en": "50% of Earth’s"
+      },
+      {
+        "ar": "٩٠٪ من جاذبية الأرض",
+        "en": "90% of Earth’s"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ar": "الزهرة ٨.٨٧ م/ث² والأرض ٩.٨٢، يعني حوالي ٩٠٪. قريبة من الأرض في الحجم والجاذبية، لكن الجو مختلف تمامًا.",
+      "en": "Venus is 8.87 m/s² against Earth’s 9.82, about 90%. Similar in size and gravity, completely different atmosphere."
+    },
+    "source": "NASA Venus Fact Sheet (NSSDCA)",
+    "reference": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html",
+    "tags": [
+      "planets",
+      "gravity"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-sp-014",
+    "game": "science-core",
+    "category": "space",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": {
+      "ar": "كام قمر طبيعي حوالين الزهرة؟",
+      "en": "How many natural moons does Venus have?"
+    },
+    "options": [
+      {
+        "ar": "أربعة",
+        "en": "Four"
+      },
+      {
+        "ar": "اثنين",
+        "en": "Two"
+      },
+      {
+        "ar": "ولا واحد",
+        "en": "None"
+      },
+      {
+        "ar": "واحد",
+        "en": "One"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ar": "الزهرة مفيش حواليها أقمار خالص، وعطارد كمان. أرقام الأقمار بتتغير مع الاكتشافات، لكن صفر للزهرة رقم ثابت في ورقة NASA.",
+      "en": "Venus has no moons at all, and neither does Mercury. Moon counts change with discoveries, but zero for Venus is fixed in the NASA sheet."
+    },
+    "source": "NASA Venus Fact Sheet (NSSDCA)",
+    "reference": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html",
+    "tags": [
+      "planets",
+      "moons"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-sp-015",
+    "game": "science-core",
+    "category": "space",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": {
+      "ar": "متوسط كثافة زحل حوالي ٦٨٧ كجم/م³. ده معناه إيه؟",
+      "en": "Saturn’s mean density is about 687 kg/m³. What does that mean?"
+    },
+    "options": [
+      {
+        "ar": "أعلى من كثافة الحديد",
+        "en": "Denser than iron"
+      },
+      {
+        "ar": "زي كثافة الهوا بالظبط",
+        "en": "Exactly the density of air"
+      },
+      {
+        "ar": "أقل من كثافة الهوا",
+        "en": "Less dense than air"
+      },
+      {
+        "ar": "أقل من كثافة الماء، فلو فيه حوض ماء ضخم كان عايم",
+        "en": "Less than water’s density, so it would float in a big enough ocean"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ar": "كثافة الماء ١٠٠٠ كجم/م³، وزحل ٦٨٧، فهو أخف من الماء. الرقم ده متوسط للكوكب كله، ومعناه إنه غازي في معظمه.",
+      "en": "Water is 1,000 kg/m³ and Saturn is 687, so it is less dense than water. That figure is an average for the whole planet, which is mostly gas."
+    },
+    "source": "NASA Saturn Fact Sheet (NSSDCA)",
+    "reference": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/saturnfact.html",
+    "tags": [
+      "planets",
+      "density"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-sp-016",
+    "game": "science-core",
+    "category": "space",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "ar": "متوسط كثافة الأرض حوالي كام؟",
+      "en": "What is Earth’s mean density, roughly?"
+    },
+    "options": [
+      {
+        "ar": "١٣٢٦ كجم/م³",
+        "en": "1,326 kg/m³"
+      },
+      {
+        "ar": "١٠٠٠ كجم/م³",
+        "en": "1,000 kg/m³"
+      },
+      {
+        "ar": "٦٨٧ كجم/م³",
+        "en": "687 kg/m³"
+      },
+      {
+        "ar": "٥٥١٣ كجم/م³",
+        "en": "5,513 kg/m³"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ar": "الأرض ٥٥١٣ كجم/م³، أعلى كثافة من أي كوكب في المجموعة الشمسية، لأنها صخرية وليها لب معدني.",
+      "en": "Earth is 5,513 kg/m³, the densest planet in the solar system, because it is rocky with a metal core."
+    },
+    "source": "NASA Earth Fact Sheet (NSSDCA)",
+    "reference": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html",
+    "tags": [
+      "planets",
+      "density"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-sp-017",
+    "game": "science-core",
+    "category": "space",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "ar": "كتلة المشتري تعادل حوالي كام مرة كتلة الأرض؟",
+      "en": "Jupiter’s mass is about how many Earth masses?"
+    },
+    "options": [
+      {
+        "ar": "حوالي ١٠ مرات",
+        "en": "About 10 times"
+      },
+      {
+        "ar": "حوالي ٣١٨ مرة",
+        "en": "About 318 times"
+      },
+      {
+        "ar": "حوالي ١٠٠٠ مرة",
+        "en": "About 1,000 times"
+      },
+      {
+        "ar": "حوالي ٣٠ مرة",
+        "en": "About 30 times"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ar": "المشتري ١٨٩٨×١٠²⁴ كجم والأرض ٥.٩٧×١٠²⁴، يعني حوالي ٣١٨ مرة. ومع كده الشمس أكبر منه بحوالي ألف مرة.",
+      "en": "Jupiter is 1,898×10²⁴ kg and Earth 5.97×10²⁴, so about 318 Earth masses. The Sun is still about a thousand times heavier than Jupiter."
+    },
+    "source": "NASA Jupiter Fact Sheet (NSSDCA)",
+    "reference": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html",
+    "tags": [
+      "planets",
+      "mass"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-ph-007",
+    "game": "science-core",
+    "category": "physics",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": {
+      "ar": "لو جسم أ اثر بقوة على جسم ب، إيه اللي بيحصل للجسم ب؟",
+      "en": "If object A pushes object B, what does B do?"
+    },
+    "options": [
+      {
+        "ar": "بيأثر على أ بقوة مساوية ومعاكسة في الاتجاه",
+        "en": "It pushes back on A with an equal force in the opposite direction"
+      },
+      {
+        "ar": "بيأثر بقوة أصغر دايمًا",
+        "en": "It always pushes with a smaller force"
+      },
+      {
+        "ar": "ما بيأثرش على أ خالص",
+        "en": "It exerts nothing on A"
+      },
+      {
+        "ar": "بيأثر بقوة أكبر لو كان أثقل",
+        "en": "It pushes harder if it is heavier"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ar": "ده قانون نيوتن التالت: لكل فعل رد فعل مساوي ومعاكس. القوتين متساويتين في المقدار، لكن تأثيرهم بيختلف لو الكتلة مختلفة.",
+      "en": "That is Newton’s third law: every action has an equal and opposite reaction. The forces are equal in size; what they do differs when the masses differ."
+    },
+    "source": "NASA Glenn — Newton’s laws of motion",
+    "reference": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/newtons-laws-of-motion/",
+    "tags": [
+      "mechanics",
+      "newton"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-ph-008",
+    "game": "science-core",
+    "category": "physics",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "ar": "مقاومة ٤ أوم وجهد ١٢ فولت. التيار كام؟",
+      "en": "A 4 Ω resistor with 12 V across it carries how much current?"
+    },
+    "options": [
+      {
+        "ar": "٤٨ أمبير",
+        "en": "48 A"
+      },
+      {
+        "ar": "١٢ أمبير",
+        "en": "12 A"
+      },
+      {
+        "ar": "٣ أمبير",
+        "en": "3 A"
+      },
+      {
+        "ar": "٠.٣٣ أمبير",
+        "en": "0.33 A"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ar": "قانون أوم: التيار = الجهد ÷ المقاومة = ١٢ ÷ ٤ = ٣ أمبير. الرقم ٤٨ هو الجهد × المقاومة، وده مش قانون أوم.",
+      "en": "Ohm’s law: current = voltage ÷ resistance = 12 ÷ 4 = 3 A. The 48 option multiplies instead of dividing."
+    },
+    "source": "Ohm’s law (current, voltage, resistance)",
+    "reference": "https://en.wikipedia.org/wiki/Ohm%27s_law",
+    "tags": [
+      "electricity",
+      "ohm"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-ph-009",
+    "game": "science-core",
+    "category": "physics",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": {
+      "ar": "وحدة قياس المقاومة الكهربية هي؟",
+      "en": "What is the SI unit of electrical resistance?"
+    },
+    "options": [
+      {
+        "ar": "الأوم",
+        "en": "The ohm"
+      },
+      {
+        "ar": "الواط",
+        "en": "The watt"
+      },
+      {
+        "ar": "الأمبير",
+        "en": "The ampere"
+      },
+      {
+        "ar": "الفولت",
+        "en": "The volt"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ar": "المقاومة بالأوم (Ω)، والجهد بالفولت، والتيار بالأمبير. الواط وحدة قدرة مش مقاومة.",
+      "en": "Resistance is the ohm (Ω), voltage the volt, current the ampere. The watt is power, not resistance."
+    },
+    "source": "Ohm’s law (current, voltage, resistance)",
+    "reference": "https://en.wikipedia.org/wiki/Ohm%27s_law",
+    "tags": [
+      "electricity",
+      "units"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-ph-010",
+    "game": "science-core",
+    "category": "physics",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "ar": "جسم سقط من السكون لمدة ثانية واحدة قرب سطح الأرض. المسافة اللي قطعها حوالي كام؟",
+      "en": "An object dropped from rest falls for one second near Earth’s surface. How far does it fall, roughly?"
+    },
+    "options": [
+      {
+        "ar": "حوالي ٩.٨ متر",
+        "en": "About 9.8 m"
+      },
+      {
+        "ar": "حوالي ١ متر",
+        "en": "About 1 m"
+      },
+      {
+        "ar": "حوالي ٢٠ متر",
+        "en": "About 20 m"
+      },
+      {
+        "ar": "حوالي ٤.٩ متر",
+        "en": "About 4.9 m"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ar": "المسافة = ½ × التسارع × الزمن² = ½ × ٩.٨ × ١ = ٤.٩ متر. الرقم ٩.٨ هو التسارع بالمتر/ث² مش المسافة.",
+      "en": "Distance = ½ × acceleration × time² = ½ × 9.8 × 1 = 4.9 m. The 9.8 option is the acceleration, not the distance."
+    },
+    "source": "NASA Earth Fact Sheet (NSSDCA)",
+    "reference": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html",
+    "tags": [
+      "mechanics",
+      "free-fall"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-ma-005",
+    "game": "science-core",
+    "category": "math",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "ar": "مثلث قائم ضلعاه ٥ و١٢. الوتر كام؟",
+      "en": "A right triangle has legs 5 and 12. How long is the hypotenuse?"
+    },
+    "options": [
+      {
+        "ar": "١٤٤",
+        "en": "144"
+      },
+      {
+        "ar": "٦٠",
+        "en": "60"
+      },
+      {
+        "ar": "١٣",
+        "en": "13"
+      },
+      {
+        "ar": "١٧",
+        "en": "17"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ar": "٥² + ١٢² = ٢٥ + ١٤٤ = ١٦٩، والجزر التربيعي ١٣. الرقم ١٤٤ هو مربع الضلع التاني لوحده.",
+      "en": "5² + 12² = 25 + 144 = 169, and the square root is 13. The 144 option is the square of one leg alone."
+    },
+    "source": "Euclid, Elements I.47 (Pythagorean theorem)",
+    "reference": "https://mathcs.clarku.edu/~djoyce/java/elements/bookI/propI47.html",
+    "tags": [
+      "geometry",
+      "triangles"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-ma-006",
+    "game": "science-core",
+    "category": "math",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "ar": "مشتقة x⁴ بالنسبة لـ x هي؟",
+      "en": "What is the derivative of x⁴?"
+    },
+    "options": [
+      {
+        "ar": "x³",
+        "en": "x³"
+      },
+      {
+        "ar": "4x⁴",
+        "en": "4x⁴"
+      },
+      {
+        "ar": "x⁵/5",
+        "en": "x⁵/5"
+      },
+      {
+        "ar": "4x³",
+        "en": "4x³"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ar": "بقاعدة القوة: المشتقة n·xⁿ⁻¹، فـ 4x³. الاختيار x⁵/5 هو التكامل.",
+      "en": "By the power rule the derivative is n·xⁿ⁻¹, so 4x³. The x⁵/5 option is the integral."
+    },
+    "source": "Power rule for differentiation",
+    "reference": "https://en.wikipedia.org/wiki/Power_rule",
+    "tags": [
+      "calculus",
+      "derivatives"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-ch-010",
+    "game": "science-core",
+    "category": "chemistry",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "ar": "العدد الذري للذهب كام؟",
+      "en": "What is the atomic number of gold?"
+    },
+    "options": [
+      {
+        "ar": "١٩٧",
+        "en": "197"
+      },
+      {
+        "ar": "٧٩",
+        "en": "79"
+      },
+      {
+        "ar": "٢٦",
+        "en": "26"
+      },
+      {
+        "ar": "٤٧",
+        "en": "47"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ar": "الذهب Au عدده الذري ٧٩، والرقم ١٩٧ هو العدد الكتلي للنظير الشائع.",
+      "en": "Gold is Au with atomic number 79; 197 is the mass number of its common isotope."
+    },
+    "source": "PubChem — Gold (Au)",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/Gold",
+    "tags": [
+      "elements",
+      "atomic-number"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-ch-011",
+    "game": "science-core",
+    "category": "chemistry",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": {
+      "ar": "الصوديوم بينتمي لأي مجموعة في الجدول الدوري؟",
+      "en": "Which group of the periodic table does sodium belong to?"
+    },
+    "options": [
+      {
+        "ar": "الهالوجينات",
+        "en": "The halogens"
+      },
+      {
+        "ar": "الغازات النبيلة",
+        "en": "The noble gases"
+      },
+      {
+        "ar": "الفلزات القلوية",
+        "en": "The alkali metals"
+      },
+      {
+        "ar": "الفلزات الانتقالية",
+        "en": "The transition metals"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ar": "الصوديوم فلز قلوي، زي الليثيوم والبوتاسيوم. بيتفاعل بشدة مع الماء، وده اللي بيخليه مختلف عن الغازات النبيلة المستقرة.",
+      "en": "Sodium is an alkali metal, like lithium and potassium. It reacts vigorously with water, unlike the stable noble gases."
+    },
+    "source": "PubChem — Sodium (Na)",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/Sodium",
+    "tags": [
+      "elements",
+      "periodic-table"
+    ],
+    "reviewed": true
   }
 ]
