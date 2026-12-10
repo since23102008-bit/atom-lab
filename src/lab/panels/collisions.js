@@ -20,7 +20,7 @@ export function collisionsPanel() {
   let v2 = c.u2;
   let hit = false;
 
-  const halfWidth = (m) => 0.22 + m * 0.06;
+  const halfWidth = (m) => 0.32 + m * 0.1;
 
   const reset = () => {
     x1 = 2;
@@ -41,7 +41,7 @@ export function collisionsPanel() {
         v2 = out.v2;
         hit = true;
       }
-      if (x1 < -1.2 || x2 > WORLD + 1.2) reset();
+      if (x1 < halfWidth(c.m1) * 0.2 || x2 > WORLD - halfWidth(c.m2) * 0.2) reset();
     },
     () => draw()
   );
@@ -88,7 +88,7 @@ export function collisionsPanel() {
         ctx.strokeRect(cx - w / 2, floorY - bh, w, bh);
       }
       ctx.fillStyle = '#0f1a33';
-      ctx.font = '13px system-ui, sans-serif';
+      ctx.font = '14px system-ui, sans-serif';
       ctx.textAlign = 'center';
       ctx.fillText(`${b.m.toFixed(1)} kg`, cx, floorY - bh / 2 + 5);
 
@@ -97,17 +97,21 @@ export function collisionsPanel() {
       if (len > 4) {
         const dir = Math.sign(b.v);
         const y = floorY - bh - 22;
+        const tip = Math.max(10, Math.min(W - 10, cx + dir * len));
+        const reach = Math.abs(tip - cx);
         ctx.strokeStyle = b.stroke;
         ctx.fillStyle = b.stroke;
         ctx.lineWidth = 2.4;
-        ctx.beginPath(); ctx.moveTo(cx, y); ctx.lineTo(cx + dir * len, y); ctx.stroke();
+        ctx.beginPath(); ctx.moveTo(cx, y); ctx.lineTo(tip, y); ctx.stroke();
         ctx.beginPath();
-        ctx.moveTo(cx + dir * (len + 9), y);
-        ctx.lineTo(cx + dir * (len - 4), y - 6);
-        ctx.lineTo(cx + dir * (len - 4), y + 6);
+        ctx.moveTo(tip + dir * 9, y);
+        ctx.lineTo(tip - dir * 4, y - 6);
+        ctx.lineTo(tip - dir * 4, y + 6);
         ctx.fill();
         ctx.font = '12px system-ui, sans-serif';
-        ctx.fillText(`${Math.abs(b.v).toFixed(2)} m/s`, cx + dir * (len / 2), y - 10);
+        ctx.textAlign = dir > 0 ? 'right' : 'left';
+        ctx.fillText(`${Math.abs(b.v).toFixed(2)} m/s`, cx - dir * 10, y - 10);
+        ctx.textAlign = 'center';
       }
       ctx.textAlign = 'left';
     }

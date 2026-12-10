@@ -102,8 +102,8 @@ export function buoyancyPanel() {
 
     // verdict
     ctx.fillStyle = floating ? 'rgba(0,217,255,0.9)' : 'rgba(245,197,66,0.9)';
-    ctx.font = '13px system-ui, sans-serif';
-    ctx.fillText(floating ? t('lab.buoyancy.floats') : t('lab.buoyancy.sinks'), 24, 28);
+    ctx.font = '600 17px system-ui, sans-serif';
+    ctx.fillText(floating ? t('lab.buoyancy.floats') : t('lab.buoyancy.sinks'), 24, H - 14);
     ctx.fillStyle = 'rgba(245,247,255,0.55)';
     ctx.font = '12px system-ui, sans-serif';
     ctx.textAlign = 'right';

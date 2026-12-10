@@ -114,8 +114,8 @@ export function inclinePanel() {
 
     // status note in the corner
     ctx.fillStyle = sliding ? 'rgba(0,217,255,0.9)' : 'rgba(245,197,66,0.9)';
-    ctx.font = '13px system-ui, sans-serif';
-    ctx.fillText(sliding ? t('lab.incline.moving') : t('lab.incline.holding'), 24, 28);
+    ctx.font = '600 17px system-ui, sans-serif';
+    ctx.fillText(sliding ? t('lab.incline.moving') : t('lab.incline.holding'), 24, H - 16);
 
     canvas.setAttribute('aria-label', `${t('lab.incline.title')}: ${c.angle} degrees, mu ${c.mu}`);
     readout.textContent =
