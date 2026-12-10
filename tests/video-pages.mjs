@@ -58,10 +58,13 @@ try {
       links: [...document.querySelectorAll('.chooser__card')].map((a) => ({ href: a.href, name: a.querySelector('.chooser__name')?.textContent, handle: a.querySelector('.chooser__handle')?.textContent })),
       empty: document.querySelector('.chooser__empty')?.textContent?.slice(0, 50),
       note: document.querySelector('.chooser__note')?.textContent?.slice(0, 40),
+      listItems: document.querySelectorAll('.videolist__item').length,
+      firstTitle: document.querySelector('.videolist__title')?.textContent,
       iframes: document.querySelectorAll('iframe').length,
       overflowX: document.documentElement.scrollWidth - window.innerWidth
     }))()`);
     if (info.links.length !== 2) problems.push(`${page}: expected 2 channel links, found ${info.links.length}`);
+    if (info.listItems < 1) problems.push(`${page}: no videos listed`);
     if (info.iframes !== 0) problems.push(`${page}: ${info.iframes} iframe(s) on the page`);
     if (info.overflowX > 0) problems.push(`${page}: horizontal overflow ${info.overflowX}px`);
     results[page] = info;

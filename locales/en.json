@@ -269,8 +269,12 @@
     "shorts": {
       "chooseTitle": "Where do you want to watch the shorts?",
       "chooseLead": "Short clips live on the Instagram account and in the YouTube shorts tab. Pick one and it opens there.",
-      "empty": "No shorts are listed on this page yet. They go up on the channels first, and this page will list them once there are some."
-    }
+      "empty": "No shorts are listed on this page yet. They go up on the channels first, and this page will list them once there are some.",
+      "listTitle": "Latest shorts"
+    },
+    "listTitle": "Latest from the channel",
+    "instagramNote": "Instagram has no public feed, so Instagram entries are added by hand from the admin panel. If none are listed, the account link above is the way to see them.",
+    "shortBadge": "Short"
   },
   "library": {
     "intro": "Articles with their sources listed. Every claim here can be checked against the reference under it.",

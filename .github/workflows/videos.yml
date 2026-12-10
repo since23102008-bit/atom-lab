@@ -1,0 +1,31 @@
+name: Update videos from YouTube
+
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Fetch the channel feed
+        run: node scripts/fetch-videos.mjs
+      - name: Commit if the list changed
+        run: |
+          git config user.name "atom-lab bot"
+          git config user.email "bot@atomlab.local"
+          if git diff --quiet -- data/videos.json; then
+            echo "No change."
+            exit 0
+          fi
+          git add data/videos.json
+          git commit -m "Update the video list from the channel feed"
+          git push
