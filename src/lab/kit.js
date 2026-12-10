@@ -117,6 +117,37 @@ export function createLoop(onStep, onFrame, step = 1 / 240) {
   };
 }
 
+/**
+ * A readout made of separate items. Each "label: value" piece becomes its own
+ * box, so right-to-left labels and left-to-right numbers never reorder each
+ * other across the line. Panels keep assigning one string joined with " · ".
+ */
+export function makeReadout() {
+  const node = el('div', 'sim__readout');
+  node.setAttribute('aria-live', 'polite');
+  Object.defineProperty(node, 'textContent', {
+    configurable: true,
+    set(value) {
+      const parts = String(value).split(' · ').filter(Boolean);
+      const same = node.children.length === parts.length;
+      if (!same) node.replaceChildren(...parts.map(() => el('span', 'sim__item')));
+      parts.forEach((part, i) => {
+        const item = node.children[i];
+        if (item.dataset.v === part) return;
+        item.dataset.v = part;
+        item.textContent = part;
+        // A piece with no Arabic in it is a left-to-right value: force the
+        // direction so "r = 1.30 AU" keeps its order inside a right-to-left line.
+        item.dir = /[\u0600-\u06FF]/.test(part) ? 'auto' : 'ltr';
+      });
+    },
+    get() {
+      return [...node.children].map((c) => c.dataset.v).join(' · ');
+    }
+  });
+  return node;
+}
+
 /** Canvas + readout scaffolding every panel shares. */
 export function canvasPanel({ title, width = 640, height = 320 }) {
   const card = el('section', 'card sim');
@@ -128,8 +159,7 @@ export function canvasPanel({ title, width = 640, height = 320 }) {
   canvas.className = 'sim__canvas';
   canvas.setAttribute('role', 'img');
 
-  const readout = el('p', 'sim__readout');
-  readout.setAttribute('aria-live', 'polite');
+  const readout = makeReadout();
 
   const ctx = canvas.getContext('2d');
   ctx.direction = 'ltr';

@@ -11,10 +11,10 @@
  */
 
 import { t } from '../core/i18n.js';
-import { el, ltr, slider, controlsRow, createLoop } from './kit.js';
+import { el, ltr, slider, controlsRow, createLoop, makeReadout } from './kit.js';
 import { projectilePanel } from './panels/projectile.js';
-import { createPendulum, smallAnglePeriod } from './sims/pendulum/model.js';
-import { createOrbit, positionAt, periodYears } from './sims/orbit/model.js';
+import { pendulumPanel } from './panels/pendulum.js';
+import { orbitPanel } from './panels/orbit.js';
 import { titrationCurve, pHOf } from './sims/ph/model.js';
 import { lensPanel } from './panels/lens.js';
 import { circuitPanel } from './panels/circuit.js';
@@ -30,184 +30,6 @@ import { springPanel } from './panels/spring.js';
 
 const STEP = 1 / 240; // physics step, seconds
 
-function pendulumPanel() {
-  const card = el('section', 'card sim');
-  card.append(el('h2', 'card__title', t('lab.pendulum.title')));
-
-  const canvas = document.createElement('canvas');
-  canvas.width = 640;
-  canvas.height = 320;
-  canvas.className = 'sim__canvas';
-  canvas.setAttribute('role', 'img');
-
-  const readout = el('p', 'sim__readout');
-  readout.setAttribute('aria-live', 'polite');
-
-  const controls = { length: 1, amplitude: 20, damping: 0 };
-  let pendulum = createPendulum({ length: controls.length, amplitudeDeg: controls.amplitude, damping: controls.damping });
-  const ctx = canvas.getContext('2d');
-
-  const reset = () => {
-    pendulum = createPendulum({ length: controls.length, amplitudeDeg: controls.amplitude, damping: controls.damping });
-    draw();
-  };
-
-  createLoop(
-    (dt) => pendulum.step(dt),
-    () => draw()
-  );
-
-  function draw() {
-    const width = canvas.width;
-    const height = canvas.height;
-    const pivotX = width / 2;
-    const pivotY = 40;
-    const scale = (height - pivotY - 30) / 2; // 2 m pivot-to-bottom
-    const theta = pendulum.state.theta;
-    const bobX = pivotX + Math.sin(theta) * controls.length * scale;
-    const bobY = pivotY + Math.cos(theta) * controls.length * scale;
-
-    ctx.clearRect(0, 0, width, height);
-
-    ctx.strokeStyle = 'rgba(245,247,255,0.35)';
-    ctx.lineWidth = 2;
-    ctx.beginPath();
-    ctx.moveTo(pivotX, pivotY);
-    ctx.lineTo(bobX, bobY);
-    ctx.stroke();
-
-    ctx.fillStyle = '#ef5ca8';
-    ctx.beginPath();
-    ctx.arc(bobX, bobY, 12, 0, Math.PI * 2);
-    ctx.fill();
-
-    ctx.fillStyle = 'rgba(245,247,255,0.6)';
-    ctx.beginPath();
-    ctx.arc(pivotX, pivotY, 5, 0, Math.PI * 2);
-    ctx.fill();
-
-    const ideal = smallAnglePeriod(controls.length);
-    canvas.setAttribute(
-      'aria-label',
-      `${t('lab.pendulum.title')}: angle ${(theta * (180 / Math.PI)).toFixed(1)}°`
-    );
-    readout.textContent = `${t('lab.smallAngle')}: ${ltr(`${ideal.toFixed(2)} s`)} · ${t('lab.period')}: ${ltr(`${(pendulum.state.period ?? ideal).toFixed(2)} s`)}`;
-  }
-
-  const buttons = el('div', 'sim__buttons');
-  const again = el('button', 'btn btn--ghost', t('lab.reset'));
-  again.type = 'button';
-  again.addEventListener('click', reset);
-  buttons.append(again);
-
-  card.append(
-    canvas,
-    controlsRow([
-      slider({ label: t('lab.length'), min: 0.2, max: 2, step: 0.05, value: controls.length, unit: 'm', onInput: (value) => { controls.length = value; reset(); } }),
-      slider({ label: t('lab.amplitude'), min: 2, max: 80, step: 1, value: controls.amplitude, unit: '°', onInput: (value) => { controls.amplitude = value; reset(); } }),
-      slider({ label: t('lab.damping'), min: 0, max: 0.6, step: 0.05, value: controls.damping, onInput: (value) => { controls.damping = value; reset(); } })
-    ]),
-    buttons,
-    readout,
-    el('p', 'sim__note', t('lab.pendulum.assumptions'))
-  );
-
-  reset();
-  return card;
-}
-
-function orbitPanel() {
-  const card = el('section', 'card sim');
-  card.append(el('h2', 'card__title', t('lab.orbit.title')));
-
-  const canvas = document.createElement('canvas');
-  canvas.width = 640;
-  canvas.height = 320;
-  canvas.className = 'sim__canvas';
-  canvas.setAttribute('role', 'img');
-
-  const readout = el('p', 'sim__readout');
-  readout.setAttribute('aria-live', 'polite');
-
-  const controls = { semiMajorAxis: 1, eccentricity: 0.0167, daysPerSecond: 20 };
-  let orbit = createOrbit(controls);
-  const ctx = canvas.getContext('2d');
-
-  const reset = () => {
-    orbit = createOrbit(controls);
-    draw();
-  };
-
-  createLoop(
-    (dt) => orbit.step(dt),
-    () => draw()
-  );
-
-  function draw() {
-    const width = canvas.width;
-    const height = canvas.height;
-    const cx = width / 2;
-    const cy = height / 2;
-    const reach = controls.semiMajorAxis * (1 + controls.eccentricity);
-    const scale = (Math.min(width, height) / 2 - 18) / reach;
-
-    ctx.clearRect(0, 0, width, height);
-
-    // the ellipse, Sun at the focus
-    ctx.strokeStyle = 'rgba(245,247,255,0.28)';
-    ctx.lineWidth = 1;
-    ctx.beginPath();
-    for (let i = 0; i <= 180; i += 1) {
-      const point = positionAt((i / 180) * 2 * Math.PI, { semiMajorAxis: controls.semiMajorAxis, eccentricity: controls.eccentricity });
-      const x = cx + point.x * scale;
-      const y = cy - point.y * scale;
-      if (i === 0) ctx.moveTo(x, y);
-      else ctx.lineTo(x, y);
-    }
-    ctx.stroke();
-
-    // Sun
-    ctx.fillStyle = '#f5c542';
-    ctx.beginPath();
-    ctx.arc(cx, cy, 7, 0, Math.PI * 2);
-    ctx.fill();
-
-    // planet
-    ctx.fillStyle = '#00d9ff';
-    ctx.beginPath();
-    ctx.arc(cx + orbit.state.x * scale, cy - orbit.state.y * scale, 6, 0, Math.PI * 2);
-    ctx.fill();
-
-    const kmPerSecond = orbit.state.speed * 4.74057; // 1 AU/year
-    canvas.setAttribute(
-      'aria-label',
-      `${t('lab.orbit.title')}: r = ${orbit.state.radius.toFixed(2)} AU, v = ${kmPerSecond.toFixed(1)} km/s`
-    );
-    readout.textContent = `${t('lab.orbit.periodLabel')}: ${ltr(`${periodYears(controls.semiMajorAxis).toFixed(2)} ${t('lab.orbit.yearUnit')}`)} · r = ${ltr(`${orbit.state.radius.toFixed(2)} AU`)} · v = ${ltr(`${kmPerSecond.toFixed(1)} km/s`)}`;
-  }
-
-  const buttons = el('div', 'sim__buttons');
-  const again = el('button', 'btn btn--ghost', t('lab.reset'));
-  again.type = 'button';
-  again.addEventListener('click', reset);
-  buttons.append(again);
-
-  card.append(
-    canvas,
-    controlsRow([
-      slider({ label: t('lab.orbit.axis'), min: 0.4, max: 5, step: 0.1, value: controls.semiMajorAxis, unit: 'AU', onInput: (value) => { controls.semiMajorAxis = value; reset(); } }),
-      slider({ label: t('lab.orbit.eccentricity'), min: 0, max: 0.6, step: 0.01, value: controls.eccentricity, onInput: (value) => { controls.eccentricity = value; reset(); } }),
-      slider({ label: t('lab.orbit.speed'), min: 2, max: 120, step: 1, value: controls.daysPerSecond, unit: 'day/s', onInput: (value) => { controls.daysPerSecond = value; } })
-    ]),
-    buttons,
-    readout,
-    el('p', 'sim__note', t('lab.orbit.assumptions'))
-  );
-
-  reset();
-  return card;
-}
-
 function phPanel() {
   const card = el('section', 'card sim');
   card.append(el('h2', 'card__title', t('lab.ph.title')));
@@ -218,8 +40,7 @@ function phPanel() {
   canvas.className = 'sim__canvas';
   canvas.setAttribute('role', 'img');
 
-  const readout = el('p', 'sim__readout');
-  readout.setAttribute('aria-live', 'polite');
+  const readout = makeReadout();
 
   const controls = { acidConcentration: 0.1, ka: 1.8e-5, baseConcentration: 0.1 };
   let curve = titrationCurve({ acidConcentration: controls.acidConcentration, ka: controls.ka, baseConcentration: controls.baseConcentration });

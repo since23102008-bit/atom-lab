@@ -1416,3 +1416,16 @@
   color: var(--cyan, #00d9ff);
   white-space: nowrap;
 }
+
+/* Readout: one box per "label: value" so mixed-direction text never reorders across the line */
+.sim__readout {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.1rem;
+}
+
+.sim__item {
+  unicode-bidi: isolate;
+  overflow-wrap: anywhere;
+  font-variant-numeric: tabular-nums;
+}
