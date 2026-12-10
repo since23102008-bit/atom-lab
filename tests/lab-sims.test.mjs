@@ -324,3 +324,47 @@ test('gas: the equation inverts cleanly', () => {
   assert.ok(Math.abs(n - 3) < 1e-9);
   assert.ok(Math.abs(R - 8.314462618) < 1e-12);
 });
+
+// ---------- calorimetry ----------
+import { finalTemperature, heatTransferred, SPECIFIC_HEAT } from '../src/lab/sims/calorimetry/model.js';
+test('calorimetry: equal water masses at 20 and 80 C meet at 50 C', () => {
+  const w = SPECIFIC_HEAT.water;
+  assert.ok(Math.abs(finalTemperature({ m1: 1, c1: w, t1: 80, m2: 1, c2: w, t2: 20 }) - 50) < 1e-9);
+});
+test('calorimetry: heat lost equals heat gained', () => {
+  const p = { m1: 0.2, c1: SPECIFIC_HEAT.copper, t1: 90, m2: 0.5, c2: SPECIFIC_HEAT.water, t2: 20 };
+  const tf = finalTemperature(p);
+  const lost = p.m1 * p.c1 * (p.t1 - tf);
+  const gained = p.m2 * p.c2 * (tf - p.t2);
+  assert.ok(Math.abs(lost - gained) < 1e-9);
+  assert.ok(Math.abs(heatTransferred(p) - lost) < 1e-9);
+  assert.ok(tf > p.t2 && tf < p.t1);
+});
+
+// ---------- hydrostatic ----------
+import { absolutePressure, gaugePressure, depthForAtmospheres, ATMOSPHERE } from '../src/lab/sims/hydrostatic/model.js';
+test('hydrostatic: about 10 m of water adds one atmosphere', () => {
+  const extra = gaugePressure({ density: 1000, depth: 10.33 });
+  assert.ok(Math.abs(extra - ATMOSPHERE) / ATMOSPHERE < 0.01, `extra ${extra}`);
+});
+test('hydrostatic: zero depth is the surface pressure and depth inverts', () => {
+  assert.equal(absolutePressure({ density: 1000, depth: 0 }), ATMOSPHERE);
+  const d = depthForAtmospheres({ density: 1000, atmospheres: 2 });
+  assert.ok(Math.abs(absolutePressure({ density: 1000, depth: d }) - 2 * ATMOSPHERE) < 1e-6);
+});
+
+// ---------- spring ----------
+import { period as springPeriod, displacement, velocity as springVelocity, totalEnergy } from '../src/lab/sims/spring/model.js';
+test('spring: T = 2π√(m/k)', () => {
+  assert.ok(Math.abs(springPeriod({ k: 4, m: 1 }) - Math.PI) < 1e-12);
+});
+test('spring: x repeats after one period and energy is conserved', () => {
+  const p = { k: 20, m: 0.5, amplitude: 0.1 };
+  const T = springPeriod(p);
+  assert.ok(Math.abs(displacement({ ...p, time: T }) - p.amplitude) < 1e-12);
+  const e = (time) => 0.5 * p.k * displacement({ ...p, time }) ** 2 + 0.5 * p.m * springVelocity({ ...p, time }) ** 2;
+  for (const time of [0, 0.13, 0.4, 0.77]) assert.ok(Math.abs(e(time) - totalEnergy(p)) < 1e-12);
+});
+test('spring: four times the stiffness halves the period', () => {
+  assert.ok(Math.abs(springPeriod({ k: 40, m: 1 }) / springPeriod({ k: 10, m: 1 }) - 0.5) < 1e-12);
+});

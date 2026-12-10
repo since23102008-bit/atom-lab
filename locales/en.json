@@ -207,7 +207,7 @@
   "lab": {
     "title": "Interactive lab",
     "lead": "Simulations that run on real equations, not canned animation. Every model is checked against its own numbers before it ships.",
-    "notice": "Twelve simulations are live: projectile motion, the pendulum, a planet orbit, a pH titration, a thin lens, a DC circuit, wave superposition, the Doppler effect, refraction, two-source interference, RC charging and an ideal gas.",
+    "notice": "Fifteen simulations are live: projectile motion, the pendulum, a planet orbit, a pH titration, a lens, a DC circuit, wave superposition, Doppler, refraction, interference, RC charging, an ideal gas, calorimetry, hydrostatic pressure and a spring.",
     "projectile": {
       "title": "Projectile motion",
       "assumptions": "No air resistance unless you raise drag. Gravity is 9.81 m/s2 and the ground is flat."
@@ -341,6 +341,33 @@
       "temperature": "Temperature",
       "volume": "Volume",
       "pressure": "Pressure"
+    },
+    "calorimetry": {
+      "title": "Calorimetry",
+      "assumptions": "A hot copper block dropped into cooler water in an isolated system with no phase change. Specific heats are fixed: copper 385 and water 4186 J/(kg·K).",
+      "metalMass": "Copper mass",
+      "metalTemp": "Copper temperature",
+      "waterMass": "Water mass",
+      "waterTemp": "Water temperature",
+      "final": "Final temperature",
+      "heat": "Heat transferred"
+    },
+    "hydrostatic": {
+      "title": "Hydrostatic pressure",
+      "assumptions": "A still liquid of constant density, with one atmosphere (101325 Pa) at the surface. P = P₀ + ρgh.",
+      "density": "Liquid density",
+      "depth": "Depth",
+      "absolute": "Absolute pressure",
+      "gauge": "Pressure from the liquid"
+    },
+    "spring": {
+      "title": "Mass on a spring",
+      "assumptions": "Simple harmonic motion with no friction and an ideal spring. The dashed line is the rest position.",
+      "k": "Spring constant",
+      "m": "Mass",
+      "amplitude": "Amplitude",
+      "period": "Period",
+      "energy": "Total energy"
     }
   },
   "videos": {

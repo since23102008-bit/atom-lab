@@ -130,7 +130,9 @@ export function canvasPanel({ title, width = 640, height = 320 }) {
   const readout = el('p', 'sim__readout');
   readout.setAttribute('aria-live', 'polite');
 
-  return { card, canvas, readout, ctx: canvas.getContext('2d') };
+  const ctx = canvas.getContext('2d');
+  ctx.direction = 'ltr';
+  return { card, canvas, readout, ctx };
 }
 
 /** Play/pause button pair for a panel with an animated loop. */

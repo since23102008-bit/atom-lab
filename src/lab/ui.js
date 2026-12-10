@@ -1,7 +1,7 @@
 /**
  * ATOM LAB — lab UI.
  *
- * Twelve simulations: projectile motion, the pendulum, a planetary orbit, a pH
+ * Fifteen simulations: projectile motion, the pendulum, a planetary orbit, a pH
  * titration, a thin lens, a DC circuit, wave superposition and the Doppler
  * effect, refraction, two-source interference, RC charging and an ideal gas.
  * The physics lives in the per-sim model files and is unit-tested there;
@@ -24,6 +24,9 @@ import { snellPanel } from './panels/snell.js';
 import { interferencePanel } from './panels/interference.js';
 import { rcPanel } from './panels/rc.js';
 import { gasPanel } from './panels/gas.js';
+import { calorimetryPanel } from './panels/calorimetry.js';
+import { hydrostaticPanel } from './panels/hydrostatic.js';
+import { springPanel } from './panels/spring.js';
 
 const STEP = 1 / 240; // physics step, seconds
 
@@ -436,6 +439,9 @@ export function initLab(root) {
     snellPanel(),
     interferencePanel(),
     rcPanel(),
-    gasPanel()
+    gasPanel(),
+    calorimetryPanel(),
+    hydrostaticPanel(),
+    springPanel()
   );
 }
