@@ -38,13 +38,15 @@ export const SITE = {
   },
 
   /**
-   * Privacy-friendly analytics (Cloudflare Web Analytics or GoatCounter).
-   * Off until the launch stage: set scriptUrl and boot() injects the tag once.
-   * No cookies, no identifiers, no ad tracking.
+   * Privacy-friendly analytics: GoatCounter, on the site's own account.
+   * The counter sets no cookies and stores no IP address; it records page,
+   * referrer, browser, screen size, country and language as anonymous counts.
+   * Set scriptUrl to null to turn it off completely.
    */
   analytics: {
-    provider: null,
-    scriptUrl: null
+    provider: 'goatcounter',
+    scriptUrl: 'https://gc.zgo.at/count.js',
+    siteUrl: 'https://atomlab.goatcounter.com/count'
   },
 
   /**

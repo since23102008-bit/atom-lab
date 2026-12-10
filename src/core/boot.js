@@ -16,12 +16,13 @@ import { markActiveNav } from './nav.js';
  * only once, so it never delays first paint.
  */
 function loadAnalytics() {
-  const { scriptUrl } = SITE.analytics;
+  const { scriptUrl, siteUrl } = SITE.analytics;
   if (!scriptUrl || document.querySelector('script[data-atomlab-analytics]')) return;
   const script = document.createElement('script');
   script.defer = true;
   script.src = scriptUrl;
   script.dataset.atomlabAnalytics = 'true';
+  if (siteUrl) script.dataset.goatcounter = siteUrl;
   document.head.append(script);
 }
 
