@@ -28,7 +28,9 @@ export function interferencePanel() {
   function draw() {
     const W = canvas.width;
     const H = canvas.height;
-    const screenX = W - 150;
+    const screenW = 132;
+    const screenRight = W - 24;
+    const screenX = screenRight - screenW;
     const sourceX = 70;
     const wavelength = controls.wavelengthNm * 1e-9;
     const separation = controls.separationMm / 1000;
@@ -36,22 +38,50 @@ export function interferencePanel() {
 
     ctx.clearRect(0, 0, W, H);
 
-    // the screen: one row per pixel, brightness from the interference intensity
+    // the screen: one row per pixel, brightness from the interference intensity.
+    // Kept inside a rounded frame so the stripes never run into the card edge.
     const screenHeightMetres = 0.02; // 20 mm of screen shown
-    for (let y = 0; y < H; y += 1) {
-      const yMetres = ((H / 2 - y) / H) * screenHeightMetres;
+    const top = 18;
+    const height = H - 36;
+    ctx.save();
+    ctx.beginPath();
+    if (ctx.roundRect) ctx.roundRect(screenX, top, screenW, height, 10);
+    else ctx.rect(screenX, top, screenW, height);
+    ctx.clip();
+    for (let y = top; y < top + height; y += 1) {
+      const yMetres = ((top + height / 2 - y) / height) * screenHeightMetres;
       const value = intensity({ separation, distance, y: yMetres, wavelength });
       const level = Math.round(20 + value * 235);
       ctx.fillStyle = `rgb(${level},${level},${Math.min(255, level + 20)})`;
-      ctx.fillRect(screenX, y, W - screenX, 1);
+      ctx.fillRect(screenX, y, screenW, 1);
     }
+    ctx.restore();
+    ctx.strokeStyle = 'rgba(245,247,255,0.35)';
+    ctx.lineWidth = 1.5;
+    ctx.beginPath();
+    if (ctx.roundRect) ctx.roundRect(screenX, top, screenW, height, 10);
+    else ctx.rect(screenX, top, screenW, height);
+    ctx.stroke();
+
+    // millimetre ticks down the screen, so the fringe spacing can be read off
+    ctx.fillStyle = 'rgba(245,247,255,0.5)';
+    ctx.font = '11px system-ui, sans-serif';
+    ctx.textAlign = 'right';
+    for (const mm of [-9, -5, 0, 5, 9]) {
+      const y = top + height / 2 - (mm / 20) * height;
+      ctx.strokeStyle = 'rgba(245,247,255,0.35)';
+      ctx.lineWidth = 1;
+      ctx.beginPath(); ctx.moveTo(screenX - 6, y); ctx.lineTo(screenX, y); ctx.stroke();
+      ctx.fillText(`${mm}`, screenX - 9, y + 4);
+    }
+    ctx.textAlign = 'left';
 
     // the two sources
     const spread = Math.min(H * 0.45, 40 + separation * 20000);
     ctx.fillStyle = '#f5c542';
     for (const dy of [-spread / 2, spread / 2]) {
       ctx.beginPath();
-      ctx.arc(sourceX, H / 2 + dy, 7, 0, Math.PI * 2);
+      ctx.arc(sourceX, top + height / 2 + dy, 7, 0, Math.PI * 2);
       ctx.fill();
     }
 
@@ -61,7 +91,7 @@ export function interferencePanel() {
     for (const dy of [-spread / 2, spread / 2]) {
       ctx.beginPath();
       ctx.moveTo(sourceX, H / 2 + dy);
-      ctx.lineTo(screenX, H / 2);
+      ctx.lineTo(screenX, top + height / 2);
       ctx.stroke();
     }
 
