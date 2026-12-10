@@ -935,6 +935,18 @@
   color: var(--color-text, #f5f7ff);
 }
 
+.sim__choice-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.sim__choice-row .btn[aria-pressed='true'] {
+  border-color: #00d9ff;
+  color: #00d9ff;
+  background-color: rgba(0, 217, 255, 0.12);
+}
+
 .sim__buttons {
   display: flex;
   flex-wrap: wrap;

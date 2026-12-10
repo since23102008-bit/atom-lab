@@ -36,32 +36,32 @@
     "videos": {
       "title": "Latest videos",
       "note": "From the ATOM LAB YouTube channel",
-      "emptyTitle": "No videos here yet",
-      "emptyText": "As soon as videos go up on the channel, they will show up in this section automatically."
+      "emptyTitle": "Videos are not showing right now",
+      "emptyText": "The video list did not load. Refresh the page; if it stays empty the list is failing to load."
     },
     "shorts": {
       "title": "Shorts and reels",
       "note": "Short clips",
-      "emptyTitle": "No short clips yet",
-      "emptyText": "Shorts and reels will collect here as they are published."
+      "emptyTitle": "Shorts are not showing right now",
+      "emptyText": "The shorts list did not load. Refresh the page."
     },
     "experiments": {
       "title": "Experiments",
       "note": "Simulations that run on real equations",
-      "emptyTitle": "The lab is being prepared",
-      "emptyText": "The first four simulations (projectile, pendulum, planetary orbits, pH scale) arrive in stage three."
+      "emptyTitle": "The simulations are not showing right now",
+      "emptyText": "The simulation list did not load. Refresh the page, or open the lab page directly."
     },
     "challenge": {
       "title": "Daily science challenge",
       "note": "One question a day",
-      "emptyTitle": "The daily challenge is not live yet",
-      "emptyText": "It needs a reviewed question bank first, which comes in stage two."
+      "emptyTitle": "Today's challenge is not showing",
+      "emptyText": "The challenge takes its question from the bank, and the bank is not loading right now. Refresh the page."
     },
     "games": {
       "title": "Games",
       "note": "Test yourself",
-      "emptyTitle": "Games are still being built",
-      "emptyText": "The game engine and the first 60 questions arrive in stage two."
+      "emptyTitle": "The games are not showing right now",
+      "emptyText": "The question bank is not loading right now. Refresh the page, or open the games page directly."
     },
     "categories": {
       "title": "Science categories",
@@ -80,7 +80,7 @@
       "youtube": "YouTube",
       "instagram": "Instagram"
     },
-    "comingSoon": "Coming soon"
+    "comingSoon": "for now"
   },
   "footer": {
     "aboutTitle": "About",
@@ -105,23 +105,19 @@
     },
     "games": {
       "title": "Science games",
-      "lead": "Test yourself in physics, chemistry, space and maths. Every answer comes with an explanation.",
-      "status": "This section opens in stage two: the game engine and the first 60 reviewed questions."
+      "lead": "Test yourself in physics, chemistry, space and maths. Every answer comes with an explanation."
     },
     "lab": {
       "title": "Interactive lab",
-      "lead": "Simulations that run on real equations, not decorative animation.",
-      "status": "This section opens in stage three: projectile, pendulum, planetary orbits and the pH scale."
+      "lead": "Simulations that run on real equations, not decorative animation."
     },
     "videos": {
       "title": "Video library",
-      "lead": "Channel videos, sorted by category, with search.",
-      "status": "This section opens in stage four, and videos appear here as they are published."
+      "lead": "Channel videos, sorted by category, with search."
     },
     "shorts": {
       "title": "Shorts and reels",
-      "lead": "Short clips from YouTube and Instagram.",
-      "status": "This section opens in stage four."
+      "lead": "Short clips from YouTube and Instagram."
     },
     "social": {
       "title": "Follow us",
@@ -129,8 +125,7 @@
     },
     "library": {
       "title": "Science library",
-      "lead": "Articles, laws and definitions with cited sources.",
-      "status": "This section opens after stage four. Every article carries its sources and last-updated date."
+      "lead": "Articles, laws and definitions with cited sources."
     },
     "about": {
       "title": "About",
@@ -212,7 +207,7 @@
   "lab": {
     "title": "Interactive lab",
     "lead": "Simulations that run on real equations, not canned animation. Every model is checked against its own numbers before it ships.",
-    "notice": "Four simulations are live: projectile motion, the pendulum, a planet orbit and a pH titration.",
+    "notice": "Eight simulations are live: projectile motion, the pendulum, a planet orbit, a pH titration, a thin lens, a DC circuit, wave superposition and the Doppler effect.",
     "projectile": {
       "title": "Projectile motion",
       "assumptions": "No air resistance unless you raise drag. Gravity is 9.81 m/s2 and the ground is flat."
@@ -252,6 +247,59 @@
       "ka": "Acid strength (Ka)",
       "added": "Base added",
       "equivalence": "Equivalence point"
+    },
+    "lens": {
+      "title": "Thin lens",
+      "assumptions": "A thin converging lens in air with paraxial rays. Distances in centimetres; a virtual image is drawn dashed on the object side.",
+      "objectDistance": "Object distance",
+      "focalLength": "Focal length",
+      "imageDistance": "Image distance",
+      "magnification": "Magnification",
+      "power": "Lens power",
+      "real": "real image",
+      "virtual": "virtual image",
+      "upright": "upright",
+      "inverted": "inverted",
+      "atInfinity": "image at infinity (object on the focal point)"
+    },
+    "circuit": {
+      "title": "DC circuit",
+      "assumptions": "An ideal source with no internal resistance, ideal wires, and resistors held at a fixed temperature. In series the current is shared; in parallel the voltage is shared.",
+      "voltage": "Source voltage",
+      "r1": "First resistor",
+      "r2": "Second resistor",
+      "mode": "Wiring",
+      "series": "Series",
+      "parallel": "Parallel",
+      "equivalent": "Equivalent resistance",
+      "current": "Total current",
+      "drop1": "Voltage across R1",
+      "drop2": "Voltage across R2",
+      "branch1": "Branch 1 current",
+      "branch2": "Branch 2 current",
+      "power": "Total power"
+    },
+    "waves": {
+      "title": "Wave superposition",
+      "assumptions": "Two waves of the same frequency travelling the same way, differing only in phase. Nothing is played as sound; the picture carries it.",
+      "a1": "First wave amplitude",
+      "a2": "Second wave amplitude",
+      "phase": "Phase difference",
+      "lambda": "Wavelength",
+      "resultant": "Resultant amplitude",
+      "wavelength": "Wavelength",
+      "constructive": "fully constructive",
+      "destructive": "fully destructive (cancels)",
+      "partial": "partial"
+    },
+    "doppler": {
+      "title": "Doppler effect",
+      "assumptions": "A source moving through still air with the listener at rest. The speed of sound is 343 m/s at 20 °C, and the drawing runs far slower than reality so the bunching is visible.",
+      "frequency": "Source frequency",
+      "sourceSpeed": "Source speed",
+      "ahead": "Ahead of the source",
+      "behind": "Behind the source",
+      "mach": "Mach number"
     }
   },
   "videos": {
