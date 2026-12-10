@@ -15,19 +15,19 @@
         "en": "Joule"
       },
       {
-        "ar": "واط",
-        "en": "Watt"
-      },
-      {
         "ar": "نيوتن",
         "en": "Newton"
+      },
+      {
+        "ar": "واط",
+        "en": "Watt"
       },
       {
         "ar": "باسكال",
         "en": "Pascal"
       }
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "explanation": {
       "ar": "القوة بتقاس بالنيوتن (N)، والنيوتن = كيلوجرام × متر لكل ثانية تربيع.",
       "en": "Force is measured in newtons (N); one newton is one kilogram-metre per second squared."
@@ -138,19 +138,19 @@
         "en": "300 km/s"
       },
       {
-        "ar": "٣٠٠٠ كم/ث",
-        "en": "3,000 km/s"
-      },
-      {
         "ar": "٣٠٠ ألف كم/ث",
         "en": "300,000 km/s"
+      },
+      {
+        "ar": "٣٠٠٠ كم/ث",
+        "en": "3,000 km/s"
       },
       {
         "ar": "٣٠ مليون كم/ث",
         "en": "30 million km/s"
       }
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "explanation": {
       "ar": "الضوء بيقطع ٢٩٩٧٩٢ كم في الثانية تقريبًا، يعني ٣×١٠⁸ م/ث.",
       "en": "Light travels about 299,792 km each second, roughly 3×10⁸ m/s."
@@ -183,15 +183,15 @@
         "en": "ampere"
       },
       {
-        "ar": "النيوتن",
-        "en": "newton"
-      },
-      {
         "ar": "الجول",
         "en": "joule"
+      },
+      {
+        "ar": "النيوتن",
+        "en": "newton"
       }
     ],
-    "correctIndex": 3,
+    "correctIndex": 2,
     "explanation": {
       "ar": "الجول (J) = نيوتن × متر، وهو وحدة الطاقة والشغل.",
       "en": "The joule (J) equals one newton-metre and is the unit of energy and work."
@@ -216,8 +216,8 @@
     },
     "options": [
       {
-        "ar": "Gd",
-        "en": "Gd"
+        "ar": "Au",
+        "en": "Au"
       },
       {
         "ar": "Go",
@@ -228,11 +228,11 @@
         "en": "Ag"
       },
       {
-        "ar": "Au",
-        "en": "Au"
+        "ar": "Gd",
+        "en": "Gd"
       }
     ],
-    "correctIndex": 3,
+    "correctIndex": 0,
     "explanation": {
       "ar": "الرمز Au جاي من الاسم اللاتيني aurum، أما Ag فالفضة.",
       "en": "Au comes from the Latin aurum; Ag is silver."
@@ -257,12 +257,12 @@
     },
     "options": [
       {
-        "ar": "هيدروجين وأكسجين",
-        "en": "hydrogen and oxygen"
-      },
-      {
         "ar": "أكسجين ونيتروجين",
         "en": "oxygen and nitrogen"
+      },
+      {
+        "ar": "هيدروجين وأكسجين",
+        "en": "hydrogen and oxygen"
       },
       {
         "ar": "كربون وأكسجين",
@@ -273,7 +273,7 @@
         "en": "hydrogen and carbon"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": {
       "ar": "جزئ الماء H₂O: ذرتين هيدروجين وذرة أكسجين.",
       "en": "A water molecule, H₂O, has two hydrogen atoms and one oxygen atom."
@@ -302,19 +302,19 @@
         "en": "8"
       },
       {
-        "ar": "٦",
-        "en": "6"
-      },
-      {
         "ar": "٤",
         "en": "4"
+      },
+      {
+        "ar": "٦",
+        "en": "6"
       },
       {
         "ar": "١٢",
         "en": "12"
       }
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "explanation": {
       "ar": "العدد الذري للكربون ٦، يعني ٦ بروتونات (والنظير الشائع فيه ٦ نيوترونات كمان).",
       "en": "Carbon's atomic number is 6: six protons, and the common isotope also has six neutrons."
@@ -380,23 +380,23 @@
     },
     "options": [
       {
-        "ar": "الكريبتون",
-        "en": "krypton"
+        "ar": "الأرجون",
+        "en": "argon"
       },
       {
         "ar": "النيون",
         "en": "neon"
       },
       {
-        "ar": "الأرجون",
-        "en": "argon"
+        "ar": "الكريبتون",
+        "en": "krypton"
       },
       {
         "ar": "الهيليوم",
         "en": "helium"
       }
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "explanation": {
       "ar": "الأرجون تقريبًا ٠.٩٣٪ من الهواء، وأكتر غاز نبيل فيه.",
       "en": "Argon makes up about 0.93% of air, the most of any noble gas."
@@ -425,19 +425,19 @@
         "en": "Venus"
       },
       {
-        "ar": "عطارد",
-        "en": "Mercury"
-      },
-      {
         "ar": "المريخ",
         "en": "Mars"
+      },
+      {
+        "ar": "عطارد",
+        "en": "Mercury"
       },
       {
         "ar": "الأرض",
         "en": "Earth"
       }
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "explanation": {
       "ar": "عطارد هو الأقرب للشمس والأصغر في المجموعة الشمسية.",
       "en": "Mercury is the closest planet to the Sun and the smallest in the solar system."
@@ -465,19 +465,19 @@
         "en": "Mercury"
       },
       {
-        "ar": "المشتري",
-        "en": "Jupiter"
+        "ar": "المريخ",
+        "en": "Mars"
       },
       {
         "ar": "زحل",
         "en": "Saturn"
       },
       {
-        "ar": "المريخ",
-        "en": "Mars"
+        "ar": "المشتري",
+        "en": "Jupiter"
       }
     ],
-    "correctIndex": 3,
+    "correctIndex": 1,
     "explanation": {
       "ar": "لون المريخ جاي من أكسيد الحديد (الصدأ) في ترابه.",
       "en": "Mars looks red because of iron oxide (rust) in its soil."
@@ -502,8 +502,8 @@
     },
     "options": [
       {
-        "ar": "الأرض",
-        "en": "Earth"
+        "ar": "المشتري",
+        "en": "Jupiter"
       },
       {
         "ar": "نبتون",
@@ -514,11 +514,11 @@
         "en": "Saturn"
       },
       {
-        "ar": "المشتري",
-        "en": "Jupiter"
+        "ar": "الأرض",
+        "en": "Earth"
       }
     ],
-    "correctIndex": 3,
+    "correctIndex": 0,
     "explanation": {
       "ar": "المشتري أكبر من كل الكواكب التانية مجتمعة تقريبًا.",
       "en": "Jupiter is more massive than all the other planets combined."
@@ -588,19 +588,19 @@
         "en": "kilometres"
       },
       {
-        "ar": "السنة الضوئية",
-        "en": "light-years"
+        "ar": "الوحدة الفلكية",
+        "en": "astronomical units"
       },
       {
         "ar": "الميل البحري",
         "en": "nautical miles"
       },
       {
-        "ar": "الوحدة الفلكية",
-        "en": "astronomical units"
+        "ar": "السنة الضوئية",
+        "en": "light-years"
       }
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "explanation": {
       "ar": "السنة الضوئية مسافة الضوء في سنة، حوالي ٩.٤٦ تريليون كم. الوحدة الفلكية للمسافات داخل المجموعة الشمسية.",
       "en": "A light-year is the distance light covers in a year, about 9.46 trillion km. The astronomical unit is used inside the solar system."
@@ -625,12 +625,12 @@
     },
     "options": [
       {
-        "ar": "الكبد",
-        "en": "the liver"
-      },
-      {
         "ar": "القلب",
         "en": "the heart"
+      },
+      {
+        "ar": "الكبد",
+        "en": "the liver"
       },
       {
         "ar": "الكلية",
@@ -641,7 +641,7 @@
         "en": "the lung"
       }
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "explanation": {
       "ar": "القلب عضلة بتضخ الدم في الدورة الدموية.",
       "en": "The heart is the muscle that pumps blood through the circulatory system."
@@ -747,8 +747,8 @@
     },
     "options": [
       {
-        "ar": "2x",
-        "en": "2x"
+        "ar": "x",
+        "en": "x"
       },
       {
         "ar": "2",
@@ -759,11 +759,11 @@
         "en": "x³/3"
       },
       {
-        "ar": "x",
-        "en": "x"
+        "ar": "2x",
+        "en": "2x"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "explanation": {
       "ar": "بقاعدة القوة: مشتقة xⁿ هي n·xⁿ⁻¹، فمشتقة x² هي 2x.",
       "en": "Power rule: the derivative of xⁿ is n·xⁿ⁻¹, so x² gives 2x."
@@ -792,19 +792,19 @@
         "en": "no C is an A"
       },
       {
-        "ar": "كل A هي C",
-        "en": "every A is a C"
+        "ar": "بعض A مش C",
+        "en": "some A is not a C"
       },
       {
         "ar": "كل C هي A",
         "en": "every C is an A"
       },
       {
-        "ar": "بعض A مش C",
-        "en": "some A is not a C"
+        "ar": "كل A هي C",
+        "en": "every A is a C"
       }
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "explanation": {
       "ar": "التضمين بينتقل: A داخل B وB داخل C، فـ A داخل C. العكس مش لازم.",
       "en": "Containment is transitive: A inside B and B inside C puts A inside C. The converse need not hold."
@@ -872,19 +872,19 @@
         "en": "1.6 m/s²"
       },
       {
-        "ar": "٣.٧ م/ث²",
-        "en": "3.7 m/s²"
-      },
-      {
         "ar": "٩.٨ م/ث²",
         "en": "9.8 m/s²"
+      },
+      {
+        "ar": "٣.٧ م/ث²",
+        "en": "3.7 m/s²"
       },
       {
         "ar": "٢٤.٨ م/ث²",
         "en": "24.8 m/s²"
       }
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "explanation": {
       "ar": "المريخ جاذبيته حوالي ٣.٧ م/ث²، يعني أقل من ٤٠٪ من جاذبية الأرض. الرقم ١.٦ بتاع القمر و٢٤.٨ بتاع المشتري.",
       "en": "Mars surface gravity is about 3.7 m/s², under 40% of Earth’s. The 1.6 figure is the Moon and 24.8 is Jupiter."
@@ -913,19 +913,19 @@
         "en": "5 times"
       },
       {
-        "ar": "٣ مرات",
-        "en": "3 times"
-      },
-      {
         "ar": "١.٥ مرة",
         "en": "1.5 times"
+      },
+      {
+        "ar": "٣ مرات",
+        "en": "3 times"
       },
       {
         "ar": "١٠ مرات",
         "en": "10 times"
       }
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "explanation": {
       "ar": "نصف المحور الأكبر للمريخ ١.٥٢ وحدة فلكية، والأرض ١ وحدة، يعني حوالي مرة ونص.",
       "en": "Mars has a semi-major axis of 1.524 AU against Earth’s 1 AU, so about one and a half times."
@@ -950,8 +950,8 @@
     },
     "options": [
       {
-        "ar": "١",
-        "en": "1"
+        "ar": "٢",
+        "en": "2"
       },
       {
         "ar": "٤",
@@ -962,11 +962,11 @@
         "en": "0"
       },
       {
-        "ar": "٢",
-        "en": "2"
+        "ar": "١",
+        "en": "1"
       }
     ],
-    "correctIndex": 3,
+    "correctIndex": 0,
     "explanation": {
       "ar": "للمريخ قمرين: فوبوس وديموس. الرقم ١ بتاع الأرض و٤ بتاع المشتري الكبير (المشتري عنده أكتر من كده بكتير).",
       "en": "Mars has two moons, Phobos and Deimos. Earth has one; Jupiter has far more than four."
@@ -995,19 +995,19 @@
         "en": "300 K"
       },
       {
-        "ar": "٥٧٧٢٠ كلفن",
-        "en": "57,720 K"
+        "ar": "٥٧٧٢ كلفن",
+        "en": "5,772 K"
       },
       {
         "ar": "٥٧٧ كلفن",
         "en": "577 K"
       },
       {
-        "ar": "٥٧٧٢ كلفن",
-        "en": "5,772 K"
+        "ar": "٥٧٧٢٠ كلفن",
+        "en": "57,720 K"
       }
     ],
-    "correctIndex": 3,
+    "correctIndex": 1,
     "explanation": {
       "ar": "درجة حرارة السطح الفعّالة للشمس ٥٧٧٢ كلفن حسب NASA. جو الشمس نفسه (الهالة) أسخن بكتير من كده.",
       "en": "The Sun’s effective surface temperature is 5,772 K according to NASA. The corona above it is far hotter."
@@ -1040,15 +1040,15 @@
         "en": "16 times"
       },
       {
-        "ar": "٢ مرات",
-        "en": "2 times"
-      },
-      {
         "ar": "٨ مرات",
         "en": "8 times"
+      },
+      {
+        "ar": "٢ مرات",
+        "en": "2 times"
       }
     ],
-    "correctIndex": 3,
+    "correctIndex": 2,
     "explanation": {
       "ar": "قانون كبلر التالت: مربع الزمن بيتناسب مع مكعب نصف القطر، فالزمن بيتناسب مع نصف القطر أُس ١.٥. ٤^١.٥ = ٨.",
       "en": "Kepler’s third law: the period squared scales with the radius cubed, so the period scales as radius to the power 1.5. 4^1.5 = 8."
@@ -1077,19 +1077,19 @@
         "en": "29"
       },
       {
-        "ar": "٥٦",
-        "en": "56"
-      },
-      {
         "ar": "٢٦",
         "en": "26"
+      },
+      {
+        "ar": "٥٦",
+        "en": "56"
       },
       {
         "ar": "١٢",
         "en": "12"
       }
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "explanation": {
       "ar": "الحديد رمزه Fe وعدده الذري ٢٦. الرقم ٥٦ هو العدد الكتلي للنظير الشائع، مش العدد الذري.",
       "en": "Iron is Fe with atomic number 26. The number 56 is the mass number of its common isotope, not the atomic number."
@@ -1114,8 +1114,8 @@
     },
     "options": [
       {
-        "ar": "من الاسم اللاتيني natrium",
-        "en": "The Latin name natrium"
+        "ar": "من اسم مكتشفه",
+        "en": "The name of its discoverer"
       },
       {
         "ar": "من كلمة nitrogen",
@@ -1126,11 +1126,11 @@
         "en": "The Latin word natare"
       },
       {
-        "ar": "من اسم مكتشفه",
-        "en": "The name of its discoverer"
+        "ar": "من الاسم اللاتيني natrium",
+        "en": "The Latin name natrium"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "explanation": {
       "ar": "Na من natrium، الاسم اللاتيني للصودا. الصوديوم اكتشفه همفري ديفي سنة ١٨٠٧ بالتحليل الكهربي للصودا الكاوية.",
       "en": "Na comes from natrium, the Latin name for soda. Humphry Davy isolated sodium in 1807 by electrolysing caustic soda."
@@ -1159,19 +1159,19 @@
         "en": "16"
       },
       {
-        "ar": "٦",
-        "en": "6"
-      },
-      {
         "ar": "٨",
         "en": "8"
+      },
+      {
+        "ar": "٦",
+        "en": "6"
       },
       {
         "ar": "١٠",
         "en": "10"
       }
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "explanation": {
       "ar": "الأكسجين O عدده الذري ٨، والرقم ١٦ هو العدد الكتلي للنظير الشائع.",
       "en": "Oxygen is O with atomic number 8; 16 is the mass number of its common isotope."
@@ -1196,8 +1196,8 @@
     },
     "options": [
       {
-        "ar": "٢",
-        "en": "2"
+        "ar": "١٢",
+        "en": "12"
       },
       {
         "ar": "٧",
@@ -1208,11 +1208,11 @@
         "en": "0.01"
       },
       {
-        "ar": "١٢",
-        "en": "12"
+        "ar": "٢",
+        "en": "2"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "explanation": {
       "ar": "الحمض القوي بيتفكك كله، فتركيز أيونات الهيدروجين ٠.٠١ = ١٠⁻²، والـ pH = ٢. الرقم ١٢ هو pH محلول قاعدي بنفس التركيز.",
       "en": "A strong acid dissociates fully, so [H+] = 0.01 = 10⁻² and pH = 2. The pH 12 answer is the matching strong base."
@@ -1241,19 +1241,19 @@
         "en": "x⁴/4"
       },
       {
-        "ar": "3x²",
-        "en": "3x²"
+        "ar": "3x",
+        "en": "3x"
       },
       {
         "ar": "x²",
         "en": "x²"
       },
       {
-        "ar": "3x",
-        "en": "3x"
+        "ar": "3x²",
+        "en": "3x²"
       }
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "explanation": {
       "ar": "بقاعدة القوة: مشتقة xⁿ هي n·xⁿ⁻¹، فمشتقة x³ هي 3x². الاختيار x⁴/4 هو التكامل مش المشتقة.",
       "en": "By the power rule, the derivative of xⁿ is n·xⁿ⁻¹, so x³ gives 3x². The x⁴/4 option is the integral, not the derivative."
@@ -1286,15 +1286,15 @@
         "en": "7"
       },
       {
-        "ar": "٥",
-        "en": "5"
-      },
-      {
         "ar": "٦",
         "en": "6"
+      },
+      {
+        "ar": "٥",
+        "en": "5"
       }
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "explanation": {
       "ar": "بنظرية فيثاغورس: ٣² + ٤² = ٩ + ١٦ = ٢٥، والوتر = ٥. الرقم ٢٥ هو مربع الوتر مش طوله.",
       "en": "Pythagoras: 3² + 4² = 9 + 16 = 25, so the hypotenuse is 5. The 25 option is the square of the hypotenuse."
@@ -1411,15 +1411,15 @@
         "en": "40% of Earth’s"
       },
       {
-        "ar": "٥٠٪ من جاذبية الأرض",
-        "en": "50% of Earth’s"
-      },
-      {
         "ar": "٩٠٪ من جاذبية الأرض",
         "en": "90% of Earth’s"
+      },
+      {
+        "ar": "٥٠٪ من جاذبية الأرض",
+        "en": "50% of Earth’s"
       }
     ],
-    "correctIndex": 3,
+    "correctIndex": 2,
     "explanation": {
       "ar": "الزهرة ٨.٨٧ م/ث² والأرض ٩.٨٢، يعني حوالي ٩٠٪. قريبة من الأرض في الحجم والجاذبية، لكن الجو مختلف تمامًا.",
       "en": "Venus is 8.87 m/s² against Earth’s 9.82, about 90%. Similar in size and gravity, completely different atmosphere."
@@ -1448,19 +1448,19 @@
         "en": "Four"
       },
       {
-        "ar": "اثنين",
-        "en": "Two"
-      },
-      {
         "ar": "ولا واحد",
         "en": "None"
+      },
+      {
+        "ar": "اثنين",
+        "en": "Two"
       },
       {
         "ar": "واحد",
         "en": "One"
       }
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "explanation": {
       "ar": "الزهرة مفيش حواليها أقمار خالص، وعطارد كمان. أرقام الأقمار بتتغير مع الاكتشافات، لكن صفر للزهرة رقم ثابت في ورقة NASA.",
       "en": "Venus has no moons at all, and neither does Mercury. Moon counts change with discoveries, but zero for Venus is fixed in the NASA sheet."
@@ -1493,15 +1493,15 @@
         "en": "Exactly the density of air"
       },
       {
-        "ar": "أقل من كثافة الهوا",
-        "en": "Less dense than air"
-      },
-      {
         "ar": "أقل من كثافة الماء، فلو فيه حوض ماء ضخم كان عايم",
         "en": "Less than water’s density, so it would float in a big enough ocean"
+      },
+      {
+        "ar": "أقل من كثافة الهوا",
+        "en": "Less dense than air"
       }
     ],
-    "correctIndex": 3,
+    "correctIndex": 2,
     "explanation": {
       "ar": "كثافة الماء ١٠٠٠ كجم/م³، وزحل ٦٨٧، فهو أخف من الماء. الرقم ده متوسط للكوكب كله، ومعناه إنه غازي في معظمه.",
       "en": "Water is 1,000 kg/m³ and Saturn is 687, so it is less dense than water. That figure is an average for the whole planet, which is mostly gas."
@@ -1526,8 +1526,8 @@
     },
     "options": [
       {
-        "ar": "١٣٢٦ كجم/م³",
-        "en": "1,326 kg/m³"
+        "ar": "٥٥١٣ كجم/م³",
+        "en": "5,513 kg/m³"
       },
       {
         "ar": "١٠٠٠ كجم/م³",
@@ -1538,11 +1538,11 @@
         "en": "687 kg/m³"
       },
       {
-        "ar": "٥٥١٣ كجم/م³",
-        "en": "5,513 kg/m³"
+        "ar": "١٣٢٦ كجم/م³",
+        "en": "1,326 kg/m³"
       }
     ],
-    "correctIndex": 3,
+    "correctIndex": 0,
     "explanation": {
       "ar": "الأرض ٥٥١٣ كجم/م³، أعلى كثافة من أي كوكب في المجموعة الشمسية، لأنها صخرية وليها لب معدني.",
       "en": "Earth is 5,513 kg/m³, the densest planet in the solar system, because it is rocky with a metal core."
@@ -1571,19 +1571,19 @@
         "en": "About 10 times"
       },
       {
-        "ar": "حوالي ٣١٨ مرة",
-        "en": "About 318 times"
-      },
-      {
         "ar": "حوالي ١٠٠٠ مرة",
         "en": "About 1,000 times"
+      },
+      {
+        "ar": "حوالي ٣١٨ مرة",
+        "en": "About 318 times"
       },
       {
         "ar": "حوالي ٣٠ مرة",
         "en": "About 30 times"
       }
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "explanation": {
       "ar": "المشتري ١٨٩٨×١٠²⁴ كجم والأرض ٥.٩٧×١٠²⁴، يعني حوالي ٣١٨ مرة. ومع كده الشمس أكبر منه بحوالي ألف مرة.",
       "en": "Jupiter is 1,898×10²⁴ kg and Earth 5.97×10²⁴, so about 318 Earth masses. The Sun is still about a thousand times heavier than Jupiter."
@@ -1653,19 +1653,19 @@
         "en": "48 A"
       },
       {
-        "ar": "١٢ أمبير",
-        "en": "12 A"
-      },
-      {
         "ar": "٣ أمبير",
         "en": "3 A"
+      },
+      {
+        "ar": "١٢ أمبير",
+        "en": "12 A"
       },
       {
         "ar": "٠.٣٣ أمبير",
         "en": "0.33 A"
       }
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "explanation": {
       "ar": "قانون أوم: التيار = الجهد ÷ المقاومة = ١٢ ÷ ٤ = ٣ أمبير. الرقم ٤٨ هو الجهد × المقاومة، وده مش قانون أوم.",
       "en": "Ohm’s law: current = voltage ÷ resistance = 12 ÷ 4 = 3 A. The 48 option multiplies instead of dividing."
@@ -1690,23 +1690,23 @@
     },
     "options": [
       {
-        "ar": "الأوم",
-        "en": "The ohm"
+        "ar": "الأمبير",
+        "en": "The ampere"
       },
       {
         "ar": "الواط",
         "en": "The watt"
       },
       {
-        "ar": "الأمبير",
-        "en": "The ampere"
+        "ar": "الأوم",
+        "en": "The ohm"
       },
       {
         "ar": "الفولت",
         "en": "The volt"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": {
       "ar": "المقاومة بالأوم (Ω)، والجهد بالفولت، والتيار بالأمبير. الواط وحدة قدرة مش مقاومة.",
       "en": "Resistance is the ohm (Ω), voltage the volt, current the ampere. The watt is power, not resistance."
@@ -1735,19 +1735,19 @@
         "en": "About 9.8 m"
       },
       {
-        "ar": "حوالي ١ متر",
-        "en": "About 1 m"
+        "ar": "حوالي ٤.٩ متر",
+        "en": "About 4.9 m"
       },
       {
         "ar": "حوالي ٢٠ متر",
         "en": "About 20 m"
       },
       {
-        "ar": "حوالي ٤.٩ متر",
-        "en": "About 4.9 m"
+        "ar": "حوالي ١ متر",
+        "en": "About 1 m"
       }
     ],
-    "correctIndex": 3,
+    "correctIndex": 1,
     "explanation": {
       "ar": "المسافة = ½ × التسارع × الزمن² = ½ × ٩.٨ × ١ = ٤.٩ متر. الرقم ٩.٨ هو التسارع بالمتر/ث² مش المسافة.",
       "en": "Distance = ½ × acceleration × time² = ½ × 9.8 × 1 = 4.9 m. The 9.8 option is the acceleration, not the distance."
@@ -1854,12 +1854,12 @@
     },
     "options": [
       {
-        "ar": "١٩٧",
-        "en": "197"
-      },
-      {
         "ar": "٧٩",
         "en": "79"
+      },
+      {
+        "ar": "١٩٧",
+        "en": "197"
       },
       {
         "ar": "٢٦",
@@ -1870,7 +1870,7 @@
         "en": "47"
       }
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "explanation": {
       "ar": "الذهب Au عدده الذري ٧٩، والرقم ١٩٧ هو العدد الكتلي للنظير الشائع.",
       "en": "Gold is Au with atomic number 79; 197 is the mass number of its common isotope."
@@ -1895,23 +1895,23 @@
     },
     "options": [
       {
-        "ar": "الهالوجينات",
-        "en": "The halogens"
+        "ar": "الفلزات القلوية",
+        "en": "The alkali metals"
       },
       {
         "ar": "الغازات النبيلة",
         "en": "The noble gases"
       },
       {
-        "ar": "الفلزات القلوية",
-        "en": "The alkali metals"
+        "ar": "الهالوجينات",
+        "en": "The halogens"
       },
       {
         "ar": "الفلزات الانتقالية",
         "en": "The transition metals"
       }
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "explanation": {
       "ar": "الصوديوم فلز قلوي، زي الليثيوم والبوتاسيوم. بيتفاعل بشدة مع الماء، وده اللي بيخليه مختلف عن الغازات النبيلة المستقرة.",
       "en": "Sodium is an alkali metal, like lithium and potassium. It reacts vigorously with water, unlike the stable noble gases."
@@ -1940,19 +1940,19 @@
         "en": "13 J"
       },
       {
-        "ar": "٣٠ جول",
-        "en": "30 J"
+        "ar": "٣.٣ جول",
+        "en": "3.3 J"
       },
       {
         "ar": "١٠ جول",
         "en": "10 J"
       },
       {
-        "ar": "٣.٣ جول",
-        "en": "3.3 J"
+        "ar": "٣٠ جول",
+        "en": "30 J"
       }
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "explanation": {
       "ar": "الشغل = القوة × المسافة = ١٠ × ٣ = ٣٠ جول. لو القوة عمودية على الحركة الشغل بيبقى صفر.",
       "en": "Work = force × distance = 10 × 3 = 30 J. A force perpendicular to the motion does no work."
@@ -1985,15 +1985,15 @@
         "en": "0.05 W"
       },
       {
-        "ar": "١٨٠ واط",
-        "en": "180 W"
-      },
-      {
         "ar": "٢٠ واط",
         "en": "20 W"
+      },
+      {
+        "ar": "١٨٠ واط",
+        "en": "180 W"
       }
     ],
-    "correctIndex": 3,
+    "correctIndex": 2,
     "explanation": {
       "ar": "القدرة = الشغل ÷ الزمن = ٦٠ ÷ ٣ = ٢٠ واط. الواط = جول لكل ثانية.",
       "en": "Power = work ÷ time = 60 ÷ 3 = 20 W. A watt is one joule per second."
@@ -2022,19 +2022,19 @@
         "en": "5 kg·m/s"
       },
       {
-        "ar": "١٨ كجم·م/ث",
-        "en": "18 kg·m/s"
-      },
-      {
         "ar": "٦ كجم·م/ث",
         "en": "6 kg·m/s"
+      },
+      {
+        "ar": "١٨ كجم·م/ث",
+        "en": "18 kg·m/s"
       },
       {
         "ar": "١.٥ كجم·م/ث",
         "en": "1.5 kg·m/s"
       }
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "explanation": {
       "ar": "الزخم = الكتلة × السرعة = ٢ × ٣ = ٦ كجم·م/ث. الرقم ١٨ هو ضرب الكتلة في مربع السرعة، وده مش الزخم.",
       "en": "Momentum = mass × velocity = 2 × 3 = 6 kg·m/s. The 18 option multiplies mass by the square of the speed, which is not momentum."
@@ -2059,23 +2059,23 @@
     },
     "options": [
       {
-        "ar": "٦ جول",
-        "en": "6 J"
+        "ar": "٩ جول",
+        "en": "9 J"
       },
       {
         "ar": "٣ جول",
         "en": "3 J"
       },
       {
-        "ar": "٩ جول",
-        "en": "9 J"
+        "ar": "٦ جول",
+        "en": "6 J"
       },
       {
         "ar": "١٨ جول",
         "en": "18 J"
       }
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "explanation": {
       "ar": "طاقة الحركة = ½ × الكتلة × مربع السرعة = ½ × ٢ × ٩ = ٩ جول. الرقم ٦ هو الزخم، مش الطاقة.",
       "en": "Kinetic energy = ½ × mass × velocity² = ½ × 2 × 9 = 9 J. The 6 option is the momentum, not the energy."
@@ -2104,19 +2104,19 @@
         "en": "20 m/s²"
       },
       {
-        "ar": "٠.٢ م/ث²",
-        "en": "0.2 m/s²"
+        "ar": "٥ م/ث²",
+        "en": "5 m/s²"
       },
       {
         "ar": "٨٠ م/ث²",
         "en": "80 m/s²"
       },
       {
-        "ar": "٥ م/ث²",
-        "en": "5 m/s²"
+        "ar": "٠.٢ م/ث²",
+        "en": "0.2 m/s²"
       }
     ],
-    "correctIndex": 3,
+    "correctIndex": 1,
     "explanation": {
       "ar": "التسارع = التغير في السرعة ÷ الزمن = ٢٠ ÷ ٤ = ٥ م/ث². الرقم ٨٠ هو ضرب بدل قسمة.",
       "en": "Acceleration = change in velocity ÷ time = 20 ÷ 4 = 5 m/s². The 80 option multiplies instead of dividing."
@@ -2182,12 +2182,12 @@
     },
     "options": [
       {
-        "ar": "x⁴",
-        "en": "x⁴"
-      },
-      {
         "ar": "x⁴/4 + ثابت",
         "en": "x⁴/4 + constant"
+      },
+      {
+        "ar": "x⁴",
+        "en": "x⁴"
       },
       {
         "ar": "4x³",
@@ -2198,7 +2198,7 @@
         "en": "3x²"
       }
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "explanation": {
       "ar": "قاعدة القوة للتكامل: ∫xⁿ dx = xⁿ⁺¹/(n+1) + ثابت، فناتج x³ هو x⁴/4. الاختيار 3x² هو المشتقة مش التكامل.",
       "en": "The power rule for integration: ∫xⁿ dx = xⁿ⁺¹/(n+1) + constant, so x³ gives x⁴/4. The 3x² option is the derivative."
@@ -2223,23 +2223,23 @@
     },
     "options": [
       {
-        "ar": "5x⁶",
-        "en": "5x⁶"
+        "ar": "5x⁴",
+        "en": "5x⁴"
       },
       {
         "ar": "x⁴",
         "en": "x⁴"
       },
       {
-        "ar": "5x⁴",
-        "en": "5x⁴"
+        "ar": "5x⁶",
+        "en": "5x⁶"
       },
       {
         "ar": "x⁶/6",
         "en": "x⁶/6"
       }
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "explanation": {
       "ar": "بقاعدة القوة: n·xⁿ⁻¹ = 5x⁴. الاختيار x⁶/6 هو التكامل.",
       "en": "By the power rule the derivative is 5x⁴. The x⁶/6 option is the integral."
@@ -2305,12 +2305,12 @@
     },
     "options": [
       {
-        "ar": "من الاسم اللاتيني ferrum",
-        "en": "The Latin word ferrum"
-      },
-      {
         "ar": "من اسم مكتشفه",
         "en": "Its discoverer’s name"
+      },
+      {
+        "ar": "من الاسم اللاتيني ferrum",
+        "en": "The Latin word ferrum"
       },
       {
         "ar": "من كلمة fusion",
@@ -2321,7 +2321,7 @@
         "en": "The word fluoride"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": {
       "ar": "Fe من ferrum، الاسم اللاتيني للحديد. الحديد معروف من عصور ما قبل التاريخ، ومش منسوب لمكتشف واحد.",
       "en": "Fe comes from ferrum, the Latin name for iron. Iron has been known since prehistory, so it is not named after a discoverer."
@@ -2346,23 +2346,23 @@
     },
     "options": [
       {
-        "ar": "دالتون سنة ١٨٠٣",
-        "en": "Dalton in 1803"
+        "ar": "همفري ديفي سنة ١٨٠٧",
+        "en": "Humphry Davy in 1807"
       },
       {
         "ar": "مندليف سنة ١٨٦٩",
         "en": "Mendeleev in 1869"
       },
       {
-        "ar": "همفري ديفي سنة ١٨٠٧",
-        "en": "Humphry Davy in 1807"
+        "ar": "دالتون سنة ١٨٠٣",
+        "en": "Dalton in 1803"
       },
       {
         "ar": "لافوازيه سنة ١٧٨٩",
         "en": "Lavoisier in 1789"
       }
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "explanation": {
       "ar": "ديفي عزل الصوديوم سنة ١٨٠٧ بالتحليل الكهربي للصودا الكاوية. مندليف عمل الجدول الدوري سنة ١٨٦٩، وده حاجة تانية.",
       "en": "Davy isolated sodium in 1807 by electrolysing caustic soda. Mendeleev’s periodic table came in 1869, which is a different thing."
@@ -2391,19 +2391,19 @@
         "en": "Solid"
       },
       {
-        "ar": "بلازما",
-        "en": "Plasma"
+        "ar": "غاز",
+        "en": "Gas"
       },
       {
         "ar": "سائل",
         "en": "Liquid"
       },
       {
-        "ar": "غاز",
-        "en": "Gas"
+        "ar": "بلازما",
+        "en": "Plasma"
       }
     ],
-    "correctIndex": 3,
+    "correctIndex": 1,
     "explanation": {
       "ar": "الأكسجين غاز عند ٢٥°م، زي النيتروجين. عشان كده الهوا اللي بنتنفسه غازات مش سوائل.",
       "en": "Oxygen is a gas at 25 °C, like nitrogen. That is why the air we breathe is gas, not liquid."
@@ -2436,15 +2436,15 @@
         "en": "11.2 km/s"
       },
       {
-        "ar": "٥٩.٥ كم/ث",
-        "en": "59.5 km/s"
-      },
-      {
         "ar": "٦١٧ كم/ث",
         "en": "617 km/s"
+      },
+      {
+        "ar": "٥٩.٥ كم/ث",
+        "en": "59.5 km/s"
       }
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "explanation": {
       "ar": "المشتري ٥٩.٥ كم/ث، أعلى بكتير من الأرض (١١.٢) بسبب كتلته الكبيرة. الرقم ٦١٧ بتاع الشمس.",
       "en": "Jupiter is 59.5 km/s, far above Earth’s 11.2 because of its mass. The 617 figure belongs to the Sun."
@@ -2473,19 +2473,19 @@
         "en": "About 25 days"
       },
       {
-        "ar": "حوالي ٢٤ ساعة",
-        "en": "About 24 hours"
-      },
-      {
         "ar": "حوالي ٢٤٣ يوم",
         "en": "About 243 days"
+      },
+      {
+        "ar": "حوالي ٢٤ ساعة",
+        "en": "About 24 hours"
       },
       {
         "ar": "حوالي ١٠ ساعات",
         "en": "About 10 hours"
       }
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "explanation": {
       "ar": "دورة الزهرة حول نفسها ٥٨٣٢.٦ ساعة سالبة، يعني حوالي ٢٤٣ يوم أرضي، وأطول من سنتها اللي حوالي ٢٢٥ يوم. الإشارة السالبة معناها الدوران المعاكس.",
       "en": "Venus rotates in 5,832.6 hours with a negative sign, about 243 Earth days, longer than its 225-day year. The negative sign marks the retrograde spin."
@@ -2551,23 +2551,23 @@
     },
     "options": [
       {
-        "ar": "بيتضاعف",
-        "en": "It doubles"
+        "ar": "بيقل للنص",
+        "en": "It halves"
       },
       {
         "ar": "بيبقى ٤ أمثاله",
         "en": "It becomes four times larger"
       },
       {
-        "ar": "بيقل للنص",
-        "en": "It halves"
+        "ar": "بيتضاعف",
+        "en": "It doubles"
       },
       {
         "ar": "بيفضل زي ما هو",
         "en": "It stays the same"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": {
       "ar": "من قانون الغاز المثالي PV = nRT: عند حجم ثابت، الضغط بيتناسب طرديًا مع درجة الحرارة المطلقة، فالضعف يضاعف الضغط.",
       "en": "From PV = nRT, at fixed volume the pressure is proportional to absolute temperature, so doubling it doubles the pressure."
@@ -2600,15 +2600,15 @@
         "en": "It drops to a quarter"
       },
       {
-        "ar": "بيقل للنص",
-        "en": "It halves"
-      },
-      {
         "ar": "بيتضاعف",
         "en": "It doubles"
+      },
+      {
+        "ar": "بيقل للنص",
+        "en": "It halves"
       }
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "explanation": {
       "ar": "التردد الزاوي ω = √(k/m)، فلو m بقت ٤ أمثالها، ω بتقل بـ√٤ = ٢، يعني للنص. التردد مش بيعتمد على سعة الحركة.",
       "en": "Angular frequency is ω = √(k/m). Four times the mass gives √4 = 2, so half the frequency. It does not depend on amplitude."
@@ -2633,23 +2633,23 @@
     },
     "options": [
       {
-        "ar": "زي ما هي",
-        "en": "The same"
+        "ar": "٤ مرات",
+        "en": "4 times"
       },
       {
         "ar": "٨ مرات",
         "en": "8 times"
       },
       {
-        "ar": "٤ مرات",
-        "en": "4 times"
+        "ar": "زي ما هي",
+        "en": "The same"
       },
       {
         "ar": "مرتين",
         "en": "2 times"
       }
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "explanation": {
       "ar": "طاقة الحركة = ½mv²، والسرعة مربعة، فالضعف بيبقى ٢² = ٤ أمثال. الزخم بس هو اللي بيتضاعف مرتين.",
       "en": "Kinetic energy is ½mv² and the speed is squared, so doubling gives 2² = 4 times. Only the momentum doubles."
@@ -2674,8 +2674,8 @@
     },
     "options": [
       {
-        "ar": "٣٠°",
-        "en": "30°"
+        "ar": "حوالي ١٩.٥°",
+        "en": "About 19.5°"
       },
       {
         "ar": "٦٠°",
@@ -2686,11 +2686,11 @@
         "en": "48.6°"
       },
       {
-        "ar": "حوالي ١٩.٥°",
-        "en": "About 19.5°"
+        "ar": "٣٠°",
+        "en": "30°"
       }
     ],
-    "correctIndex": 3,
+    "correctIndex": 0,
     "explanation": {
       "ar": "قانون سنل: sinθ₁/sinθ₂ = n₂/n₁، فـ sinθ₂ = sin30° ÷ ١.٥ = ٠.٣٣٣، وθ₂ ≈ ١٩.٥°. الشعاع بيقرب من العمود جوه الزجاج.",
       "en": "Snell: sinθ₁/sinθ₂ = n₂/n₁, so sinθ₂ = sin30° ÷ 1.5 = 0.333 and θ₂ ≈ 19.5°. The ray bends toward the normal inside the glass."
@@ -2719,19 +2719,19 @@
         "en": "3 V"
       },
       {
-        "ar": "٨ فولت",
-        "en": "8 V"
-      },
-      {
         "ar": "١٢ فولت",
         "en": "12 V"
+      },
+      {
+        "ar": "٨ فولت",
+        "en": "8 V"
       },
       {
         "ar": "٠.٣٣ فولت",
         "en": "0.33 V"
       }
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "explanation": {
       "ar": "قانون أوم: الجهد = التيار × المقاومة = ٢ × ٦ = ١٢ فولت.",
       "en": "Ohm’s law: voltage = current × resistance = 2 × 6 = 12 V."
@@ -2760,19 +2760,19 @@
         "en": "It all goes to the heavier one"
       },
       {
-        "ar": "بيفضل ثابت، وكل واحد بياخد زخم مساوي ومعاكس للتاني",
-        "en": "It stays zero, each gains equal and opposite momentum"
+        "ar": "بيزيد لأنهم اتحركوا",
+        "en": "It increases because they moved"
       },
       {
         "ar": "بيبقى ضعف الزخم الأصلي",
         "en": "It doubles"
       },
       {
-        "ar": "بيزيد لأنهم اتحركوا",
-        "en": "It increases because they moved"
+        "ar": "بيفضل ثابت، وكل واحد بياخد زخم مساوي ومعاكس للتاني",
+        "en": "It stays zero, each gains equal and opposite momentum"
       }
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "explanation": {
       "ar": "الزخم محفوظ في نظام مفيش عليه قوة خارجية. الدفع الداخلي بيدي كل جسم زخم مساوي ومعاكس، فالمجموع بيفضل صفر.",
       "en": "Momentum is conserved when no external force acts. The internal push gives each body equal and opposite momentum, so the total stays zero."
@@ -2797,8 +2797,8 @@
     },
     "options": [
       {
-        "ar": "-1/x",
-        "en": "−1/x"
+        "ar": "-1/x²",
+        "en": "−1/x²"
       },
       {
         "ar": "1/x²",
@@ -2809,11 +2809,11 @@
         "en": "ln x"
       },
       {
-        "ar": "-1/x²",
-        "en": "−1/x²"
+        "ar": "-1/x",
+        "en": "−1/x"
       }
     ],
-    "correctIndex": 3,
+    "correctIndex": 0,
     "explanation": {
       "ar": "1/x = x⁻¹، وبقاعدة القوة: n·xⁿ⁻¹ = −1·x⁻² = −1/x².",
       "en": "1/x is x⁻¹, and the power rule gives −1·x⁻² = −1/x²."
@@ -2838,8 +2838,8 @@
     },
     "options": [
       {
-        "ar": "√x/2",
-        "en": "√x/2"
+        "ar": "1/(2√x)",
+        "en": "1/(2√x)"
       },
       {
         "ar": "1/√x",
@@ -2850,11 +2850,11 @@
         "en": "2√x"
       },
       {
-        "ar": "1/(2√x)",
-        "en": "1/(2√x)"
+        "ar": "√x/2",
+        "en": "√x/2"
       }
     ],
-    "correctIndex": 3,
+    "correctIndex": 0,
     "explanation": {
       "ar": "√x = x^(١/٢)، فالمشتقة ½·x^(−١/٢) = ١/(٢√x).",
       "en": "√x is x^(1/2), so the derivative is ½·x^(−1/2) = 1/(2√x)."
@@ -2883,19 +2883,19 @@
         "en": "31"
       },
       {
-        "ar": "٢٥",
-        "en": "25"
+        "ar": "٦٢٥",
+        "en": "625"
       },
       {
         "ar": "١٦٨",
         "en": "168"
       },
       {
-        "ar": "٦٢٥",
-        "en": "625"
+        "ar": "٢٥",
+        "en": "25"
       }
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "explanation": {
       "ar": "٤٩ + ٥٧٦ = ٦٢٥، والجزر ٢٥. الرقم ٦٢٥ هو مربع الوتر.",
       "en": "49 + 576 = 625 and the square root is 25. The 625 option is the square of the hypotenuse."
@@ -2928,15 +2928,15 @@
         "en": "180°"
       },
       {
-        "ar": "٩٠°",
-        "en": "90°"
-      },
-      {
         "ar": "٢٧٠°",
         "en": "270°"
+      },
+      {
+        "ar": "٩٠°",
+        "en": "90°"
       }
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "explanation": {
       "ar": "مجموع زوايا المثلث ١٨٠°، والزاوية القائمة ٩٠°، فالباقي ٩٠°.",
       "en": "A triangle’s angles sum to 180°; the right angle takes 90°, leaving 90°."
@@ -2961,12 +2961,12 @@
     },
     "options": [
       {
-        "ar": "٦٣٧٨ كم",
-        "en": "6,378 km"
-      },
-      {
         "ar": "٦٣٧ كم",
         "en": "637 km"
+      },
+      {
+        "ar": "٦٣٧٨ كم",
+        "en": "6,378 km"
       },
       {
         "ar": "١٢,٧٥٦ كم",
@@ -2977,7 +2977,7 @@
         "en": "71,492 km"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": {
       "ar": "الأرض ٦٣٧٨ كم عند خط الاستواء. الرقم ٧١,٤٩٢ هو نصف قطر المشتري، و١٢,٧٥٦ هو القطر مش نصف القطر.",
       "en": "Earth is 6,378 km at the equator. The 71,492 figure is Jupiter’s radius, and 12,756 is the diameter, not the radius."
@@ -3010,15 +3010,15 @@
         "en": "11,209 km"
       },
       {
-        "ar": "٧١,٤٩٢ كم",
-        "en": "71,492 km"
-      },
-      {
         "ar": "٦٠,٢٦٨ كم",
         "en": "60,268 km"
+      },
+      {
+        "ar": "٧١,٤٩٢ كم",
+        "en": "71,492 km"
       }
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "explanation": {
       "ar": "المشتري ٧١,٤٩٢ كم، وزحل ٦٠,٢٦٨ كم. الرقم ١١,٢٠٩ هو نسبة نصف قطر المشتري للأرض مش الكيلومترات.",
       "en": "Jupiter is 71,492 km and Saturn 60,268 km. The 11,209 figure is Jupiter’s radius in Earth radii, not kilometres."
@@ -3043,23 +3043,23 @@
     },
     "options": [
       {
-        "ar": "حوالي ٠.٨٢",
-        "en": "About 0.82"
+        "ar": "حوالي ٢.٥",
+        "en": "About 2.5"
       },
       {
         "ar": "حوالي ١.٥",
         "en": "About 1.5"
       },
       {
-        "ar": "حوالي ٢.٥",
-        "en": "About 2.5"
+        "ar": "حوالي ٠.٨٢",
+        "en": "About 0.82"
       },
       {
         "ar": "حوالي ٠.١",
         "en": "About 0.1"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": {
       "ar": "كتلة الزهرة ٠.٨١٥ من كتلة الأرض حسب NASA، فهي أقرب كوكب للأرض في الحجم والكتلة.",
       "en": "Venus is 0.815 Earth masses according to NASA, the closest planet to Earth in size and mass."
@@ -3084,8 +3084,8 @@
     },
     "options": [
       {
-        "ar": "١١.٢ كم/ث",
-        "en": "11.2 km/s"
+        "ar": "٣٥.٥ كم/ث",
+        "en": "35.5 km/s"
       },
       {
         "ar": "٥٩.٥ كم/ث",
@@ -3096,17 +3096,1042 @@
         "en": "9.8 km/s"
       },
       {
-        "ar": "٣٥.٥ كم/ث",
-        "en": "35.5 km/s"
+        "ar": "١١.٢ كم/ث",
+        "en": "11.2 km/s"
       }
     ],
-    "correctIndex": 3,
+    "correctIndex": 0,
     "explanation": {
       "ar": "زحل ٣٥.٥ كم/ث، أقل من المشتري (٥٩.٥) وأعلى من الأرض (١١.٢).",
       "en": "Saturn is 35.5 km/s, below Jupiter’s 59.5 and above Earth’s 11.2."
     },
     "source": "NASA Saturn Fact Sheet (NSSDCA)",
     "reference": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/saturnfact.html",
+    "tags": [
+      "planets",
+      "gravity"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-ch-015",
+    "game": "science-core",
+    "category": "chemistry",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": {
+      "ar": "الهيدروجين عدده الذري كام؟",
+      "en": "What is the atomic number of hydrogen?"
+    },
+    "options": [
+      {
+        "ar": "٧",
+        "en": "7"
+      },
+      {
+        "ar": "٢",
+        "en": "2"
+      },
+      {
+        "ar": "١",
+        "en": "1"
+      },
+      {
+        "ar": "٨",
+        "en": "8"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ar": "الهيدروجين H عدده الذري ١: بروتون واحد في النواة، وأخف عنصر في الجدول الدوري.",
+      "en": "Hydrogen is H with atomic number 1: one proton, the lightest element."
+    },
+    "source": "PubChem — Hydrogen",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/Hydrogen",
+    "tags": [
+      "elements",
+      "atomic-number"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-ch-016",
+    "game": "science-core",
+    "category": "chemistry",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": {
+      "ar": "النيتروجين عدده الذري كام؟",
+      "en": "What is the atomic number of nitrogen?"
+    },
+    "options": [
+      {
+        "ar": "٨",
+        "en": "8"
+      },
+      {
+        "ar": "١٤",
+        "en": "14"
+      },
+      {
+        "ar": "٧",
+        "en": "7"
+      },
+      {
+        "ar": "٥",
+        "en": "5"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ar": "النيتروجين N عدده الذري ٧، والرقم ١٤ هو العدد الكتلي للنظير الشائع.",
+      "en": "Nitrogen is N with atomic number 7; 14 is the mass number of its common isotope."
+    },
+    "source": "PubChem — Nitrogen",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/Nitrogen",
+    "tags": [
+      "elements",
+      "atomic-number"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-ch-017",
+    "game": "science-core",
+    "category": "chemistry",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "ar": "الكالسيوم بينتمي لأي عائلة في الجدول الدوري؟",
+      "en": "Which family does calcium belong to?"
+    },
+    "options": [
+      {
+        "ar": "الفلزات القلوية",
+        "en": "The alkali metals"
+      },
+      {
+        "ar": "الغازات النبيلة",
+        "en": "The noble gases"
+      },
+      {
+        "ar": "الهالوجينات",
+        "en": "The halogens"
+      },
+      {
+        "ar": "الفلزات القلوية الترابية",
+        "en": "The alkaline earth metals"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ar": "الكالسيوم Ca فلز قلوي ترابي، زي الماغنسيوم. الفلزات القلوية (زي الصوديوم) عائلة تانية أقوى في التفاعل.",
+      "en": "Calcium is an alkaline earth metal, like magnesium. The alkali metals, such as sodium, are a different and more reactive family."
+    },
+    "source": "PubChem — Calcium",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/Calcium",
+    "tags": [
+      "elements",
+      "periodic-table"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-ch-018",
+    "game": "science-core",
+    "category": "chemistry",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": {
+      "ar": "الكلور بينتمي لأي عائلة؟",
+      "en": "Which family does chlorine belong to?"
+    },
+    "options": [
+      {
+        "ar": "الغازات النبيلة",
+        "en": "The noble gases"
+      },
+      {
+        "ar": "الفلزات القلوية الترابية",
+        "en": "The alkaline earth metals"
+      },
+      {
+        "ar": "الهالوجينات",
+        "en": "The halogens"
+      },
+      {
+        "ar": "الفلزات الانتقالية",
+        "en": "The transition metals"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ar": "الكلور Cl هالوجين، زي الفلور والبروم. غاز عند درجة حرارة الغرفة وبيتفاعل بشدة.",
+      "en": "Chlorine is a halogen, like fluorine and bromine. It is a gas at room temperature and highly reactive."
+    },
+    "source": "PubChem — Chlorine",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/Chlorine",
+    "tags": [
+      "elements",
+      "periodic-table"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-ch-019",
+    "game": "science-core",
+    "category": "chemistry",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": {
+      "ar": "النحاس عدده الذري كام؟",
+      "en": "What is the atomic number of copper?"
+    },
+    "options": [
+      {
+        "ar": "٦٣",
+        "en": "63"
+      },
+      {
+        "ar": "٢٩",
+        "en": "29"
+      },
+      {
+        "ar": "٢٦",
+        "en": "26"
+      },
+      {
+        "ar": "٣٠",
+        "en": "30"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ar": "النحاس Cu عدده الذري ٢٩، والرقم ٦٣ هو العدد الكتلي للنظير الشائع.",
+      "en": "Copper is Cu with atomic number 29; 63 is the mass number of its common isotope."
+    },
+    "source": "PubChem — Copper",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/Copper",
+    "tags": [
+      "elements",
+      "atomic-number"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-ch-020",
+    "game": "science-core",
+    "category": "chemistry",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "ar": "الذهب بينتمي لأي تصنيف؟",
+      "en": "How is gold classified?"
+    },
+    "options": [
+      {
+        "ar": "غاز نبيل",
+        "en": "A noble gas"
+      },
+      {
+        "ar": "لافلز",
+        "en": "A nonmetal"
+      },
+      {
+        "ar": "فلز انتقالي",
+        "en": "A transition metal"
+      },
+      {
+        "ar": "هالوجين",
+        "en": "A halogen"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ar": "الذهب فلز انتقالي، زي النحاس والفضة. عشان كده بيوصل الكهرباء والحرارة كويس.",
+      "en": "Gold is a transition metal, like copper and silver, which is why it conducts heat and electricity well."
+    },
+    "source": "PubChem — Gold",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/Gold",
+    "tags": [
+      "elements",
+      "periodic-table"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-ch-021",
+    "game": "science-core",
+    "category": "chemistry",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": {
+      "ar": "الكربون لافلز ولا فلز؟",
+      "en": "Is carbon a metal or a nonmetal?"
+    },
+    "options": [
+      {
+        "ar": "لافلز",
+        "en": "A nonmetal"
+      },
+      {
+        "ar": "فلز",
+        "en": "A metal"
+      },
+      {
+        "ar": "غاز نبيل",
+        "en": "A noble gas"
+      },
+      {
+        "ar": "فلز انتقالي",
+        "en": "A transition metal"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ar": "الكربون C لافلز، وهو أساس الكيمياء العضوية. صوره المختلفة (جرافيت وألماس) ليها خواص مختلفة.",
+      "en": "Carbon is a nonmetal and the basis of organic chemistry. Its different forms, graphite and diamond, behave very differently."
+    },
+    "source": "PubChem — Carbon",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/Carbon",
+    "tags": [
+      "elements",
+      "periodic-table"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-ch-022",
+    "game": "science-core",
+    "category": "chemistry",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "ar": "إيه اللي بيميز الهالوجينات؟",
+      "en": "What characterises the halogens?"
+    },
+    "options": [
+      {
+        "ar": "عناصر شديدة التفاعل وبتكوّن أملاح مع الفلزات",
+        "en": "Highly reactive elements that form salts with metals"
+      },
+      {
+        "ar": "كلها غازات نبيلة",
+        "en": "They are all noble gases"
+      },
+      {
+        "ar": "كلها فلزات صلبة",
+        "en": "They are all solid metals"
+      },
+      {
+        "ar": "عناصر خاملة ما بتتفاعلش",
+        "en": "Inert elements that do not react"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ar": "الهالوجينات (فلور، كلور، بروم، يود) شديدة التفاعل وبتكوّن أملاح، وده أصل اسمهم: مكوّنو الملح.",
+      "en": "The halogens (fluorine, chlorine, bromine, iodine) are highly reactive and form salts, which is where the name comes from: salt formers."
+    },
+    "source": "PubChem — Chlorine",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/Chlorine",
+    "tags": [
+      "elements",
+      "periodic-table"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-ch-023",
+    "game": "science-core",
+    "category": "chemistry",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "ar": "الفلزات القلوية زي الصوديوم بتتفاعل مع الماء إزاي؟",
+      "en": "How do alkali metals such as sodium react with water?"
+    },
+    "options": [
+      {
+        "ar": "بتدوب من غير أي تفاعل",
+        "en": "They dissolve without reacting"
+      },
+      {
+        "ar": "ما بتتفاعلش خالص",
+        "en": "They do not react at all"
+      },
+      {
+        "ar": "بتطلع أكسجين",
+        "en": "They release oxygen"
+      },
+      {
+        "ar": "بتتفاعل بشدة وبتطلع هيدروجين وحرارة",
+        "en": "They react vigorously, releasing hydrogen and heat"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ar": "الصوديوم مع الماء بيدي هيدروكسيد الصوديوم وهيدروجين وحرارة كبيرة، وده اللي بيخليه خطر في المعمل.",
+      "en": "Sodium with water gives sodium hydroxide, hydrogen and a lot of heat, which is what makes it hazardous in the lab."
+    },
+    "source": "PubChem — Chlorine",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/Chlorine",
+    "tags": [
+      "elements",
+      "reactions"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-ch-024",
+    "game": "science-core",
+    "category": "chemistry",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": {
+      "ar": "الأكسجين لافلز ولا فلز؟",
+      "en": "Is oxygen a metal or a nonmetal?"
+    },
+    "options": [
+      {
+        "ar": "شبه فلز",
+        "en": "A metalloid"
+      },
+      {
+        "ar": "فلز",
+        "en": "A metal"
+      },
+      {
+        "ar": "فلز انتقالي",
+        "en": "A transition metal"
+      },
+      {
+        "ar": "لافلز",
+        "en": "A nonmetal"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ar": "الأكسجين O لافلز، زي النيتروجين والكربون. وهو تاني أكبر مكوّن للهوا بعد النيتروجين.",
+      "en": "Oxygen is a nonmetal, like nitrogen and carbon, and the second most abundant component of air after nitrogen."
+    },
+    "source": "PubChem — Oxygen",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/Oxygen",
+    "tags": [
+      "elements",
+      "periodic-table"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-ch-025",
+    "game": "science-core",
+    "category": "chemistry",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "ar": "النحاس ليه بيستخدم في الأسلاك الكهربية؟",
+      "en": "Why is copper used in electrical wiring?"
+    },
+    "options": [
+      {
+        "ar": "لأنه لافلز خفيف",
+        "en": "Because it is a light nonmetal"
+      },
+      {
+        "ar": "لأنه مش بيتفاعل مع الكهرباء",
+        "en": "Because it does not interact with electricity"
+      },
+      {
+        "ar": "لأنه غاز نبيل",
+        "en": "Because it is a noble gas"
+      },
+      {
+        "ar": "لأنه فلز بيوصل الكهرباء كويس",
+        "en": "Because it is a metal that conducts electricity well"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ar": "النحاس فلز انتقالي، والإلكترونات الحرة فيه بتخليه موصل ممتاز، وكمان بيتشكّل بسهولة.",
+      "en": "Copper is a transition metal whose free electrons make it an excellent conductor, and it is also easy to shape."
+    },
+    "source": "PubChem — Copper",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/Copper",
+    "tags": [
+      "elements",
+      "conductivity"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-ma-014",
+    "game": "science-core",
+    "category": "math",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "ar": "مجموع الأعداد من ١ لـ ١٠٠ كام؟",
+      "en": "What is the sum of the numbers from 1 to 100?"
+    },
+    "options": [
+      {
+        "ar": "١٠٠٠٠",
+        "en": "10,000"
+      },
+      {
+        "ar": "٥٠٠٠",
+        "en": "5000"
+      },
+      {
+        "ar": "٥٠٥",
+        "en": "505"
+      },
+      {
+        "ar": "٥٠٥٠",
+        "en": "5050"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ar": "مجموع متتابعة حسابية = عدد الحدود × (أول حد + آخر حد) ÷ ٢ = ١٠٠ × ١٠١ ÷ ٢ = ٥٠٥٠.",
+      "en": "An arithmetic series sums to n × (first + last) ÷ 2 = 100 × 101 ÷ 2 = 5050."
+    },
+    "source": "Sum of an arithmetic progression (n × (first + last) / 2)",
+    "reference": "https://en.wikipedia.org/wiki/Arithmetic_progression",
+    "tags": [
+      "series",
+      "algebra"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-ma-015",
+    "game": "science-core",
+    "category": "math",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": {
+      "ar": "مجموع الأعداد من ١ لـ ١٠ كام؟",
+      "en": "What is the sum of the numbers from 1 to 10?"
+    },
+    "options": [
+      {
+        "ar": "٤٥",
+        "en": "45"
+      },
+      {
+        "ar": "٥٠",
+        "en": "50"
+      },
+      {
+        "ar": "٥٥",
+        "en": "55"
+      },
+      {
+        "ar": "١٠٠",
+        "en": "100"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ar": "١٠ × ١١ ÷ ٢ = ٥٥. الطريقة نفسها بتنفع لأي متتابعة حسابية.",
+      "en": "10 × 11 ÷ 2 = 55, the same rule for any arithmetic series."
+    },
+    "source": "Sum of an arithmetic progression (n × (first + last) / 2)",
+    "reference": "https://en.wikipedia.org/wiki/Arithmetic_progression",
+    "tags": [
+      "series",
+      "algebra"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-ma-016",
+    "game": "science-core",
+    "category": "math",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": {
+      "ar": "في معادلة من الدرجة التانية، لو المميز (b² − 4ac) أصغر من صفر، يبقى إيه؟",
+      "en": "In a quadratic equation, if the discriminant (b² − 4ac) is negative, what follows?"
+    },
+    "options": [
+      {
+        "ar": "مفيش جذور حقيقية، بس فيه جذرين مركبين",
+        "en": "There are no real roots, but two complex roots"
+      },
+      {
+        "ar": "فيه جذر حقيقي واحد مكرر",
+        "en": "There is one repeated real root"
+      },
+      {
+        "ar": "المعادلة ملهاش حل خالص",
+        "en": "The equation has no solutions at all"
+      },
+      {
+        "ar": "فيه جذرين حقيقيين مختلفين",
+        "en": "There are two distinct real roots"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ar": "المميز السالب معناه مفيش جذور حقيقية، لكن فيه جذرين مركبين مترافقين. لو صفر يبقى جذر واحد مكرر، ولو موجب يبقى جذرين حقيقيين.",
+      "en": "A negative discriminant means no real roots but two complex conjugate roots. Zero gives one repeated root, positive gives two real roots."
+    },
+    "source": "Quadratic formula and the discriminant",
+    "reference": "https://en.wikipedia.org/wiki/Quadratic_formula",
+    "tags": [
+      "algebra",
+      "quadratics"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-ma-017",
+    "game": "science-core",
+    "category": "math",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "ar": "جذور المعادلة x² − 5x + 6 = 0 هي؟",
+      "en": "What are the roots of x² − 5x + 6 = 0?"
+    },
+    "options": [
+      {
+        "ar": "٥ و٦",
+        "en": "5 and 6"
+      },
+      {
+        "ar": "−٢ و−٣",
+        "en": "−2 and −3"
+      },
+      {
+        "ar": "٢ و٣",
+        "en": "2 and 3"
+      },
+      {
+        "ar": "١ و٦",
+        "en": "1 and 6"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ar": "بتحليل: (x−2)(x−3) = 0، فالجذور ٢ و٣. مجموعهم ٥ وحاصل ضربهم ٦، وده مطابق لمعاملات المعادلة.",
+      "en": "Factoring gives (x−2)(x−3) = 0, so the roots are 2 and 3. They add to 5 and multiply to 6, matching the coefficients."
+    },
+    "source": "Quadratic formula and the discriminant",
+    "reference": "https://en.wikipedia.org/wiki/Quadratic_formula",
+    "tags": [
+      "algebra",
+      "quadratics"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-ph-024",
+    "game": "science-core",
+    "category": "physics",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": {
+      "ar": "جهد ١٢ فولت على مقاومة ٣ أوم. التيار كام؟",
+      "en": "12 V across a 3 Ω resistor gives what current?"
+    },
+    "options": [
+      {
+        "ar": "٩ أمبير",
+        "en": "9 A"
+      },
+      {
+        "ar": "٣٦ أمبير",
+        "en": "36 A"
+      },
+      {
+        "ar": "٠.٢٥ أمبير",
+        "en": "0.25 A"
+      },
+      {
+        "ar": "٤ أمبير",
+        "en": "4 A"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ar": "قانون أوم: التيار = الجهد ÷ المقاومة = ١٢ ÷ ٣ = ٤ أمبير.",
+      "en": "Ohm’s law: current = voltage ÷ resistance = 12 ÷ 3 = 4 A."
+    },
+    "source": "Ohm’s law (V = IR)",
+    "reference": "https://en.wikipedia.org/wiki/Ohm%27s_law",
+    "tags": [
+      "electricity",
+      "ohm"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-ph-025",
+    "game": "science-core",
+    "category": "physics",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "ar": "غاز في حجم ثابت، وقللنا درجة حرارته المطلقة للنص. الضغط بيعمل إيه؟",
+      "en": "A gas at fixed volume has its absolute temperature halved. What happens to the pressure?"
+    },
+    "options": [
+      {
+        "ar": "بيقل للربع",
+        "en": "It drops to a quarter"
+      },
+      {
+        "ar": "بيقل للنص",
+        "en": "It halves"
+      },
+      {
+        "ar": "ما بيتغيرش",
+        "en": "It stays the same"
+      },
+      {
+        "ar": "بيتضاعف",
+        "en": "It doubles"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ar": "من PV = nRT: عند حجم ثابت الضغط بيتناسب طرديًا مع درجة الحرارة المطلقة، فالنص بيقلل الضغط للنص.",
+      "en": "From PV = nRT, at fixed volume pressure is proportional to absolute temperature, so halving the temperature halves the pressure."
+    },
+    "source": "Ideal gas law (PV = nRT)",
+    "reference": "https://en.wikipedia.org/wiki/Ideal_gas_law",
+    "tags": [
+      "gases",
+      "thermodynamics"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-ph-026",
+    "game": "science-core",
+    "category": "physics",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": {
+      "ar": "نابض وزدنا صلابتة k أربع مرات بنفس الكتلة. التردد بيتغير إزاي؟",
+      "en": "A spring’s stiffness k is raised four times at the same mass. How does the frequency change?"
+    },
+    "options": [
+      {
+        "ar": "بيبقى ٤ أمثال",
+        "en": "It becomes four times larger"
+      },
+      {
+        "ar": "ما بيتغيرش",
+        "en": "It does not change"
+      },
+      {
+        "ar": "بيقل للنص",
+        "en": "It halves"
+      },
+      {
+        "ar": "بيتضاعف",
+        "en": "It doubles"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ar": "ω = √(k/m)، فزيادة k أربع مرات بتزود ω بـ√٤ = ٢، يعني التردد بيتضاعف.",
+      "en": "ω = √(k/m), so four times the stiffness multiplies ω by √4 = 2: the frequency doubles."
+    },
+    "source": "Harmonic oscillator (ω = √(k/m))",
+    "reference": "https://en.wikipedia.org/wiki/Harmonic_oscillator",
+    "tags": [
+      "oscillations",
+      "springs"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-ph-027",
+    "game": "science-core",
+    "category": "physics",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "ar": "شغل قوة ٥ نيوتن على مسافة ٤ متر في اتجاهها كام؟",
+      "en": "How much work does a 5 N force do over 4 m along its direction?"
+    },
+    "options": [
+      {
+        "ar": "٤٥ جول",
+        "en": "45 J"
+      },
+      {
+        "ar": "١.٢٥ جول",
+        "en": "1.25 J"
+      },
+      {
+        "ar": "٩ جول",
+        "en": "9 J"
+      },
+      {
+        "ar": "٢٠ جول",
+        "en": "20 J"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ar": "الشغل = القوة × المسافة = ٥ × ٤ = ٢٠ جول.",
+      "en": "Work = force × distance = 5 × 4 = 20 J."
+    },
+    "source": "Work and power",
+    "reference": "https://en.wikipedia.org/wiki/Work_(physics)",
+    "tags": [
+      "mechanics",
+      "work"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-sp-024",
+    "game": "science-core",
+    "category": "space",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "ar": "سرعة الهروب من الزهرة حوالي كام؟",
+      "en": "What is Venus’s escape velocity, roughly?"
+    },
+    "options": [
+      {
+        "ar": "١١.٢ كم/ث",
+        "en": "11.2 km/s"
+      },
+      {
+        "ar": "٣٥.٥ كم/ث",
+        "en": "35.5 km/s"
+      },
+      {
+        "ar": "١٠.٤ كم/ث",
+        "en": "10.4 km/s"
+      },
+      {
+        "ar": "٥.٠ كم/ث",
+        "en": "5.0 km/s"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ar": "الزهرة ١٠.٣٦ كم/ث، قريبة من الأرض (١١.٢) لأن كتلتها قريبة. الرقم ٥.٠ بتاع المريخ و٣٥.٥ بتاع زحل.",
+      "en": "Venus is 10.36 km/s, close to Earth’s 11.2 because the masses are close. The 5.0 figure is Mars and 35.5 is Saturn."
+    },
+    "source": "NASA Venus Fact Sheet (NSSDCA)",
+    "reference": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html",
+    "tags": [
+      "planets",
+      "gravity"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-sp-025",
+    "game": "science-core",
+    "category": "space",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "ar": "طول اليوم على زحل حوالي كام ساعة؟",
+      "en": "How long is a day on Saturn, roughly?"
+    },
+    "options": [
+      {
+        "ar": "حوالي ٤٠ ساعة",
+        "en": "About 40 hours"
+      },
+      {
+        "ar": "حوالي ٥ ساعات",
+        "en": "About 5 hours"
+      },
+      {
+        "ar": "حوالي ٢٤ ساعة",
+        "en": "About 24 hours"
+      },
+      {
+        "ar": "حوالي ١٠.٧ ساعة",
+        "en": "About 10.7 hours"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ar": "زحل بيلف حول نفسه في ١٠.٦٥٦ ساعة، قريب جدًا من المشتري (٩.٩ ساعة). الكواكب الغازية بتلف بسرعة.",
+      "en": "Saturn rotates in 10.656 hours, very close to Jupiter’s 9.9. The gas giants spin fast."
+    },
+    "source": "NASA Saturn Fact Sheet (NSSDCA)",
+    "reference": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/saturnfact.html",
+    "tags": [
+      "planets",
+      "rotation"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-sp-026",
+    "game": "science-core",
+    "category": "space",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "ar": "متوسط كثافة المشتري حوالي كام؟",
+      "en": "What is Jupiter’s mean density, roughly?"
+    },
+    "options": [
+      {
+        "ar": "٥٥١٣ كجم/م³",
+        "en": "5,513 kg/m³"
+      },
+      {
+        "ar": "١٠٠٠ كجم/م³",
+        "en": "1,000 kg/m³"
+      },
+      {
+        "ar": "١٣٢٦ كجم/م³",
+        "en": "1,326 kg/m³"
+      },
+      {
+        "ar": "٦٨٧ كجم/م³",
+        "en": "687 kg/m³"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ar": "المشتري ١٣٢٦ كجم/م³، أعلى من زحل (٦٨٧) وأقل من الأرض (٥٥١٣)، لأنه غازي بس مضغوط بقوة.",
+      "en": "Jupiter is 1,326 kg/m³: above Saturn’s 687, below Earth’s 5,513, because it is gaseous but heavily compressed."
+    },
+    "source": "NASA Jupiter Fact Sheet (NSSDCA)",
+    "reference": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html",
+    "tags": [
+      "planets",
+      "density"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-sp-027",
+    "game": "science-core",
+    "category": "space",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "ar": "جاذبية سطح الشمس حوالي كام؟",
+      "en": "What is the surface gravity of the Sun, roughly?"
+    },
+    "options": [
+      {
+        "ar": "٢٤.٨ م/ث²",
+        "en": "24.8 m/s²"
+      },
+      {
+        "ar": "٢٧٤ م/ث²",
+        "en": "274 m/s²"
+      },
+      {
+        "ar": "١٦٠٠ م/ث²",
+        "en": "1,600 m/s²"
+      },
+      {
+        "ar": "٩.٨ م/ث²",
+        "en": "9.8 m/s²"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ar": "جاذبية سطح الشمس ٢٧٤ م/ث²، يعني حوالي ٢٨ مرة جاذبية الأرض، رغم إن كثافتها أقل من كثافة الأرض.",
+      "en": "The Sun’s surface gravity is 274 m/s², about 28 times Earth’s, even though its mean density is lower than Earth’s."
+    },
+    "source": "NASA Sun Fact Sheet (NSSDCA)",
+    "reference": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html",
+    "tags": [
+      "sun",
+      "gravity"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-sp-028",
+    "game": "science-core",
+    "category": "space",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "ar": "كتلة الأرض حوالي كام كيلوجرام؟",
+      "en": "What is Earth’s mass, roughly?"
+    },
+    "options": [
+      {
+        "ar": "٦ × ١٠²⁰ كجم",
+        "en": "6 × 10²⁰ kg"
+      },
+      {
+        "ar": "٦ × ١٠³⁰ كجم",
+        "en": "6 × 10³⁰ kg"
+      },
+      {
+        "ar": "٦ × ١٠¹⁸ كجم",
+        "en": "6 × 10¹⁸ kg"
+      },
+      {
+        "ar": "٦ × ١٠²⁴ كجم",
+        "en": "6 × 10²⁴ kg"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ar": "كتلة الأرض ٥.٩٧ × ١٠²⁴ كجم. الرقم ٦ × ١٠³⁰ قريب من كتلة الشمس، وده فرق كبير جدًا.",
+      "en": "Earth is 5.97 × 10²⁴ kg. The 6 × 10³⁰ option is close to the Sun’s mass, which is a very different scale."
+    },
+    "source": "NASA Earth Fact Sheet (NSSDCA)",
+    "reference": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html",
+    "tags": [
+      "planets",
+      "mass"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-sp-029",
+    "game": "science-core",
+    "category": "space",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "ar": "سرعة الهروب من المريخ حوالي كام؟",
+      "en": "What is Mars’s escape velocity, roughly?"
+    },
+    "options": [
+      {
+        "ar": "١١.٢ كم/ث",
+        "en": "11.2 km/s"
+      },
+      {
+        "ar": "٥.٠ كم/ث",
+        "en": "5.0 km/s"
+      },
+      {
+        "ar": "٥٩.٥ كم/ث",
+        "en": "59.5 km/s"
+      },
+      {
+        "ar": "٣.٧ كم/ث",
+        "en": "3.7 km/s"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ar": "المريخ ٥.٠٣ كم/ث، أقل بكتير من الأرض. الرقم ٣.٧ هو جاذبية سطح المريخ مش سرعة الهروب.",
+      "en": "Mars is 5.03 km/s, far below Earth’s. The 3.7 figure is its surface gravity, not its escape velocity."
+    },
+    "source": "NASA Mars Fact Sheet (NSSDCA)",
+    "reference": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html",
     "tags": [
       "planets",
       "gravity"
