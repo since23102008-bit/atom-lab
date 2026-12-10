@@ -38,9 +38,14 @@ function itemHref(kind, item) {
   return item.url || '';
 }
 
+/** The channel puts "#Shorts" in the title; it is a platform tag, not the title. */
+function cleanTitle(value) {
+  return String(value || '').replace(/\s*#shorts?\b/gi, '').trim();
+}
+
 function renderCard(kind, item, locale) {
   const href = itemHref(kind, item);
-  const title = pick(item.title, locale);
+  const title = cleanTitle(pick(item.title, locale));
   const text = pick(item.description, locale);
   const external = href.startsWith('http');
 
