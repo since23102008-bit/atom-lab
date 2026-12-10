@@ -29,6 +29,7 @@ export function slider({ label, min, max, step, value, unit, format, onInput }) 
 
   const input = document.createElement('input');
   input.type = 'range';
+  input.dir = 'ltr'; // min on the left, like the axes the sims draw
   input.min = String(min);
   input.max = String(max);
   input.step = String(step);

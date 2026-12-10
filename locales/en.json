@@ -210,7 +210,7 @@
     "notice": "Fifteen simulations are live: projectile motion, the pendulum, a planet orbit, a pH titration, a lens, a DC circuit, wave superposition, Doppler, refraction, interference, RC charging, an ideal gas, calorimetry, hydrostatic pressure and a spring.",
     "projectile": {
       "title": "Projectile motion",
-      "assumptions": "No air resistance unless you raise drag. Gravity is 9.81 m/s2 and the ground is flat."
+      "assumptions": "No air resistance unless you raise drag. Gravity is 9.81 m/s2 and the ground is flat. The dashed line is the predicted path, the pink arrow is the velocity, and the dots mark every half second."
     },
     "pendulum": {
       "title": "Pendulum",
@@ -368,7 +368,9 @@
       "amplitude": "Amplitude",
       "period": "Period",
       "energy": "Total energy"
-    }
+    },
+    "timeScale": "Playback speed",
+    "speedNow": "Speed now"
   },
   "videos": {
     "open": "Open",
