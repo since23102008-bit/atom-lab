@@ -376,3 +376,93 @@ test('spring: x repeats after one period and energy is conserved', () => {
 test('spring: four times the stiffness halves the period', () => {
   assert.ok(Math.abs(springPeriod({ k: 40, m: 1 }) / springPeriod({ k: 10, m: 1 }) - 0.5) < 1e-12);
 });
+
+// ---------- collisions ----------
+import { finalVelocities, momentum, kineticEnergy, energyLost } from '../src/lab/sims/collisions/model.js';
+test('collisions: equal masses swap velocities when elastic', () => {
+  const { v1, v2 } = finalVelocities({ m1: 1, u1: 2, m2: 1, u2: 0, restitution: 1 });
+  assert.ok(Math.abs(v1 - 0) < 1e-12 && Math.abs(v2 - 2) < 1e-12);
+});
+test('collisions: momentum is conserved for every restitution', () => {
+  for (const e of [1, 0.8, 0.5, 0]) {
+    const p = { m1: 3, u1: 4, m2: 1.5, u2: -2, restitution: e };
+    const { v1, v2 } = finalVelocities(p);
+    const after = momentum({ m1: p.m1, u1: v1, m2: p.m2, u2: v2 });
+    assert.ok(Math.abs(after - momentum(p)) < 1e-12, `e=${e}`);
+  }
+});
+test('collisions: kinetic energy is only conserved when e = 1', () => {
+  const p = { m1: 2, u1: 3, m2: 5, u2: 0 };
+  assert.ok(Math.abs(energyLost({ ...p, restitution: 1 })) < 1e-12);
+  const elastic = kineticEnergy({ m1: 2, u1: 3, m2: 5, u2: 0 });
+  const { v1, v2 } = finalVelocities({ ...p, restitution: 0 });
+  const after = kineticEnergy({ m1: 2, u1: v1, m2: 5, u2: v2 });
+  assert.ok(elastic - after > 0);
+  assert.ok(Math.abs(v1 - v2) < 1e-12, 'perfectly inelastic hit leaves one common speed');
+});
+test('collisions: a light block bounces back off a heavy one', () => {
+  const { v1 } = finalVelocities({ m1: 1, u1: 5, m2: 20, u2: 0, restitution: 1 });
+  assert.ok(v1 < 0);
+});
+
+// ---------- incline ----------
+import { acceleration, timeToSlide, speedAtBottom, criticalAngle, maxFriction, normalForce, slidesAt } from '../src/lab/sims/incline/model.js';
+test('incline: frictionless acceleration is g sin θ', () => {
+  assert.ok(Math.abs(acceleration({ angle: 30, mu: 0 }) - 9.81 * 0.5) < 1e-12);
+});
+test('incline: the block holds still below the critical angle', () => {
+  const mu = 0.4;
+  const critical = criticalAngle({ mu });
+  assert.ok(!slidesAt({ angle: critical - 1, mu }));
+  assert.equal(acceleration({ angle: critical - 1, mu }), 0);
+  assert.equal(timeToSlide({ angle: critical - 1, mu, distance: 2 }), Infinity);
+  assert.ok(slidesAt({ angle: critical + 1, mu }));
+});
+test('incline: normal force and friction scale with cos θ', () => {
+  const n = normalForce({ mass: 2, angle: 60 });
+  assert.ok(Math.abs(n - 2 * 9.81 * Math.cos(Math.PI / 3)) < 1e-12);
+  assert.ok(Math.abs(maxFriction({ mass: 2, angle: 60, mu: 0.3 }) - 0.3 * n) < 1e-12);
+});
+test('incline: 2 m from rest at 30° frictionless takes 0.903 s and reaches 4.43 m/s', () => {
+  const p = { angle: 30, mu: 0, distance: 2 };
+  assert.ok(Math.abs(timeToSlide(p) - 0.9035) < 1e-3, `t=${timeToSlide(p)}`);
+  assert.ok(Math.abs(speedAtBottom(p) - 4.4294) < 1e-3, `v=${speedAtBottom(p)}`);
+});
+
+// ---------- circular motion ----------
+import { centripetalAcceleration, period as circlePeriod, centripetalForce, bankingAngle } from '../src/lab/sims/circular/model.js';
+test('circular: a = v²/r and F = ma', () => {
+  assert.ok(Math.abs(centripetalAcceleration({ speed: 6, radius: 3 }) - 12) < 1e-12);
+  assert.ok(Math.abs(centripetalForce({ mass: 2, speed: 6, radius: 3 }) - 24) < 1e-12);
+});
+test('circular: one lap at 2π m/s round a 1 m circle takes 1 s', () => {
+  assert.ok(Math.abs(circlePeriod({ speed: 2 * Math.PI, radius: 1 }) - 1) < 1e-12);
+});
+test('circular: doubling the speed quadruples the force at the same radius', () => {
+  const a = centripetalForce({ mass: 1, speed: 5, radius: 2 });
+  const b = centripetalForce({ mass: 1, speed: 10, radius: 2 });
+  assert.ok(Math.abs(b / a - 4) < 1e-12);
+});
+test('circular: 20 m/s round a 50 m bend needs about 39° of banking', () => {
+  assert.ok(Math.abs(bankingAngle({ speed: 20, radius: 50 }) - 39.2) < 0.2);
+});
+
+// ---------- buoyancy ----------
+import { buoyantForce, floats, submergedFraction, submergedVolume, apparentWeight, weight } from '../src/lab/sims/buoyancy/model.js';
+test('buoyancy: 1 L of water pushes up with 9.81 N', () => {
+  assert.ok(Math.abs(buoyantForce({ fluidDensity: 1000, volume: 0.001 }) - 9.81) < 1e-9);
+});
+test('buoyancy: a body half the density of water floats half under', () => {
+  assert.ok(Math.abs(submergedFraction({ bodyDensity: 500, fluidDensity: 1000 }) - 0.5) < 1e-12);
+  assert.ok(Math.abs(submergedVolume({ volume: 0.002, bodyDensity: 500, fluidDensity: 1000 }) - 0.001) < 1e-12);
+  assert.ok(floats({ bodyDensity: 500, fluidDensity: 1000 }));
+});
+test('buoyancy: a floating body weighs nothing in the liquid', () => {
+  const p = { mass: 0.5, volume: 0.001, bodyDensity: 500, fluidDensity: 1000 };
+  assert.ok(Math.abs(apparentWeight(p)) < 1e-9, `aw=${apparentWeight(p)}`);
+});
+test('buoyancy: a sinking body keeps part of its weight', () => {
+  const p = { mass: 2, volume: 0.001, bodyDensity: 2000, fluidDensity: 1000 };
+  assert.ok(Math.abs(apparentWeight(p) - (weight({ mass: 2 }) - 9.81)) < 1e-9);
+  assert.ok(!floats({ bodyDensity: 2000, fluidDensity: 1000 }));
+});

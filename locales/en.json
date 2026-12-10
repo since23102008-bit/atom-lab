@@ -376,7 +376,57 @@
     },
     "timeScale": "Playback speed",
     "speedNow": "Speed now",
-    "angleNow": "Angle now"
+    "angleNow": "Angle now",
+    "collisions": {
+      "title": "1D collisions",
+      "assumptions": "Two blocks on a frictionless straight track. A restitution of 1 is perfectly elastic; 0 leaves the blocks moving on together. Momentum is conserved either way.",
+      "m1": "Mass A",
+      "u1": "Speed A",
+      "m2": "Mass B",
+      "u2": "Speed B",
+      "restitution": "Restitution",
+      "momentum": "Momentum",
+      "energy": "Kinetic energy",
+      "lost": "Energy lost"
+    },
+    "incline": {
+      "title": "Inclined plane with friction",
+      "assumptions": "A block on a rough slope. Friction pushes back with at most μN, and the block stays put until tan θ beats μ.",
+      "angle": "Angle",
+      "mu": "Friction coefficient",
+      "mass": "Mass",
+      "acceleration": "Acceleration",
+      "normal": "Normal force",
+      "friction": "Friction",
+      "critical": "Critical angle",
+      "speed": "Speed at the bottom",
+      "moving": "Sliding",
+      "holding": "Holding still"
+    },
+    "circular": {
+      "title": "Circular motion",
+      "assumptions": "A body going round a circle at constant speed. The speed does not change but the direction does, so the acceleration always points at the centre.",
+      "radius": "Radius",
+      "speed": "Speed",
+      "mass": "Mass",
+      "acceleration": "Centripetal acceleration",
+      "force": "Centripetal force",
+      "period": "Period",
+      "banking": "Banking angle"
+    },
+    "buoyancy": {
+      "title": "Buoyancy",
+      "assumptions": "The liquid pushes up with the weight of the liquid the block displaces. A block lighter than the liquid floats with part of it under the surface; a heavier one sinks.",
+      "bodyDensity": "Body density",
+      "fluidDensity": "Liquid density",
+      "volume": "Volume",
+      "weight": "Weight",
+      "up": "Buoyant force",
+      "apparent": "Apparent weight",
+      "under": "Under the surface",
+      "floats": "Floats",
+      "sinks": "Sinks"
+    }
   },
   "videos": {
     "open": "Open",
