@@ -207,5 +207,33 @@
     "emptyTitle": "No questions available",
     "emptyText": "The question bank is empty, or this filter matches nothing.",
     "quit": "Exit"
+  },
+  "lab": {
+    "title": "Interactive lab",
+    "lead": "Simulations that run on real equations, not canned animation. Every model is checked against its own numbers before it ships.",
+    "notice": "Two simulations are live: projectile motion and the pendulum. Planet orbits and a pH meter are next.",
+    "projectile": {
+      "title": "Projectile motion",
+      "assumptions": "No air resistance unless you raise drag. Gravity is 9.81 m/s2 and the ground is flat."
+    },
+    "pendulum": {
+      "title": "Pendulum",
+      "assumptions": "Small damping only. The period is measured from the simulated swing, so watch it drift from the small-angle value as the amplitude grows."
+    },
+    "play": "Play",
+    "pause": "Pause",
+    "reset": "Reset",
+    "speed": "Launch speed",
+    "angle": "Launch angle",
+    "height": "Launch height",
+    "drag": "Air drag",
+    "length": "Length",
+    "amplitude": "Starting angle",
+    "damping": "Damping",
+    "range": "Range",
+    "flightTime": "Flight time",
+    "maxHeight": "Peak height",
+    "period": "Measured period",
+    "smallAngle": "Small-angle period"
   }
 }

@@ -29,7 +29,8 @@
           <h1 class="page-head__title" data-i18n="pages.lab.title"></h1>
           <p class="page-head__lead" data-i18n="pages.lab.lead"></p>
         </header>
-        <p class="notice" data-i18n="pages.lab.status"></p>
+        <p class="notice" data-i18n="lab.notice"></p>
+        <div id="lab-root" class="sims"></div>
 
       </div>
     </main>
@@ -38,7 +39,9 @@
 
     <script type="module">
       import { boot } from '../src/core/boot.js';
-      boot();
+      import { initLab } from '../src/lab/ui.js';
+
+      boot().then(() => initLab(document.getElementById('lab-root')));
     </script>
   </body>
 </html>
