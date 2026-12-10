@@ -1270,3 +1270,82 @@
 .article__sources a {
   color: var(--cyan, #00d9ff);
 }
+
+/* ---------- Admin ---------- */
+.admin {
+  display: grid;
+  gap: 1rem;
+  max-inline-size: 62ch;
+  margin-block: 1.25rem 2.5rem;
+}
+
+.admin__title {
+  margin: 0;
+  font-size: clamp(1.1rem, 4vw, 1.3rem);
+}
+
+.admin__note {
+  margin: 0;
+  color: var(--text-muted, rgba(245, 247, 255, 0.7));
+  font-size: var(--fs-sm, 0.9rem);
+}
+
+.admin__form {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.admin__label {
+  display: grid;
+  gap: 0.35rem;
+  font-size: var(--fs-sm, 0.9rem);
+}
+
+.admin__input {
+  inline-size: 100%;
+  padding: 0.6rem 0.75rem;
+  border-radius: var(--r-sm, 0.5rem);
+  border: 1px solid var(--border-2, rgba(245, 247, 255, 0.2));
+  background-color: var(--surface-2, #16244a);
+  color: var(--text, #f5f7ff);
+  font: inherit;
+}
+
+.admin__status {
+  margin: 0;
+  font-size: var(--fs-sm, 0.9rem);
+}
+
+.admin__status.is-error {
+  color: #ff8a8a;
+}
+
+.admin__panel {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.admin__list {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.admin__row {
+  border: 1px solid var(--border-1, rgba(245, 247, 255, 0.12));
+  border-radius: var(--r-md, 0.75rem);
+  padding: 0.75rem;
+  display: grid;
+  gap: 0.4rem;
+}
+
+.admin__question {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.admin__meta,
+.admin__count {
+  margin: 0;
+  font-size: var(--fs-xs, 0.8rem);
+  color: var(--text-dim, rgba(245, 247, 255, 0.6));
+}

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title data-i18n="admin.title">ATOM LAB</title>
+    <meta name="theme-color" content="#080F22" />
+    <link rel="icon" type="image/png" sizes="32x32" href="../assets/brand/derived/logo-32.png" />
+    <link rel="stylesheet" href="../src/styles/tokens.css" />
+    <link rel="stylesheet" href="../src/styles/base.css" />
+    <link rel="stylesheet" href="../src/styles/components.css" />
+    <script src="../src/core/lang-boot.js"></script>
+  </head>
+
+  <body data-page="admin">
+    <div id="site-header"></div>
+
+    <main id="main">
+      <div class="container">
+        <header class="page-head">
+          <h1 class="page-head__title" data-i18n="admin.title"></h1>
+          <p class="page-head__lead" data-i18n="admin.lead"></p>
+        </header>
+        <div id="admin-root" class="admin"></div>
+      </div>
+    </main>
+
+    <div id="site-footer"></div>
+
+    <script type="module">
+      import { boot } from '../src/core/boot.js';
+      import { initAdmin } from '../src/admin/ui.js';
+
+      boot().then(() => initAdmin(document.getElementById('admin-root')));
+    </script>
+  </body>
+</html>

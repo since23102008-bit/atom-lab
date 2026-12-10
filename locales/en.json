@@ -278,5 +278,10 @@
     "back": "Back to the library",
     "published": "Published",
     "empty": "No articles are listed yet."
+  },
+  "admin": {
+    "title": "Admin",
+    "lead": "Editing the question bank. Sign-in is a GitHub token checked against GitHub, not a password stored in this page.",
+    "noindex": "This page is for the owner. It is not linked from the site."
   }
 }
