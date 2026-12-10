@@ -1923,5 +1923,579 @@
       "periodic-table"
     ],
     "reviewed": true
+  },
+  {
+    "id": "q-ph-011",
+    "game": "science-core",
+    "category": "physics",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "ar": "قوة ١٠ نيوتن بتدفع جسم مسافة ٣ متر في نفس اتجاه القوة. الشغل كام؟",
+      "en": "A 10 N force pushes a body 3 m in the direction of the force. How much work is done?"
+    },
+    "options": [
+      {
+        "ar": "١٣ جول",
+        "en": "13 J"
+      },
+      {
+        "ar": "٣٠ جول",
+        "en": "30 J"
+      },
+      {
+        "ar": "١٠ جول",
+        "en": "10 J"
+      },
+      {
+        "ar": "٣.٣ جول",
+        "en": "3.3 J"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ar": "الشغل = القوة × المسافة = ١٠ × ٣ = ٣٠ جول. لو القوة عمودية على الحركة الشغل بيبقى صفر.",
+      "en": "Work = force × distance = 10 × 3 = 30 J. A force perpendicular to the motion does no work."
+    },
+    "source": "Work and power (force × distance, work per second)",
+    "reference": "https://en.wikipedia.org/wiki/Work_(physics)",
+    "tags": [
+      "mechanics",
+      "work"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-ph-012",
+    "game": "science-core",
+    "category": "physics",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "ar": "محرك بيعمل شغل ٦٠ جول في ٣ ثواني. القدرة كام؟",
+      "en": "A motor does 60 J of work in 3 seconds. What is its power?"
+    },
+    "options": [
+      {
+        "ar": "٦٣ واط",
+        "en": "63 W"
+      },
+      {
+        "ar": "٠.٠٥ واط",
+        "en": "0.05 W"
+      },
+      {
+        "ar": "١٨٠ واط",
+        "en": "180 W"
+      },
+      {
+        "ar": "٢٠ واط",
+        "en": "20 W"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ar": "القدرة = الشغل ÷ الزمن = ٦٠ ÷ ٣ = ٢٠ واط. الواط = جول لكل ثانية.",
+      "en": "Power = work ÷ time = 60 ÷ 3 = 20 W. A watt is one joule per second."
+    },
+    "source": "Work and power (force × distance, work per second)",
+    "reference": "https://en.wikipedia.org/wiki/Work_(physics)",
+    "tags": [
+      "mechanics",
+      "power"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-ph-013",
+    "game": "science-core",
+    "category": "physics",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": {
+      "ar": "جسم كتلته ٢ كجم بيتحرك بسرعة ٣ م/ث. كمية حركته (الزخم) كام؟",
+      "en": "A 2 kg body moves at 3 m/s. What is its momentum?"
+    },
+    "options": [
+      {
+        "ar": "٥ كجم·م/ث",
+        "en": "5 kg·m/s"
+      },
+      {
+        "ar": "١٨ كجم·م/ث",
+        "en": "18 kg·m/s"
+      },
+      {
+        "ar": "٦ كجم·م/ث",
+        "en": "6 kg·m/s"
+      },
+      {
+        "ar": "١.٥ كجم·م/ث",
+        "en": "1.5 kg·m/s"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ar": "الزخم = الكتلة × السرعة = ٢ × ٣ = ٦ كجم·م/ث. الرقم ١٨ هو ضرب الكتلة في مربع السرعة، وده مش الزخم.",
+      "en": "Momentum = mass × velocity = 2 × 3 = 6 kg·m/s. The 18 option multiplies mass by the square of the speed, which is not momentum."
+    },
+    "source": "Momentum (mass × velocity)",
+    "reference": "https://en.wikipedia.org/wiki/Momentum",
+    "tags": [
+      "mechanics",
+      "momentum"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-ph-014",
+    "game": "science-core",
+    "category": "physics",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "ar": "طاقة حركة جسم كتلته ٢ كجم وسرعته ٣ م/ث كام؟",
+      "en": "What is the kinetic energy of a 2 kg body moving at 3 m/s?"
+    },
+    "options": [
+      {
+        "ar": "٦ جول",
+        "en": "6 J"
+      },
+      {
+        "ar": "٣ جول",
+        "en": "3 J"
+      },
+      {
+        "ar": "٩ جول",
+        "en": "9 J"
+      },
+      {
+        "ar": "١٨ جول",
+        "en": "18 J"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ar": "طاقة الحركة = ½ × الكتلة × مربع السرعة = ½ × ٢ × ٩ = ٩ جول. الرقم ٦ هو الزخم، مش الطاقة.",
+      "en": "Kinetic energy = ½ × mass × velocity² = ½ × 2 × 9 = 9 J. The 6 option is the momentum, not the energy."
+    },
+    "source": "Kinetic energy (½ m v²)",
+    "reference": "https://en.wikipedia.org/wiki/Kinetic_energy",
+    "tags": [
+      "mechanics",
+      "energy"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-ph-015",
+    "game": "science-core",
+    "category": "physics",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "ar": "جسم سرعته زادت من ٠ إلى ٢٠ م/ث في ٤ ثواني. تسارعه كام؟",
+      "en": "A body speeds up from 0 to 20 m/s in 4 seconds. What is its acceleration?"
+    },
+    "options": [
+      {
+        "ar": "٢٠ م/ث²",
+        "en": "20 m/s²"
+      },
+      {
+        "ar": "٠.٢ م/ث²",
+        "en": "0.2 m/s²"
+      },
+      {
+        "ar": "٨٠ م/ث²",
+        "en": "80 m/s²"
+      },
+      {
+        "ar": "٥ م/ث²",
+        "en": "5 m/s²"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ar": "التسارع = التغير في السرعة ÷ الزمن = ٢٠ ÷ ٤ = ٥ م/ث². الرقم ٨٠ هو ضرب بدل قسمة.",
+      "en": "Acceleration = change in velocity ÷ time = 20 ÷ 4 = 5 m/s². The 80 option multiplies instead of dividing."
+    },
+    "source": "NASA Glenn — Newton’s laws of motion",
+    "reference": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/newtons-laws-of-motion/",
+    "tags": [
+      "mechanics",
+      "acceleration"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-ph-016",
+    "game": "science-core",
+    "category": "physics",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": {
+      "ar": "شعاع ضوء بينتقل من الهوا للزجاج بزاوية ميل. الشعاع المنكسر بيعمل إيه؟",
+      "en": "A light ray passes from air into glass. What happens to the refracted ray?"
+    },
+    "options": [
+      {
+        "ar": "بيقرب من العمود على سطح الفصل",
+        "en": "It bends toward the normal to the surface"
+      },
+      {
+        "ar": "بيرجع بالكامل للهوا",
+        "en": "It reflects back into the air entirely"
+      },
+      {
+        "ar": "بيبعد عن العمود",
+        "en": "It bends away from the normal"
+      },
+      {
+        "ar": "بيكمل في نفس الاتجاه بالظبط",
+        "en": "It continues in exactly the same direction"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ar": "الزجاج معامل انكساره أكبر من الهوا، والضوء بيبقى أبطأ فيه، فالشعاع بيقرب من العمود حسب قانون سنل: sinθ₁/sinθ₂ = n₂/n₁.",
+      "en": "Glass has a higher refractive index than air and light is slower in it, so the ray bends toward the normal by Snell’s law: sinθ₁/sinθ₂ = n₂/n₁."
+    },
+    "source": "Snell’s law of refraction",
+    "reference": "https://en.wikipedia.org/wiki/Snell%27s_law",
+    "tags": [
+      "optics",
+      "refraction"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-ma-007",
+    "game": "science-core",
+    "category": "math",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "ar": "تكامل x³ بالنسبة لـ x هو؟",
+      "en": "What is the integral of x³ with respect to x?"
+    },
+    "options": [
+      {
+        "ar": "x⁴",
+        "en": "x⁴"
+      },
+      {
+        "ar": "x⁴/4 + ثابت",
+        "en": "x⁴/4 + constant"
+      },
+      {
+        "ar": "4x³",
+        "en": "4x³"
+      },
+      {
+        "ar": "3x²",
+        "en": "3x²"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ar": "قاعدة القوة للتكامل: ∫xⁿ dx = xⁿ⁺¹/(n+1) + ثابت، فناتج x³ هو x⁴/4. الاختيار 3x² هو المشتقة مش التكامل.",
+      "en": "The power rule for integration: ∫xⁿ dx = xⁿ⁺¹/(n+1) + constant, so x³ gives x⁴/4. The 3x² option is the derivative."
+    },
+    "source": "Power rule for differentiation and integration",
+    "reference": "https://en.wikipedia.org/wiki/Power_rule",
+    "tags": [
+      "calculus",
+      "integrals"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-ma-008",
+    "game": "science-core",
+    "category": "math",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": {
+      "ar": "مشتقة x⁵ بالنسبة لـ x هي؟",
+      "en": "What is the derivative of x⁵?"
+    },
+    "options": [
+      {
+        "ar": "5x⁶",
+        "en": "5x⁶"
+      },
+      {
+        "ar": "x⁴",
+        "en": "x⁴"
+      },
+      {
+        "ar": "5x⁴",
+        "en": "5x⁴"
+      },
+      {
+        "ar": "x⁶/6",
+        "en": "x⁶/6"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ar": "بقاعدة القوة: n·xⁿ⁻¹ = 5x⁴. الاختيار x⁶/6 هو التكامل.",
+      "en": "By the power rule the derivative is 5x⁴. The x⁶/6 option is the integral."
+    },
+    "source": "Power rule for differentiation and integration",
+    "reference": "https://en.wikipedia.org/wiki/Power_rule",
+    "tags": [
+      "calculus",
+      "derivatives"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-ma-009",
+    "game": "science-core",
+    "category": "math",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "ar": "مثلث قائم ضلعاه ٨ و١٥. الوتر كام؟",
+      "en": "A right triangle has legs 8 and 15. How long is the hypotenuse?"
+    },
+    "options": [
+      {
+        "ar": "١٢٠",
+        "en": "120"
+      },
+      {
+        "ar": "٢٨٩",
+        "en": "289"
+      },
+      {
+        "ar": "١٧",
+        "en": "17"
+      },
+      {
+        "ar": "٢٣",
+        "en": "23"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ar": "٨² + ١٥² = ٦٤ + ٢٢٥ = ٢٨٩، والجزر التربيعي ١٧. الرقم ٢٨٩ هو مربع الوتر.",
+      "en": "8² + 15² = 64 + 225 = 289, and the square root is 17. The 289 option is the square of the hypotenuse."
+    },
+    "source": "Euclid, Elements I.47 (Pythagorean theorem)",
+    "reference": "https://mathcs.clarku.edu/~djoyce/java/elements/bookI/propI47.html",
+    "tags": [
+      "geometry",
+      "triangles"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-ch-012",
+    "game": "science-core",
+    "category": "chemistry",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "ar": "رمز الحديد Fe جاي من إيه؟",
+      "en": "Where does the symbol Fe for iron come from?"
+    },
+    "options": [
+      {
+        "ar": "من الاسم اللاتيني ferrum",
+        "en": "The Latin word ferrum"
+      },
+      {
+        "ar": "من اسم مكتشفه",
+        "en": "Its discoverer’s name"
+      },
+      {
+        "ar": "من كلمة fusion",
+        "en": "The word fusion"
+      },
+      {
+        "ar": "من كلمة fluoride",
+        "en": "The word fluoride"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ar": "Fe من ferrum، الاسم اللاتيني للحديد. الحديد معروف من عصور ما قبل التاريخ، ومش منسوب لمكتشف واحد.",
+      "en": "Fe comes from ferrum, the Latin name for iron. Iron has been known since prehistory, so it is not named after a discoverer."
+    },
+    "source": "PubChem — Iron (Fe)",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/Iron",
+    "tags": [
+      "elements",
+      "symbols"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-ch-013",
+    "game": "science-core",
+    "category": "chemistry",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "ar": "مين اللي عزل الصوديوم أول مرة، وفي أي سنة؟",
+      "en": "Who first isolated sodium, and when?"
+    },
+    "options": [
+      {
+        "ar": "دالتون سنة ١٨٠٣",
+        "en": "Dalton in 1803"
+      },
+      {
+        "ar": "مندليف سنة ١٨٦٩",
+        "en": "Mendeleev in 1869"
+      },
+      {
+        "ar": "همفري ديفي سنة ١٨٠٧",
+        "en": "Humphry Davy in 1807"
+      },
+      {
+        "ar": "لافوازيه سنة ١٧٨٩",
+        "en": "Lavoisier in 1789"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ar": "ديفي عزل الصوديوم سنة ١٨٠٧ بالتحليل الكهربي للصودا الكاوية. مندليف عمل الجدول الدوري سنة ١٨٦٩، وده حاجة تانية.",
+      "en": "Davy isolated sodium in 1807 by electrolysing caustic soda. Mendeleev’s periodic table came in 1869, which is a different thing."
+    },
+    "source": "PubChem — Sodium (Na)",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/Sodium",
+    "tags": [
+      "elements",
+      "history"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-ch-014",
+    "game": "science-core",
+    "category": "chemistry",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": {
+      "ar": "الأكسجين في درجة حرارة الغرفة (٢٥°م) حالته إيه؟",
+      "en": "At room temperature (25 °C), what state is oxygen in?"
+    },
+    "options": [
+      {
+        "ar": "صلب",
+        "en": "Solid"
+      },
+      {
+        "ar": "بلازما",
+        "en": "Plasma"
+      },
+      {
+        "ar": "سائل",
+        "en": "Liquid"
+      },
+      {
+        "ar": "غاز",
+        "en": "Gas"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ar": "الأكسجين غاز عند ٢٥°م، زي النيتروجين. عشان كده الهوا اللي بنتنفسه غازات مش سوائل.",
+      "en": "Oxygen is a gas at 25 °C, like nitrogen. That is why the air we breathe is gas, not liquid."
+    },
+    "source": "PubChem — Oxygen (O)",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/Oxygen",
+    "tags": [
+      "elements",
+      "states"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-sp-018",
+    "game": "science-core",
+    "category": "space",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "ar": "سرعة الهروب من المشتري حوالي كام؟",
+      "en": "What is Jupiter’s escape velocity, roughly?"
+    },
+    "options": [
+      {
+        "ar": "٥.٠ كم/ث",
+        "en": "5.0 km/s"
+      },
+      {
+        "ar": "١١.٢ كم/ث",
+        "en": "11.2 km/s"
+      },
+      {
+        "ar": "٥٩.٥ كم/ث",
+        "en": "59.5 km/s"
+      },
+      {
+        "ar": "٦١٧ كم/ث",
+        "en": "617 km/s"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ar": "المشتري ٥٩.٥ كم/ث، أعلى بكتير من الأرض (١١.٢) بسبب كتلته الكبيرة. الرقم ٦١٧ بتاع الشمس.",
+      "en": "Jupiter is 59.5 km/s, far above Earth’s 11.2 because of its mass. The 617 figure belongs to the Sun."
+    },
+    "source": "NASA Jupiter Fact Sheet (NSSDCA)",
+    "reference": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html",
+    "tags": [
+      "planets",
+      "gravity"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "q-sp-019",
+    "game": "science-core",
+    "category": "space",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": {
+      "ar": "الزهرة بتلف حول نفسها في اتجاه معاكس لدورانها حول الشمس، والمدة حوالي كام يوم أرضي؟",
+      "en": "Venus spins in the opposite direction to its orbit, and one rotation takes about how many Earth days?"
+    },
+    "options": [
+      {
+        "ar": "حوالي ٢٥ يوم",
+        "en": "About 25 days"
+      },
+      {
+        "ar": "حوالي ٢٤ ساعة",
+        "en": "About 24 hours"
+      },
+      {
+        "ar": "حوالي ٢٤٣ يوم",
+        "en": "About 243 days"
+      },
+      {
+        "ar": "حوالي ١٠ ساعات",
+        "en": "About 10 hours"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ar": "دورة الزهرة حول نفسها ٥٨٣٢.٦ ساعة سالبة، يعني حوالي ٢٤٣ يوم أرضي، وأطول من سنتها اللي حوالي ٢٢٥ يوم. الإشارة السالبة معناها الدوران المعاكس.",
+      "en": "Venus rotates in 5,832.6 hours with a negative sign, about 243 Earth days, longer than its 225-day year. The negative sign marks the retrograde spin."
+    },
+    "source": "NASA Venus Fact Sheet (NSSDCA)",
+    "reference": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html",
+    "tags": [
+      "planets",
+      "rotation"
+    ],
+    "reviewed": true
   }
 ]
