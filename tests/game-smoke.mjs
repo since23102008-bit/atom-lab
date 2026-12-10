@@ -55,6 +55,8 @@ try {
   for (let i = 0; i < 3; i += 1) {
     const before = await evaluate("document.querySelector('.game__meta span:nth-child(2)')?.textContent");
     await evaluate("document.querySelector('.option').click(); true");
+    await sleep(200);
+    await evaluate("document.querySelector('.quiz-card__submit').click(); true");
     await sleep(350);
     const feedback = await evaluate("({verdict: document.querySelector('.game__verdict')?.textContent, explanation: document.querySelector('.game__explanation')?.textContent?.slice(0,60), disabled: [...document.querySelectorAll('.option')].every(o=>o.disabled)})");
     rounds.push({ before, feedback });
