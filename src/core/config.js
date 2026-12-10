@@ -38,6 +38,16 @@ export const SITE = {
   },
 
   /**
+   * Privacy-friendly analytics (Cloudflare Web Analytics or GoatCounter).
+   * Off until the launch stage: set scriptUrl and boot() injects the tag once.
+   * No cookies, no identifiers, no ad tracking.
+   */
+  analytics: {
+    provider: null,
+    scriptUrl: null
+  },
+
+  /**
    * Feature flags. A section whose content is not built yet renders an honest
    * empty state, never invented data. Flip these as stages land.
    */
