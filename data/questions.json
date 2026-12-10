@@ -1,1 +1,800 @@
-[]
+[
+  {
+    "id": "q-ph-001",
+    "game": "science-core",
+    "category": "physics",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": {
+      "ar": "إيه وحدة قياس القوة في النظام الدولي؟",
+      "en": "What is the SI unit of force?"
+    },
+    "options": [
+      {
+        "ar": "نيوتن",
+        "en": "Newton"
+      },
+      {
+        "ar": "جول",
+        "en": "Joule"
+      },
+      {
+        "ar": "واط",
+        "en": "Watt"
+      },
+      {
+        "ar": "باسكال",
+        "en": "Pascal"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ar": "القوة بتقاس بالنيوتن (N)، والنيوتن = كيلوجرام × متر لكل ثانية تربيع.",
+      "en": "Force is measured in newtons (N); one newton is one kilogram-metre per second squared."
+    },
+    "source": "SI Brochure (BIPM)",
+    "tags": [
+      "units",
+      "mechanics"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "q-ph-002",
+    "game": "science-core",
+    "category": "physics",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": {
+      "ar": "الجسم الساكن بيفضل ساكن والجسم المتحرك بيفضل متحرك بسرعة ثابتة، إلا لو أثرت عليه قوة. ده أي قانون؟",
+      "en": "A body at rest stays at rest and a body in motion keeps moving at constant velocity unless a force acts. Which law is this?"
+    },
+    "options": [
+      {
+        "ar": "قانون نيوتن الأول",
+        "en": "Newton's first law"
+      },
+      {
+        "ar": "قانون نيوتن التاني",
+        "en": "Newton's second law"
+      },
+      {
+        "ar": "قانون نيوتن التالت",
+        "en": "Newton's third law"
+      },
+      {
+        "ar": "قانون أوم",
+        "en": "Ohm's law"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ar": "ده قانون نيوتن الأول، المعروف بقانون القصور الذاتي.",
+      "en": "This is Newton's first law, the law of inertia."
+    },
+    "source": "Newton, Principia (1687)",
+    "tags": [
+      "mechanics",
+      "inertia"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "q-ph-003",
+    "game": "science-core",
+    "category": "physics",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "ar": "تسارع الجاذبية الأرضية عند سطح البحر تقريبًا كام؟",
+      "en": "What is the acceleration due to gravity near Earth's surface, roughly?"
+    },
+    "options": [
+      {
+        "ar": "٩.٨ متر/ث²",
+        "en": "9.8 m/s²"
+      },
+      {
+        "ar": "١.٦ متر/ث²",
+        "en": "1.6 m/s²"
+      },
+      {
+        "ar": "٢٤.٨ متر/ث²",
+        "en": "24.8 m/s²"
+      },
+      {
+        "ar": "٣.٠ متر/ث²",
+        "en": "3.0 m/s²"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ar": "g ≈ ٩.٨ م/ث² عند سطح البحر، وبتقل مع الارتفاع.",
+      "en": "g is about 9.8 m/s² at sea level and decreases with altitude."
+    },
+    "source": "NIST CODATA",
+    "tags": [
+      "gravity",
+      "constants"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "q-ph-004",
+    "game": "science-core",
+    "category": "physics",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "ar": "سرعة الضوء في الفراغ تقريبًا كام؟",
+      "en": "What is the speed of light in vacuum, roughly?"
+    },
+    "options": [
+      {
+        "ar": "٣٠٠ ألف كم/ث",
+        "en": "300,000 km/s"
+      },
+      {
+        "ar": "٣٠٠ كم/ث",
+        "en": "300 km/s"
+      },
+      {
+        "ar": "٣٠٠٠ كم/ث",
+        "en": "3,000 km/s"
+      },
+      {
+        "ar": "٣٠ مليون كم/ث",
+        "en": "30 million km/s"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ar": "الضوء بيقطع ٢٩٩٧٩٢ كم في الثانية تقريبًا، يعني ٣×١٠⁸ م/ث.",
+      "en": "Light travels about 299,792 km each second, roughly 3×10⁸ m/s."
+    },
+    "source": "NIST CODATA",
+    "tags": [
+      "light",
+      "constants"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "q-ph-005",
+    "game": "science-core",
+    "category": "physics",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": {
+      "ar": "وحدة قياس الطاقة والشغل في النظام الدولي هي؟",
+      "en": "The SI unit of energy and work is the:"
+    },
+    "options": [
+      {
+        "ar": "الجول",
+        "en": "joule"
+      },
+      {
+        "ar": "النيوتن",
+        "en": "newton"
+      },
+      {
+        "ar": "الأمبير",
+        "en": "ampere"
+      },
+      {
+        "ar": "الكلفن",
+        "en": "kelvin"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ar": "الجول (J) = نيوتن × متر، وهو وحدة الطاقة والشغل.",
+      "en": "The joule (J) equals one newton-metre and is the unit of energy and work."
+    },
+    "source": "SI Brochure (BIPM)",
+    "tags": [
+      "units",
+      "energy"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "q-ch-001",
+    "game": "science-core",
+    "category": "chemistry",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": {
+      "ar": "إيه الرمز الكيميائي للذهب؟",
+      "en": "What is the chemical symbol for gold?"
+    },
+    "options": [
+      {
+        "ar": "Au",
+        "en": "Au"
+      },
+      {
+        "ar": "Ag",
+        "en": "Ag"
+      },
+      {
+        "ar": "Go",
+        "en": "Go"
+      },
+      {
+        "ar": "Gd",
+        "en": "Gd"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ar": "الرمز Au جاي من الاسم اللاتيني aurum، أما Ag فالفضة.",
+      "en": "Au comes from the Latin aurum; Ag is silver."
+    },
+    "source": "IUPAC",
+    "tags": [
+      "elements",
+      "symbols"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "q-ch-002",
+    "game": "science-core",
+    "category": "chemistry",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": {
+      "ar": "الماء مركّب من إيه؟",
+      "en": "Water is a compound of which elements?"
+    },
+    "options": [
+      {
+        "ar": "هيدروجين وأكسجين",
+        "en": "hydrogen and oxygen"
+      },
+      {
+        "ar": "هيدروجين وكربون",
+        "en": "hydrogen and carbon"
+      },
+      {
+        "ar": "أكسجين ونيتروجين",
+        "en": "oxygen and nitrogen"
+      },
+      {
+        "ar": "كربون وأكسجين",
+        "en": "carbon and oxygen"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ar": "جزئ الماء H₂O: ذرتين هيدروجين وذرة أكسجين.",
+      "en": "A water molecule, H₂O, has two hydrogen atoms and one oxygen atom."
+    },
+    "source": "IUPAC",
+    "tags": [
+      "molecules",
+      "water"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "q-ch-003",
+    "game": "science-core",
+    "category": "chemistry",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "ar": "ذرة الكربون فيها كام بروتون؟",
+      "en": "How many protons does a carbon atom have?"
+    },
+    "options": [
+      {
+        "ar": "٦",
+        "en": "6"
+      },
+      {
+        "ar": "١٢",
+        "en": "12"
+      },
+      {
+        "ar": "٨",
+        "en": "8"
+      },
+      {
+        "ar": "٤",
+        "en": "4"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ar": "العدد الذري للكربون ٦، يعني ٦ بروتونات (والنظير الشائع فيه ٦ نيوترونات كمان).",
+      "en": "Carbon's atomic number is 6: six protons, and the common isotope also has six neutrons."
+    },
+    "source": "IUPAC",
+    "tags": [
+      "atoms",
+      "periodic table"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "q-ch-004",
+    "game": "science-core",
+    "category": "chemistry",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "ar": "الرقم الهيدروجيني (pH) للمحلول المتعادل عند ٢٥°م كام؟",
+      "en": "At 25 °C, the pH of a neutral solution is:"
+    },
+    "options": [
+      {
+        "ar": "٧",
+        "en": "7"
+      },
+      {
+        "ar": "٠",
+        "en": "0"
+      },
+      {
+        "ar": "١٤",
+        "en": "14"
+      },
+      {
+        "ar": "١",
+        "en": "1"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ar": "pH = ٧ متعادل عند ٢٥°م، وأقل من ٧ حمضي وأعلى من ٧ قاعدي.",
+      "en": "pH 7 is neutral at 25 °C; below 7 is acidic and above 7 is basic."
+    },
+    "source": "IUPAC",
+    "tags": [
+      "acids",
+      "pH"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "q-ch-005",
+    "game": "science-core",
+    "category": "chemistry",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": {
+      "ar": "إيه أكثر غاز نبيل وفرة في الغلاف الجوي للأرض؟",
+      "en": "Which noble gas is most abundant in Earth's atmosphere?"
+    },
+    "options": [
+      {
+        "ar": "الأرجون",
+        "en": "argon"
+      },
+      {
+        "ar": "النيون",
+        "en": "neon"
+      },
+      {
+        "ar": "الهيليوم",
+        "en": "helium"
+      },
+      {
+        "ar": "الكريبتون",
+        "en": "krypton"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ar": "الأرجون تقريبًا ٠.٩٣٪ من الهواء، وأكتر غاز نبيل فيه.",
+      "en": "Argon makes up about 0.93% of air, the most of any noble gas."
+    },
+    "source": "NASA Earth Fact Sheet",
+    "tags": [
+      "atmosphere",
+      "elements"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "q-sp-001",
+    "game": "science-core",
+    "category": "space",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": {
+      "ar": "أقرب كوكب للشمس هو؟",
+      "en": "Which planet is closest to the Sun?"
+    },
+    "options": [
+      {
+        "ar": "عطارد",
+        "en": "Mercury"
+      },
+      {
+        "ar": "الزهرة",
+        "en": "Venus"
+      },
+      {
+        "ar": "المريخ",
+        "en": "Mars"
+      },
+      {
+        "ar": "الأرض",
+        "en": "Earth"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ar": "عطارد هو الأقرب للشمس والأصغر في المجموعة الشمسية.",
+      "en": "Mercury is the closest planet to the Sun and the smallest in the solar system."
+    },
+    "source": "NASA Planetary Fact Sheet",
+    "tags": [
+      "planets"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "q-sp-002",
+    "game": "science-core",
+    "category": "space",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": {
+      "ar": "أي كوكب بيتسمى الكوكب الأحمر؟",
+      "en": "Which planet is called the Red Planet?"
+    },
+    "options": [
+      {
+        "ar": "المريخ",
+        "en": "Mars"
+      },
+      {
+        "ar": "المشتري",
+        "en": "Jupiter"
+      },
+      {
+        "ar": "عطارد",
+        "en": "Mercury"
+      },
+      {
+        "ar": "زحل",
+        "en": "Saturn"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ar": "لون المريخ جاي من أكسيد الحديد (الصدأ) في ترابه.",
+      "en": "Mars looks red because of iron oxide (rust) in its soil."
+    },
+    "source": "NASA",
+    "tags": [
+      "planets",
+      "mars"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "q-sp-003",
+    "game": "science-core",
+    "category": "space",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "ar": "أكبر كوكب في المجموعة الشمسية هو؟",
+      "en": "The largest planet in the solar system is:"
+    },
+    "options": [
+      {
+        "ar": "المشتري",
+        "en": "Jupiter"
+      },
+      {
+        "ar": "زحل",
+        "en": "Saturn"
+      },
+      {
+        "ar": "نبتون",
+        "en": "Neptune"
+      },
+      {
+        "ar": "الأرض",
+        "en": "Earth"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ar": "المشتري أكبر من كل الكواكب التانية مجتمعة تقريبًا.",
+      "en": "Jupiter is more massive than all the other planets combined."
+    },
+    "source": "NASA Planetary Fact Sheet",
+    "tags": [
+      "planets",
+      "jupiter"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "q-sp-004",
+    "game": "science-core",
+    "category": "space",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "ar": "القمر بيكمّل دورة حول الأرض بالنسبة للنجوم في حوالي كام يوم؟",
+      "en": "The Moon takes about how many days to orbit Earth relative to the stars?"
+    },
+    "options": [
+      {
+        "ar": "٢٧ يوم",
+        "en": "27 days"
+      },
+      {
+        "ar": "٧ أيام",
+        "en": "7 days"
+      },
+      {
+        "ar": "٣٦٥ يوم",
+        "en": "365 days"
+      },
+      {
+        "ar": "١٢ يوم",
+        "en": "12 days"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ar": "الدورة النجمية ٢٧.٣ يوم، أما الشهر القمري (من هلال لهلال) فحوالي ٢٩.٥ يوم.",
+      "en": "The sidereal orbit is 27.3 days; the phase-to-phase month is about 29.5 days."
+    },
+    "source": "NASA Moon Fact Sheet",
+    "tags": [
+      "moon",
+      "orbits"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "q-sp-005",
+    "game": "science-core",
+    "category": "space",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": {
+      "ar": "المسافات بين النجوم بتتقاس بوحدة إيه؟",
+      "en": "Distances between stars are measured in:"
+    },
+    "options": [
+      {
+        "ar": "السنة الضوئية",
+        "en": "light-years"
+      },
+      {
+        "ar": "الكيلومتر",
+        "en": "kilometres"
+      },
+      {
+        "ar": "الوحدة الفلكية",
+        "en": "astronomical units"
+      },
+      {
+        "ar": "الميل البحري",
+        "en": "nautical miles"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ar": "السنة الضوئية مسافة الضوء في سنة، حوالي ٩.٤٦ تريليون كم. الوحدة الفلكية للمسافات داخل المجموعة الشمسية.",
+      "en": "A light-year is the distance light covers in a year, about 9.46 trillion km. The astronomical unit is used inside the solar system."
+    },
+    "source": "IAU",
+    "tags": [
+      "stars",
+      "distance"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "q-ge-001",
+    "game": "science-core",
+    "category": "general",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": {
+      "ar": "إيه العضو اللي بيضخ الدم في الجسم؟",
+      "en": "Which organ pumps blood around the body?"
+    },
+    "options": [
+      {
+        "ar": "القلب",
+        "en": "the heart"
+      },
+      {
+        "ar": "الكبد",
+        "en": "the liver"
+      },
+      {
+        "ar": "الرئة",
+        "en": "the lung"
+      },
+      {
+        "ar": "الكلية",
+        "en": "the kidney"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ar": "القلب عضلة بتضخ الدم في الدورة الدموية.",
+      "en": "The heart is the muscle that pumps blood through the circulatory system."
+    },
+    "source": "Gray's Anatomy",
+    "tags": [
+      "body",
+      "heart"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "q-ge-002",
+    "game": "science-core",
+    "category": "general",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "ar": "إيه الغاز اللي النبات بياخده من الهوا في التمثيل الضوئي؟",
+      "en": "Which gas do plants take from the air during photosynthesis?"
+    },
+    "options": [
+      {
+        "ar": "ثاني أكسيد الكربون",
+        "en": "carbon dioxide"
+      },
+      {
+        "ar": "الأكسجين",
+        "en": "oxygen"
+      },
+      {
+        "ar": "النيتروجين",
+        "en": "nitrogen"
+      },
+      {
+        "ar": "الهيدروجين",
+        "en": "hydrogen"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ar": "النبات بياخد CO₂ والماء ويعمل سكر وأكسجين في وجود الضوء.",
+      "en": "Plants take in CO₂ and water and, with light, make sugar and release oxygen."
+    },
+    "source": "Campbell Biology",
+    "tags": [
+      "plants",
+      "photosynthesis"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "q-ma-001",
+    "game": "science-core",
+    "category": "math",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "ar": "مجموع زوايا أي مثلث مستوي كام درجة؟",
+      "en": "The angles of any plane triangle add up to:"
+    },
+    "options": [
+      {
+        "ar": "١٨٠°",
+        "en": "180°"
+      },
+      {
+        "ar": "٩٠°",
+        "en": "90°"
+      },
+      {
+        "ar": "٣٦٠°",
+        "en": "360°"
+      },
+      {
+        "ar": "٢٧٠°",
+        "en": "270°"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ar": "مجموع زوايا المثلث ١٨٠ درجة في الهندسة الإقليدية.",
+      "en": "In Euclidean geometry a triangle's angles sum to 180 degrees."
+    },
+    "source": "Euclid, Elements",
+    "tags": [
+      "geometry"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "q-ma-002",
+    "game": "science-core",
+    "category": "math",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": {
+      "ar": "مشتقة الدالة x² بالنسبة لـ x هي؟",
+      "en": "The derivative of x² with respect to x is:"
+    },
+    "options": [
+      {
+        "ar": "2x",
+        "en": "2x"
+      },
+      {
+        "ar": "x",
+        "en": "x"
+      },
+      {
+        "ar": "x³/3",
+        "en": "x³/3"
+      },
+      {
+        "ar": "2",
+        "en": "2"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ar": "بقاعدة القوة: مشتقة xⁿ هي n·xⁿ⁻¹، فمشتقة x² هي 2x.",
+      "en": "Power rule: the derivative of xⁿ is n·xⁿ⁻¹, so x² gives 2x."
+    },
+    "source": "Standard calculus",
+    "tags": [
+      "calculus",
+      "derivatives"
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "q-lo-001",
+    "game": "science-core",
+    "category": "logic",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "ar": "لو كل A هي B، وكل B هي C، يبقى إيه اللي صحيح أكيد؟",
+      "en": "If every A is a B and every B is a C, which must be true?"
+    },
+    "options": [
+      {
+        "ar": "كل A هي C",
+        "en": "every A is a C"
+      },
+      {
+        "ar": "كل C هي A",
+        "en": "every C is an A"
+      },
+      {
+        "ar": "بعض A مش C",
+        "en": "some A is not a C"
+      },
+      {
+        "ar": "مفيش C هي A",
+        "en": "no C is an A"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ar": "التضمين بينتقل: A داخل B وB داخل C، فـ A داخل C. العكس مش لازم.",
+      "en": "Containment is transitive: A inside B and B inside C puts A inside C. The converse need not hold."
+    },
+    "source": "Classical logic",
+    "tags": [
+      "logic",
+      "syllogism"
+    ],
+    "reviewed": false
+  }
+]

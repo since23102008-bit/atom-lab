@@ -29,7 +29,8 @@
           <h1 class="page-head__title" data-i18n="pages.games.title"></h1>
           <p class="page-head__lead" data-i18n="pages.games.lead"></p>
         </header>
-        <p class="notice" data-i18n="pages.games.status"></p>
+        <div id="game-root" class="game-shell"></div>
+        <p class="notice" data-i18n="games.reviewNote"></p>
 
       </div>
     </main>
@@ -38,7 +39,9 @@
 
     <script type="module">
       import { boot } from '../src/core/boot.js';
-      boot();
+      import { initGames } from '../src/games/ui.js';
+
+      boot().then(() => initGames(document.getElementById('game-root')));
     </script>
   </body>
 </html>

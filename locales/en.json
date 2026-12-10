@@ -105,7 +105,7 @@
     },
     "games": {
       "title": "Science games",
-      "lead": "Multiple choice, time challenges and science puzzles.",
+      "lead": "Test yourself in physics, chemistry, space and maths. Every answer comes with an explanation.",
       "status": "This section opens in stage two: the game engine and the first 60 reviewed questions."
     },
     "lab": {
@@ -163,5 +163,48 @@
       "home": "Back to home",
       "games": "See the games"
     }
+  },
+  "games": {
+    "title": "Science games",
+    "lead": "Test yourself in physics, chemistry, space and maths. Every answer comes with an explanation.",
+    "reviewNote": "This question bank is still under scientific review: every question is marked reviewed: false until it is checked.",
+    "start": "Start",
+    "modeLabel": "Play mode",
+    "modes": {
+      "classic": "Classic",
+      "timed": "Time challenge",
+      "survival": "Survival"
+    },
+    "modeHints": {
+      "classic": "10 questions, 30s each",
+      "timed": "10 questions, 15s each",
+      "survival": "3 lives, a wrong answer costs one"
+    },
+    "difficulty": "Difficulty",
+    "difficulties": {
+      "mixed": "Mixed",
+      "easy": "Easy",
+      "medium": "Medium",
+      "hard": "Hard"
+    },
+    "startButton": "Play",
+    "questionOf": "Question {current} of {total}",
+    "score": "Score",
+    "timeLeft": "Time",
+    "lives": "Lives",
+    "correct": "Correct",
+    "wrong": "Wrong",
+    "timeUp": "Time is up",
+    "next": "Next question",
+    "finish": "See result",
+    "results": "Your result",
+    "accuracy": "Accuracy",
+    "bestStreak": "Best streak",
+    "answered": "Answered",
+    "playAgain": "Play again",
+    "backToModes": "Change mode",
+    "emptyTitle": "No questions available",
+    "emptyText": "The question bank is empty, or this filter matches nothing.",
+    "quit": "Exit"
   }
 }
