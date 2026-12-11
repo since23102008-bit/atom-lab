@@ -1,9 +1,23 @@
 {
-  "updatedAt": "2026-12-11T13:56:42.110Z",
+  "updatedAt": "2026-12-11T19:41:48.825Z",
   "channelId": "UC4RuOvpLJIoo1_zuWb1mIZQ",
   "channelUrl": "https://www.youtube.com/@AtomLab1",
   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4RuOvpLJIoo1_zuWb1mIZQ",
   "videos": [
+    {
+      "id": "mQHVDKXwbRQ",
+      "title": "رحلة إلى المريخ: الكوكب الأحمر وأسراره | أتوم لاب",
+      "published": "2026-12-11T18:00:33+00:00",
+      "url": "https://www.youtube.com/watch?v=mQHVDKXwbRQ",
+      "thumbnail": "https://i.ytimg.com/vi/mQHVDKXwbRQ/hqdefault.jpg"
+    },
+    {
+      "id": "7BEyDi6r6zI",
+      "title": "ليه السما بتحمر وقت الغروب؟ #Shorts",
+      "published": "2026-12-11T15:00:33+00:00",
+      "url": "https://www.youtube.com/watch?v=7BEyDi6r6zI",
+      "thumbnail": "https://i.ytimg.com/vi/7BEyDi6r6zI/hqdefault.jpg"
+    },
     {
       "id": "4g7FKJC5Jm0",
       "title": "موقع أتوم لاب بقى شغال | ادخل وقول رأيك",
