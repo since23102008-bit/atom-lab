@@ -1,9 +1,16 @@
 {
-  "updatedAt": "2026-12-10T19:45:17.023Z",
+  "updatedAt": "2026-12-11T13:56:42.110Z",
   "channelId": "UC4RuOvpLJIoo1_zuWb1mIZQ",
   "channelUrl": "https://www.youtube.com/@AtomLab1",
   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4RuOvpLJIoo1_zuWb1mIZQ",
   "videos": [
+    {
+      "id": "4g7FKJC5Jm0",
+      "title": "موقع أتوم لاب بقى شغال | ادخل وقول رأيك",
+      "published": "2026-12-11T09:00:08+00:00",
+      "url": "https://www.youtube.com/watch?v=4g7FKJC5Jm0",
+      "thumbnail": "https://i.ytimg.com/vi/4g7FKJC5Jm0/hqdefault.jpg"
+    },
     {
       "id": "RYDC9kEZ5PA",
       "title": "إيه اللي بيحصل جوه الشمس؟ | رحلة من قلب الشمس للسطح",
