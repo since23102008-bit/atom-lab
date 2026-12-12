@@ -1,9 +1,23 @@
 {
-  "updatedAt": "2026-12-11T19:41:48.825Z",
+  "updatedAt": "2026-12-12T19:29:32.919Z",
   "channelId": "UC4RuOvpLJIoo1_zuWb1mIZQ",
   "channelUrl": "https://www.youtube.com/@AtomLab1",
   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4RuOvpLJIoo1_zuWb1mIZQ",
   "videos": [
+    {
+      "id": "ErsDVn_lf0E",
+      "title": "رحلة إلى المشتري: عملاق المجموعة الشمسية | أتوم لاب",
+      "published": "2026-12-12T18:00:06+00:00",
+      "url": "https://www.youtube.com/watch?v=ErsDVn_lf0E",
+      "thumbnail": "https://i.ytimg.com/vi/ErsDVn_lf0E/hqdefault.jpg"
+    },
+    {
+      "id": "GfyMZ7zpo7I",
+      "title": "ليه القمر بيغير شكله كل ليلة؟ | أتوم لاب",
+      "published": "2026-12-12T15:00:05+00:00",
+      "url": "https://www.youtube.com/watch?v=GfyMZ7zpo7I",
+      "thumbnail": "https://i.ytimg.com/vi/GfyMZ7zpo7I/hqdefault.jpg"
+    },
     {
       "id": "mQHVDKXwbRQ",
       "title": "رحلة إلى المريخ: الكوكب الأحمر وأسراره | أتوم لاب",
