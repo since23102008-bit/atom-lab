@@ -1,9 +1,23 @@
 {
-  "updatedAt": "2026-12-12T19:29:32.919Z",
+  "updatedAt": "2026-12-13T19:28:51.759Z",
   "channelId": "UC4RuOvpLJIoo1_zuWb1mIZQ",
   "channelUrl": "https://www.youtube.com/@AtomLab1",
   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4RuOvpLJIoo1_zuWb1mIZQ",
   "videos": [
+    {
+      "id": "A9VPeOjyURY",
+      "title": "رحلة إلى زحل: سيد الحلقات | أتوم لاب",
+      "published": "2026-12-13T18:00:20+00:00",
+      "url": "https://www.youtube.com/watch?v=A9VPeOjyURY",
+      "thumbnail": "https://i.ytimg.com/vi/A9VPeOjyURY/hqdefault.jpg"
+    },
+    {
+      "id": "S79xgaAcPjA",
+      "title": "ليه الصوت مش بيتسمع في الفضاء؟ | أتوم لاب",
+      "published": "2026-12-13T15:00:11+00:00",
+      "url": "https://www.youtube.com/watch?v=S79xgaAcPjA",
+      "thumbnail": "https://i.ytimg.com/vi/S79xgaAcPjA/hqdefault.jpg"
+    },
     {
       "id": "ErsDVn_lf0E",
       "title": "رحلة إلى المشتري: عملاق المجموعة الشمسية | أتوم لاب",
