@@ -1,9 +1,23 @@
 {
-  "updatedAt": "2026-12-13T19:28:51.759Z",
+  "updatedAt": "2026-12-14T19:40:16.235Z",
   "channelId": "UC4RuOvpLJIoo1_zuWb1mIZQ",
   "channelUrl": "https://www.youtube.com/@AtomLab1",
   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4RuOvpLJIoo1_zuWb1mIZQ",
   "videos": [
+    {
+      "id": "vlJAFmddtKk",
+      "title": "رحلة إلى نبتون: عملاق الجليد والرياح | أتوم لاب",
+      "published": "2026-12-14T18:00:12+00:00",
+      "url": "https://www.youtube.com/watch?v=vlJAFmddtKk",
+      "thumbnail": "https://i.ytimg.com/vi/vlJAFmddtKk/hqdefault.jpg"
+    },
+    {
+      "id": "HTV24SXfnOQ",
+      "title": "ليه الشفق القطبي أخضر؟ | أتوم لاب",
+      "published": "2026-12-14T15:00:39+00:00",
+      "url": "https://www.youtube.com/watch?v=HTV24SXfnOQ",
+      "thumbnail": "https://i.ytimg.com/vi/HTV24SXfnOQ/hqdefault.jpg"
+    },
     {
       "id": "A9VPeOjyURY",
       "title": "رحلة إلى زحل: سيد الحلقات | أتوم لاب",
