@@ -1,9 +1,16 @@
 {
-  "updatedAt": "2026-12-14T19:40:16.235Z",
+  "updatedAt": "2026-12-15T19:42:21.237Z",
   "channelId": "UC4RuOvpLJIoo1_zuWb1mIZQ",
   "channelUrl": "https://www.youtube.com/@AtomLab1",
   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4RuOvpLJIoo1_zuWb1mIZQ",
   "videos": [
+    {
+      "id": "s4M_BLjBf5U",
+      "title": "ليه البحر بيعلى وينزل؟ | أتوم لاب",
+      "published": "2026-12-15T15:00:13+00:00",
+      "url": "https://www.youtube.com/watch?v=s4M_BLjBf5U",
+      "thumbnail": "https://i.ytimg.com/vi/s4M_BLjBf5U/hqdefault.jpg"
+    },
     {
       "id": "vlJAFmddtKk",
       "title": "رحلة إلى نبتون: عملاق الجليد والرياح | أتوم لاب",
