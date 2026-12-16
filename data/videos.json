@@ -1,9 +1,23 @@
 {
-  "updatedAt": "2026-12-15T19:42:21.237Z",
+  "updatedAt": "2026-12-16T18:57:21.770Z",
   "channelId": "UC4RuOvpLJIoo1_zuWb1mIZQ",
   "channelUrl": "https://www.youtube.com/@AtomLab1",
   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4RuOvpLJIoo1_zuWb1mIZQ",
   "videos": [
+    {
+      "id": "uZjo5dSyDpw",
+      "title": "إزاي الشمس بتولّد طاقتها؟ | أتوم لاب",
+      "published": "2026-12-16T18:00:37+00:00",
+      "url": "https://www.youtube.com/watch?v=uZjo5dSyDpw",
+      "thumbnail": "https://i.ytimg.com/vi/uZjo5dSyDpw/hqdefault.jpg"
+    },
+    {
+      "id": "GokithMKgh4",
+      "title": "ليه البرق بيظهر قبل الرعد؟ | أتوم لاب",
+      "published": "2026-12-16T15:00:13+00:00",
+      "url": "https://www.youtube.com/watch?v=GokithMKgh4",
+      "thumbnail": "https://i.ytimg.com/vi/GokithMKgh4/hqdefault.jpg"
+    },
     {
       "id": "s4M_BLjBf5U",
       "title": "ليه البحر بيعلى وينزل؟ | أتوم لاب",
