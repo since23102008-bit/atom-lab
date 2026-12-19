@@ -1,9 +1,23 @@
 {
-  "updatedAt": "2026-12-18T18:59:54.632Z",
+  "updatedAt": "2026-12-19T18:52:49.130Z",
   "channelId": "UC4RuOvpLJIoo1_zuWb1mIZQ",
   "channelUrl": "https://www.youtube.com/@AtomLab1",
   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4RuOvpLJIoo1_zuWb1mIZQ",
   "videos": [
+    {
+      "id": "ZVO5jXt3HUY",
+      "title": "إزاي السدود بتولّد كهرباء؟ | أتوم لاب",
+      "published": "2026-12-19T18:00:19+00:00",
+      "url": "https://www.youtube.com/watch?v=ZVO5jXt3HUY",
+      "thumbnail": "https://i.ytimg.com/vi/ZVO5jXt3HUY/hqdefault.jpg"
+    },
+    {
+      "id": "dVQnIJUz3IU",
+      "title": "ليه البحر مالح؟ | أتوم لاب",
+      "published": "2026-12-19T15:00:27+00:00",
+      "url": "https://www.youtube.com/watch?v=dVQnIJUz3IU",
+      "thumbnail": "https://i.ytimg.com/vi/dVQnIJUz3IU/hqdefault.jpg"
+    },
     {
       "id": "6f_5M_TRBoE",
       "title": "ليه البراكين بتثور؟ | أتوم لاب",
