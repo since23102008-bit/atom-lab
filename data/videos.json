@@ -1,9 +1,23 @@
 {
-  "updatedAt": "2026-12-22T19:06:08.331Z",
+  "updatedAt": "2026-12-23T19:05:46.223Z",
   "channelId": "UC4RuOvpLJIoo1_zuWb1mIZQ",
   "channelUrl": "https://www.youtube.com/@AtomLab1",
   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4RuOvpLJIoo1_zuWb1mIZQ",
   "videos": [
+    {
+      "id": "ECf6ZYKbFZE",
+      "title": "إزاي الأعاصير بتتكوّن؟ | أتوم لاب",
+      "published": "2026-12-23T18:00:36+00:00",
+      "url": "https://www.youtube.com/watch?v=ECf6ZYKbFZE",
+      "thumbnail": "https://i.ytimg.com/vi/ECf6ZYKbFZE/hqdefault.jpg"
+    },
+    {
+      "id": "0OHryeAhW_Y",
+      "title": "ليه الحديد بيصدأ والبلاستيك لأ؟ | أتوم لاب",
+      "published": "2026-12-23T15:00:33+00:00",
+      "url": "https://www.youtube.com/watch?v=0OHryeAhW_Y",
+      "thumbnail": "https://i.ytimg.com/vi/0OHryeAhW_Y/hqdefault.jpg"
+    },
     {
       "id": "OtRi4wWNhEI",
       "title": "ليه الزلازل بتحصل؟ | أتوم لاب",
@@ -94,20 +108,6 @@
       "published": "2026-12-14T18:00:12+00:00",
       "url": "https://www.youtube.com/watch?v=vlJAFmddtKk",
       "thumbnail": "https://i.ytimg.com/vi/vlJAFmddtKk/hqdefault.jpg"
-    },
-    {
-      "id": "A9VPeOjyURY",
-      "title": "رحلة إلى زحل: سيد الحلقات | أتوم لاب",
-      "published": "2026-12-13T18:00:20+00:00",
-      "url": "https://www.youtube.com/watch?v=A9VPeOjyURY",
-      "thumbnail": "https://i.ytimg.com/vi/A9VPeOjyURY/hqdefault.jpg"
-    },
-    {
-      "id": "ErsDVn_lf0E",
-      "title": "رحلة إلى المشتري: عملاق المجموعة الشمسية | أتوم لاب",
-      "published": "2026-12-12T18:00:06+00:00",
-      "url": "https://www.youtube.com/watch?v=ErsDVn_lf0E",
-      "thumbnail": "https://i.ytimg.com/vi/ErsDVn_lf0E/hqdefault.jpg"
     }
   ]
 }
